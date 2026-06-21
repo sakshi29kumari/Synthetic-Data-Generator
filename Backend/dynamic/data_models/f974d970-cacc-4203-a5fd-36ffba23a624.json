@@ -1,0 +1,89 @@
+{
+    "source_blueprint_id": "af8a0297-6938-4c91-a00e-b5ff75147c64",
+    "filename": "Universal_Synthetic_Data_Test_File.xlsx",
+    "entities": {
+        "Customer": {
+            "entity_name": "Customer",
+            "primary_key": "CUSTOMER_ID",
+            "relationships": [
+                {
+                    "parent": "Custom",
+                    "child": "Customer",
+                    "pk": "ABC_ID",
+                    "fk": "CUSTOMER_ID",
+                    "cardinality": "1:1",
+                    "confidence": 0.7
+                }
+            ],
+            "estimated_count": 100,
+            "dependencies": [
+                "Custom"
+            ],
+            "distribution": {
+                "type": "Uniform",
+                "parameters": {}
+            }
+        },
+        "Employee": {
+            "entity_name": "Employee",
+            "primary_key": "EMP_ID",
+            "relationships": [],
+            "estimated_count": 100,
+            "dependencies": [],
+            "distribution": {
+                "type": "Uniform",
+                "parameters": {}
+            }
+        },
+        "Patient": {
+            "entity_name": "Patient",
+            "primary_key": "PATIENT_ID",
+            "relationships": [],
+            "estimated_count": 100,
+            "dependencies": [],
+            "distribution": {
+                "type": "Uniform",
+                "parameters": {}
+            }
+        },
+        "Custom": {
+            "entity_name": "Custom",
+            "primary_key": "ABC_ID",
+            "relationships": [
+                {
+                    "parent": "Custom",
+                    "child": "Customer",
+                    "pk": "ABC_ID",
+                    "fk": "CUSTOMER_ID",
+                    "cardinality": "1:1",
+                    "confidence": 0.7
+                }
+            ],
+            "estimated_count": 100,
+            "dependencies": [],
+            "distribution": {
+                "type": "Uniform",
+                "parameters": {}
+            }
+        }
+    },
+    "relationships": [
+        {
+            "parent": "Custom",
+            "child": "Customer",
+            "pk": "ABC_ID",
+            "fk": "CUSTOMER_ID",
+            "cardinality": "1:1",
+            "confidence": 0.7
+        }
+    ],
+    "parent_child_mappings": {
+        "Customer": [],
+        "Employee": [],
+        "Patient": [],
+        "Custom": [
+            "Customer"
+        ]
+    },
+    "model_id": "f974d970-cacc-4203-a5fd-36ffba23a624"
+}

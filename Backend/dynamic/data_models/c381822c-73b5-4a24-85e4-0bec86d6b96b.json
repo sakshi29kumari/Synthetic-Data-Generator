@@ -1,0 +1,34 @@
+{
+    "source_blueprint_id": "34236749-fda9-4e18-8288-a1273cc21706",
+    "filename": "Universal_Category_Library_Test.xlsx",
+    "entities": {
+        "Universal_Category_Test": {
+            "entity_name": "Universal_Category_Test",
+            "primary_key": "EMP_ID",
+            "relationships": [],
+            "estimated_count": 100,
+            "dependencies": [],
+            "distribution": {
+                "type": "Uniform",
+                "parameters": {}
+            }
+        },
+        "Expected_Mapping": {
+            "entity_name": "Expected_Mapping",
+            "primary_key": null,
+            "relationships": [],
+            "estimated_count": 100,
+            "dependencies": [],
+            "distribution": {
+                "type": "Uniform",
+                "parameters": {}
+            }
+        }
+    },
+    "relationships": [],
+    "parent_child_mappings": {
+        "Universal_Category_Test": [],
+        "Expected_Mapping": []
+    },
+    "model_id": "c381822c-73b5-4a24-85e4-0bec86d6b96b"
+}

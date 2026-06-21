@@ -1,0 +1,188 @@
+{
+    "source_blueprint_id": "8332ac03-be16-4a46-ad41-a89d462a5c59",
+    "filename": "Universal_Category_Library_Test.xlsx",
+    "file_type": "excel",
+    "sheets": [
+        {
+            "sheet_name": "Universal_Category_Test",
+            "is_empty": false,
+            "plan": [
+                {
+                    "column": "AGE",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "integer_generator"
+                },
+                {
+                    "column": "BLOOD_GROUP",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "category_generator"
+                },
+                {
+                    "column": "CITY",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "category_generator"
+                },
+                {
+                    "column": "COUNTRY",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "category_generator"
+                },
+                {
+                    "column": "CUSTOMER_TYPE",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "category_generator"
+                },
+                {
+                    "column": "DEPARTMENT",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "category_generator"
+                },
+                {
+                    "column": "EMAIL",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "email_generator"
+                },
+                {
+                    "column": "EMPLOYMENT_TYPE",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "category_generator"
+                },
+                {
+                    "column": "EMP_ID",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "employee_id_generator"
+                },
+                {
+                    "column": "EMP_NAME",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "name_generator"
+                },
+                {
+                    "column": "FLAG",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "category_generator"
+                },
+                {
+                    "column": "GENDER",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "category_generator"
+                },
+                {
+                    "column": "MARITAL_STATUS",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "category_generator"
+                },
+                {
+                    "column": "PATIENT_STATUS",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "category_generator"
+                },
+                {
+                    "column": "PAYMENT_STATUS",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "currency_generator"
+                },
+                {
+                    "column": "PHONE",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "integer_generator"
+                },
+                {
+                    "column": "PRIORITY",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "category_generator"
+                },
+                {
+                    "column": "SALARY",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "currency_generator"
+                },
+                {
+                    "column": "STATE",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "category_generator"
+                },
+                {
+                    "column": "STATUS",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "category_generator"
+                }
+            ]
+        },
+        {
+            "sheet_name": "Expected_Mapping",
+            "is_empty": false,
+            "plan": [
+                {
+                    "column": "COLUMN_NAME",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "name_generator"
+                },
+                {
+                    "column": "EXPECTED_GENERATOR",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "string_generator"
+                },
+                {
+                    "column": "EXPECTED_TYPE",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "string_generator"
+                },
+                {
+                    "column": "EXPECTED_VALUES",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "string_generator"
+                }
+            ]
+        }
+    ],
+    "plan_id": "88397e08-6a24-456f-a3a5-51ea2902fc74"
+}

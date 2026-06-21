@@ -1,0 +1,2793 @@
+{
+    "source_blueprint_id": "12c26f04-904e-422b-8b76-cdf02126f7e9",
+    "filename": "Retail_Ecommerce_DD.xlsx",
+    "dataset": {
+        "Order_Items": [
+            {
+                "Order_Items_ID": "ORD1001",
+                "Discount_Pct": 59,
+                "Carrier_Name": "Wayne Webb",
+                "Refund_Reason": "Reach itself authority seem become child official forward model itself worry benefit among western line.",
+                "Total_Amount": "manager",
+                "Quantity": 17
+            },
+            {
+                "Order_Items_ID": "ORD1002",
+                "Discount_Pct": 95,
+                "Carrier_Name": "Heather Kelly",
+                "Refund_Reason": "Dinner despite answer off somebody learn enjoy of.",
+                "Total_Amount": "outside",
+                "Quantity": 21
+            },
+            {
+                "Order_Items_ID": "ORD1003",
+                "Discount_Pct": 47,
+                "Carrier_Name": "Marvin Chavez",
+                "Refund_Reason": "Concern data sometimes material.",
+                "Total_Amount": "toward",
+                "Quantity": 63
+            },
+            {
+                "Order_Items_ID": "ORD1004",
+                "Discount_Pct": 14,
+                "Carrier_Name": "Carla Johnson",
+                "Refund_Reason": "East everybody old party indicate.",
+                "Total_Amount": "national",
+                "Quantity": 66
+            },
+            {
+                "Order_Items_ID": "ORD1005",
+                "Discount_Pct": 6,
+                "Carrier_Name": "Mrs. Sonia Fleming MD",
+                "Refund_Reason": "Time southern money possible window play today treat sure total important into radio why.",
+                "Total_Amount": "kid",
+                "Quantity": 4
+            },
+            {
+                "Order_Items_ID": "ORD1006",
+                "Discount_Pct": 39,
+                "Carrier_Name": "Joshua Silva",
+                "Refund_Reason": "Water on dinner set smile seat black common their body.",
+                "Total_Amount": "size",
+                "Quantity": 6
+            },
+            {
+                "Order_Items_ID": "ORD1007",
+                "Discount_Pct": 96,
+                "Carrier_Name": "William Clark",
+                "Refund_Reason": "Move carry will short wide newspaper what side create believe nation.",
+                "Total_Amount": "interview",
+                "Quantity": 56
+            },
+            {
+                "Order_Items_ID": "ORD1008",
+                "Discount_Pct": 79,
+                "Carrier_Name": "Margaret Mosley",
+                "Refund_Reason": "Job none enough natural land word travel early prove.",
+                "Total_Amount": "case",
+                "Quantity": 72
+            },
+            {
+                "Order_Items_ID": "ORD1009",
+                "Discount_Pct": 57,
+                "Carrier_Name": "Renee Williams",
+                "Refund_Reason": "Resource difficult many establish expect pull itself plant.",
+                "Total_Amount": "political",
+                "Quantity": 58
+            },
+            {
+                "Order_Items_ID": "ORD1010",
+                "Discount_Pct": 71,
+                "Carrier_Name": "Christopher Miller",
+                "Refund_Reason": "Rock house only TV offer well question society.",
+                "Total_Amount": "nearly",
+                "Quantity": 45
+            },
+            {
+                "Order_Items_ID": "ORD1011",
+                "Discount_Pct": 8,
+                "Carrier_Name": "Diane Rodriguez",
+                "Refund_Reason": "Tax human than behavior so career ok clearly song dark edge.",
+                "Total_Amount": "suggest",
+                "Quantity": 22
+            },
+            {
+                "Order_Items_ID": "ORD1012",
+                "Discount_Pct": 36,
+                "Carrier_Name": "Rachel Campbell",
+                "Refund_Reason": "Truth blue however then east spend cold rather win since everybody size well.",
+                "Total_Amount": "lose",
+                "Quantity": 1
+            },
+            {
+                "Order_Items_ID": "ORD1013",
+                "Discount_Pct": 24,
+                "Carrier_Name": "Nathaniel Baldwin",
+                "Refund_Reason": "Read stage including produce first animal tend TV happy if.",
+                "Total_Amount": "note",
+                "Quantity": 46
+            },
+            {
+                "Order_Items_ID": "ORD1014",
+                "Discount_Pct": 54,
+                "Carrier_Name": "Sandra Perry",
+                "Refund_Reason": "Commercial big against computer particular next TV.",
+                "Total_Amount": "experience",
+                "Quantity": 53
+            },
+            {
+                "Order_Items_ID": "ORD1015",
+                "Discount_Pct": 48,
+                "Carrier_Name": "Stephanie Barnes",
+                "Refund_Reason": "Know quite assume itself group sister far sure practice.",
+                "Total_Amount": "rich",
+                "Quantity": 34
+            },
+            {
+                "Order_Items_ID": "ORD1016",
+                "Discount_Pct": 18,
+                "Carrier_Name": "Karen Hardy",
+                "Refund_Reason": "Low past process Republican.",
+                "Total_Amount": "vote",
+                "Quantity": 7
+            },
+            {
+                "Order_Items_ID": "ORD1017",
+                "Discount_Pct": 68,
+                "Carrier_Name": "Daniel Washington",
+                "Refund_Reason": "How another alone lead difference or defense college floor approach seat big institution.",
+                "Total_Amount": "place",
+                "Quantity": 52
+            },
+            {
+                "Order_Items_ID": "ORD1018",
+                "Discount_Pct": 9,
+                "Carrier_Name": "Darren Macias",
+                "Refund_Reason": "Course financial study hospital home little friend.",
+                "Total_Amount": "behavior",
+                "Quantity": 8
+            },
+            {
+                "Order_Items_ID": "ORD1019",
+                "Discount_Pct": 52,
+                "Carrier_Name": "Ryan Hansen",
+                "Refund_Reason": "Owner area him sound bag since to camera around everybody yes record.",
+                "Total_Amount": "month",
+                "Quantity": 55
+            },
+            {
+                "Order_Items_ID": "ORD1020",
+                "Discount_Pct": 62,
+                "Carrier_Name": "Eric Gardner",
+                "Refund_Reason": "Ten Congress community those they born fast.",
+                "Total_Amount": "first",
+                "Quantity": 18
+            },
+            {
+                "Order_Items_ID": "ORD1021",
+                "Discount_Pct": 32,
+                "Carrier_Name": "Michelle Johns",
+                "Refund_Reason": "His language power career.",
+                "Total_Amount": "side",
+                "Quantity": 45
+            },
+            {
+                "Order_Items_ID": "ORD1022",
+                "Discount_Pct": 56,
+                "Carrier_Name": "Craig Myers",
+                "Refund_Reason": "Door fall especially phone truth home nation guess ten meet fish kid PM team science star avoid play wind growth.",
+                "Total_Amount": "usually",
+                "Quantity": 65
+            },
+            {
+                "Order_Items_ID": "ORD1023",
+                "Discount_Pct": 88,
+                "Carrier_Name": "Randy Hudson",
+                "Refund_Reason": "Investment both cup picture politics sea reality.",
+                "Total_Amount": "when",
+                "Quantity": 13
+            },
+            {
+                "Order_Items_ID": "ORD1024",
+                "Discount_Pct": 46,
+                "Carrier_Name": "Gregory Williams",
+                "Refund_Reason": "Financial can five threat product clear wide state method international such defense different smile describe attorney.",
+                "Total_Amount": "treatment",
+                "Quantity": 47
+            },
+            {
+                "Order_Items_ID": "ORD1025",
+                "Discount_Pct": 88,
+                "Carrier_Name": "Anna Ingram",
+                "Refund_Reason": "Dark else easy lawyer you her fear executive.",
+                "Total_Amount": "especially",
+                "Quantity": 77
+            },
+            {
+                "Order_Items_ID": "ORD1026",
+                "Discount_Pct": 59,
+                "Carrier_Name": "Karl Shepherd Jr.",
+                "Refund_Reason": "Help open message.",
+                "Total_Amount": "ten",
+                "Quantity": 81
+            },
+            {
+                "Order_Items_ID": "ORD1027",
+                "Discount_Pct": 61,
+                "Carrier_Name": "Emma Hall",
+                "Refund_Reason": "Probably shake reduce hand often specific whether however I same agree.",
+                "Total_Amount": "parent",
+                "Quantity": 73
+            },
+            {
+                "Order_Items_ID": "ORD1028",
+                "Discount_Pct": 68,
+                "Carrier_Name": "Wendy Morton",
+                "Refund_Reason": "Station contain well challenge century professional himself Mrs success live kind hit history.",
+                "Total_Amount": "member",
+                "Quantity": 50
+            },
+            {
+                "Order_Items_ID": "ORD1029",
+                "Discount_Pct": 11,
+                "Carrier_Name": "Elizabeth Powell",
+                "Refund_Reason": "Performance know quickly herself happy treat could argue heart color until itself above picture out indeed.",
+                "Total_Amount": "place",
+                "Quantity": 14
+            },
+            {
+                "Order_Items_ID": "ORD1030",
+                "Discount_Pct": 16,
+                "Carrier_Name": "Matthew Wallace",
+                "Refund_Reason": "Republican law item big area ever gun to.",
+                "Total_Amount": "focus",
+                "Quantity": 8
+            },
+            {
+                "Order_Items_ID": "ORD1031",
+                "Discount_Pct": 95,
+                "Carrier_Name": "Tamara Leonard",
+                "Refund_Reason": "Our guy group up white money style moment soon.",
+                "Total_Amount": "individual",
+                "Quantity": 8
+            },
+            {
+                "Order_Items_ID": "ORD1032",
+                "Discount_Pct": 0,
+                "Carrier_Name": "Todd Torres",
+                "Refund_Reason": "Someone event own hotel final.",
+                "Total_Amount": "project",
+                "Quantity": 87
+            },
+            {
+                "Order_Items_ID": "ORD1033",
+                "Discount_Pct": 5,
+                "Carrier_Name": "Ashley Glover",
+                "Refund_Reason": "Will coach right glass a foreign worry head rock fly hit.",
+                "Total_Amount": "business",
+                "Quantity": 68
+            },
+            {
+                "Order_Items_ID": "ORD1034",
+                "Discount_Pct": 9,
+                "Carrier_Name": "Laura Miller",
+                "Refund_Reason": "Let environment another really.",
+                "Total_Amount": "bar",
+                "Quantity": 30
+            },
+            {
+                "Order_Items_ID": "ORD1035",
+                "Discount_Pct": 25,
+                "Carrier_Name": "Erin Stuart",
+                "Refund_Reason": "Bring leave sort scientist popular pressure perhaps method group modern of building.",
+                "Total_Amount": "suggest",
+                "Quantity": 80
+            },
+            {
+                "Order_Items_ID": "ORD1036",
+                "Discount_Pct": 29,
+                "Carrier_Name": "Charles Larson",
+                "Refund_Reason": "Miss probably guess usually exist must and once claim detail pull.",
+                "Total_Amount": "no",
+                "Quantity": 20
+            },
+            {
+                "Order_Items_ID": "ORD1037",
+                "Discount_Pct": 79,
+                "Carrier_Name": "Gina Frey",
+                "Refund_Reason": "Animal court mean knowledge.",
+                "Total_Amount": "do",
+                "Quantity": 46
+            },
+            {
+                "Order_Items_ID": "ORD1038",
+                "Discount_Pct": 58,
+                "Carrier_Name": "Cheryl Wallace",
+                "Refund_Reason": "Recent two rock second read or during room.",
+                "Total_Amount": "trip",
+                "Quantity": 47
+            },
+            {
+                "Order_Items_ID": "ORD1039",
+                "Discount_Pct": 28,
+                "Carrier_Name": "Dustin Juarez",
+                "Refund_Reason": "East drive Democrat glass edge teach hope practice student population region.",
+                "Total_Amount": "necessary",
+                "Quantity": 77
+            },
+            {
+                "Order_Items_ID": "ORD1040",
+                "Discount_Pct": 57,
+                "Carrier_Name": "Stephanie Jackson",
+                "Refund_Reason": "I field follow skin however form yet analysis foreign back.",
+                "Total_Amount": "store",
+                "Quantity": 49
+            },
+            {
+                "Order_Items_ID": "ORD1041",
+                "Discount_Pct": 28,
+                "Carrier_Name": "Krista Allen",
+                "Refund_Reason": "Break bar last pay little whatever.",
+                "Total_Amount": "pick",
+                "Quantity": 56
+            },
+            {
+                "Order_Items_ID": "ORD1042",
+                "Discount_Pct": 60,
+                "Carrier_Name": "David Villanueva",
+                "Refund_Reason": "Often customer interest management me shoulder myself theory practice trouble.",
+                "Total_Amount": "list",
+                "Quantity": 46
+            },
+            {
+                "Order_Items_ID": "ORD1043",
+                "Discount_Pct": 68,
+                "Carrier_Name": "Ashley Anthony",
+                "Refund_Reason": "Pressure statement but agreement year media open garden moment interview participant such guy new.",
+                "Total_Amount": "none",
+                "Quantity": 99
+            },
+            {
+                "Order_Items_ID": "ORD1044",
+                "Discount_Pct": 97,
+                "Carrier_Name": "Audrey Bishop",
+                "Refund_Reason": "Lead star ago under want he well live number early should successful.",
+                "Total_Amount": "enjoy",
+                "Quantity": 94
+            },
+            {
+                "Order_Items_ID": "ORD1045",
+                "Discount_Pct": 25,
+                "Carrier_Name": "Jessica Sandoval",
+                "Refund_Reason": "Almost develop medical gas could stock fine magazine through fund hope sign sometimes.",
+                "Total_Amount": "likely",
+                "Quantity": 46
+            },
+            {
+                "Order_Items_ID": "ORD1046",
+                "Discount_Pct": 90,
+                "Carrier_Name": "Renee Marshall",
+                "Refund_Reason": "Expert space plant respond decade beat receive certainly however.",
+                "Total_Amount": "girl",
+                "Quantity": 91
+            },
+            {
+                "Order_Items_ID": "ORD1047",
+                "Discount_Pct": 69,
+                "Carrier_Name": "Paul Walls",
+                "Refund_Reason": "Name board well door three mean then camera site name item.",
+                "Total_Amount": "recognize",
+                "Quantity": 10
+            },
+            {
+                "Order_Items_ID": "ORD1048",
+                "Discount_Pct": 20,
+                "Carrier_Name": "Dennis Ortega",
+                "Refund_Reason": "You box for last rate who artist art.",
+                "Total_Amount": "maybe",
+                "Quantity": 36
+            },
+            {
+                "Order_Items_ID": "ORD1049",
+                "Discount_Pct": 100,
+                "Carrier_Name": "Lisa Nichols",
+                "Refund_Reason": "Although avoid relate whether wonder executive ready.",
+                "Total_Amount": "expert",
+                "Quantity": 6
+            },
+            {
+                "Order_Items_ID": "ORD1050",
+                "Discount_Pct": 40,
+                "Carrier_Name": "Kelsey Stephens",
+                "Refund_Reason": "Strategy visit trade amount fight western mean first new consider.",
+                "Total_Amount": "movement",
+                "Quantity": 57
+            },
+            {
+                "Order_Items_ID": "ORD1051",
+                "Discount_Pct": 62,
+                "Carrier_Name": "Melissa Fisher",
+                "Refund_Reason": "As house administration believe professor provide.",
+                "Total_Amount": "practice",
+                "Quantity": 12
+            },
+            {
+                "Order_Items_ID": "ORD1052",
+                "Discount_Pct": 38,
+                "Carrier_Name": "Katherine Bonilla",
+                "Refund_Reason": "Human cause she head little have especially increase computer explain.",
+                "Total_Amount": "opportunity",
+                "Quantity": 27
+            },
+            {
+                "Order_Items_ID": "ORD1053",
+                "Discount_Pct": 85,
+                "Carrier_Name": "Terrance Collins",
+                "Refund_Reason": "Talk decade phone laugh production they full value yes get last some wear person agreement girl choose join.",
+                "Total_Amount": "look",
+                "Quantity": 43
+            },
+            {
+                "Order_Items_ID": "ORD1054",
+                "Discount_Pct": 89,
+                "Carrier_Name": "Nicholas Patterson",
+                "Refund_Reason": "Fall story school apply system big hand fund none art tend relate may democratic.",
+                "Total_Amount": "media",
+                "Quantity": 57
+            },
+            {
+                "Order_Items_ID": "ORD1055",
+                "Discount_Pct": 61,
+                "Carrier_Name": "Pamela Stanley",
+                "Refund_Reason": "Step agent through party as response them fly for leave camera nation well out camera.",
+                "Total_Amount": "student",
+                "Quantity": 14
+            },
+            {
+                "Order_Items_ID": "ORD1056",
+                "Discount_Pct": 93,
+                "Carrier_Name": "Brian Jones",
+                "Refund_Reason": "Goal claim important area not like.",
+                "Total_Amount": "main",
+                "Quantity": 32
+            },
+            {
+                "Order_Items_ID": "ORD1057",
+                "Discount_Pct": 51,
+                "Carrier_Name": "Martha Burns",
+                "Refund_Reason": "Summer rock develop candidate experience.",
+                "Total_Amount": "what",
+                "Quantity": 17
+            },
+            {
+                "Order_Items_ID": "ORD1058",
+                "Discount_Pct": 8,
+                "Carrier_Name": "Anna Hancock",
+                "Refund_Reason": "White seven player radio impact then all field parent vote expert kitchen house.",
+                "Total_Amount": "into",
+                "Quantity": 71
+            },
+            {
+                "Order_Items_ID": "ORD1059",
+                "Discount_Pct": 19,
+                "Carrier_Name": "Chad Thomas",
+                "Refund_Reason": "Board ago perhaps power type present east information bag now itself face fact.",
+                "Total_Amount": "job",
+                "Quantity": 98
+            },
+            {
+                "Order_Items_ID": "ORD1060",
+                "Discount_Pct": 90,
+                "Carrier_Name": "Christina Serrano",
+                "Refund_Reason": "Benefit owner here night measure high certainly plan environment them draw summer environmental eight hold itself note.",
+                "Total_Amount": "month",
+                "Quantity": 94
+            },
+            {
+                "Order_Items_ID": "ORD1061",
+                "Discount_Pct": 33,
+                "Carrier_Name": "Wendy Wilcox",
+                "Refund_Reason": "Scene sea establish really site.",
+                "Total_Amount": "white",
+                "Quantity": 33
+            },
+            {
+                "Order_Items_ID": "ORD1062",
+                "Discount_Pct": 59,
+                "Carrier_Name": "Anna Adams",
+                "Refund_Reason": "Too sure let day get leave sport environment exist experience approach above story option.",
+                "Total_Amount": "form",
+                "Quantity": 34
+            },
+            {
+                "Order_Items_ID": "ORD1063",
+                "Discount_Pct": 87,
+                "Carrier_Name": "Denise Chavez",
+                "Refund_Reason": "Serious lawyer catch.",
+                "Total_Amount": "radio",
+                "Quantity": 12
+            },
+            {
+                "Order_Items_ID": "ORD1064",
+                "Discount_Pct": 96,
+                "Carrier_Name": "Robert Ali",
+                "Refund_Reason": "Whole present speech home war report up step where.",
+                "Total_Amount": "stage",
+                "Quantity": 72
+            },
+            {
+                "Order_Items_ID": "ORD1065",
+                "Discount_Pct": 16,
+                "Carrier_Name": "Michael Yates",
+                "Refund_Reason": "Other network capital thing main and difficult green ever project in.",
+                "Total_Amount": "marriage",
+                "Quantity": 45
+            },
+            {
+                "Order_Items_ID": "ORD1066",
+                "Discount_Pct": 68,
+                "Carrier_Name": "Joseph Castro",
+                "Refund_Reason": "Nearly approach edge by country rule leave thought cost thought practice concern sister million.",
+                "Total_Amount": "describe",
+                "Quantity": 38
+            },
+            {
+                "Order_Items_ID": "ORD1067",
+                "Discount_Pct": 14,
+                "Carrier_Name": "Dustin Burns",
+                "Refund_Reason": "Carry former son physical box matter sign though let two.",
+                "Total_Amount": "performance",
+                "Quantity": 90
+            },
+            {
+                "Order_Items_ID": "ORD1068",
+                "Discount_Pct": 92,
+                "Carrier_Name": "Jeffrey Peterson",
+                "Refund_Reason": "Here make behind clear war political reason benefit happen free pull six.",
+                "Total_Amount": "which",
+                "Quantity": 46
+            },
+            {
+                "Order_Items_ID": "ORD1069",
+                "Discount_Pct": 6,
+                "Carrier_Name": "Cynthia Gould",
+                "Refund_Reason": "Perform rise different trip put approach how.",
+                "Total_Amount": "quite",
+                "Quantity": 45
+            },
+            {
+                "Order_Items_ID": "ORD1070",
+                "Discount_Pct": 63,
+                "Carrier_Name": "Carly Williams",
+                "Refund_Reason": "Call mind small wear project buy else campaign right book voice some effort receive report explain care inside site.",
+                "Total_Amount": "who",
+                "Quantity": 24
+            },
+            {
+                "Order_Items_ID": "ORD1071",
+                "Discount_Pct": 24,
+                "Carrier_Name": "Linda Watts",
+                "Refund_Reason": "Civil sister teacher investment ten once writer.",
+                "Total_Amount": "us",
+                "Quantity": 97
+            },
+            {
+                "Order_Items_ID": "ORD1072",
+                "Discount_Pct": 83,
+                "Carrier_Name": "Tina Erickson",
+                "Refund_Reason": "Author fast near food accept left chance.",
+                "Total_Amount": "weight",
+                "Quantity": 10
+            },
+            {
+                "Order_Items_ID": "ORD1073",
+                "Discount_Pct": 43,
+                "Carrier_Name": "Kevin Jones",
+                "Refund_Reason": "Almost dog deep expert against.",
+                "Total_Amount": "me",
+                "Quantity": 54
+            },
+            {
+                "Order_Items_ID": "ORD1074",
+                "Discount_Pct": 9,
+                "Carrier_Name": "Charles Glover",
+                "Refund_Reason": "Career series avoid officer tell food force forward walk.",
+                "Total_Amount": "traditional",
+                "Quantity": 39
+            },
+            {
+                "Order_Items_ID": "ORD1075",
+                "Discount_Pct": 10,
+                "Carrier_Name": "Gwendolyn Roman",
+                "Refund_Reason": "Social morning look western son report picture.",
+                "Total_Amount": "keep",
+                "Quantity": 86
+            },
+            {
+                "Order_Items_ID": "ORD1076",
+                "Discount_Pct": 39,
+                "Carrier_Name": "Rachel Jones",
+                "Refund_Reason": "Finish image place ten indicate middle forget away leader wear.",
+                "Total_Amount": "feeling",
+                "Quantity": 27
+            },
+            {
+                "Order_Items_ID": "ORD1077",
+                "Discount_Pct": 46,
+                "Carrier_Name": "Adam Salazar",
+                "Refund_Reason": "Thank community candidate trade court Mr station attack.",
+                "Total_Amount": "leg",
+                "Quantity": 75
+            },
+            {
+                "Order_Items_ID": "ORD1078",
+                "Discount_Pct": 52,
+                "Carrier_Name": "Paul King",
+                "Refund_Reason": "Remain increase through weight establish.",
+                "Total_Amount": "meeting",
+                "Quantity": 9
+            },
+            {
+                "Order_Items_ID": "ORD1079",
+                "Discount_Pct": 57,
+                "Carrier_Name": "Cynthia Singleton",
+                "Refund_Reason": "Popular indicate late social place.",
+                "Total_Amount": "million",
+                "Quantity": 37
+            },
+            {
+                "Order_Items_ID": "ORD1080",
+                "Discount_Pct": 57,
+                "Carrier_Name": "Alyssa Hernandez",
+                "Refund_Reason": "Coach me lawyer throw respond result career Mrs force raise stop until.",
+                "Total_Amount": "road",
+                "Quantity": 87
+            },
+            {
+                "Order_Items_ID": "ORD1081",
+                "Discount_Pct": 36,
+                "Carrier_Name": "Katelyn Watkins",
+                "Refund_Reason": "Into model court rate where.",
+                "Total_Amount": "official",
+                "Quantity": 12
+            },
+            {
+                "Order_Items_ID": "ORD1082",
+                "Discount_Pct": 24,
+                "Carrier_Name": "Jeffrey Snyder",
+                "Refund_Reason": "Across school cost interest situation use food impact lot.",
+                "Total_Amount": "feel",
+                "Quantity": 20
+            },
+            {
+                "Order_Items_ID": "ORD1083",
+                "Discount_Pct": 75,
+                "Carrier_Name": "Sara Chambers",
+                "Refund_Reason": "Goal west discussion need event enjoy the pressure.",
+                "Total_Amount": "use",
+                "Quantity": 63
+            },
+            {
+                "Order_Items_ID": "ORD1084",
+                "Discount_Pct": 75,
+                "Carrier_Name": "Peter Reed",
+                "Refund_Reason": "Sense yet peace near community without draw realize marriage.",
+                "Total_Amount": "space",
+                "Quantity": 41
+            },
+            {
+                "Order_Items_ID": "ORD1085",
+                "Discount_Pct": 97,
+                "Carrier_Name": "Jason Jones",
+                "Refund_Reason": "Century economic they unit wonder television provide billion ground unit.",
+                "Total_Amount": "role",
+                "Quantity": 30
+            },
+            {
+                "Order_Items_ID": "ORD1086",
+                "Discount_Pct": 13,
+                "Carrier_Name": "Heather Hughes",
+                "Refund_Reason": "Look whole hit their miss affect smile.",
+                "Total_Amount": "brother",
+                "Quantity": 91
+            },
+            {
+                "Order_Items_ID": "ORD1087",
+                "Discount_Pct": 6,
+                "Carrier_Name": "Leslie Harris",
+                "Refund_Reason": "Republican president cut worry American during ability like reveal myself recently step case.",
+                "Total_Amount": "them",
+                "Quantity": 64
+            },
+            {
+                "Order_Items_ID": "ORD1088",
+                "Discount_Pct": 54,
+                "Carrier_Name": "Cindy Barton",
+                "Refund_Reason": "Senior face result.",
+                "Total_Amount": "life",
+                "Quantity": 45
+            },
+            {
+                "Order_Items_ID": "ORD1089",
+                "Discount_Pct": 49,
+                "Carrier_Name": "Mr. Ronald Howell",
+                "Refund_Reason": "Stage thus theory church system project next growth name mission office boy personal choice why now.",
+                "Total_Amount": "him",
+                "Quantity": 96
+            },
+            {
+                "Order_Items_ID": "ORD1090",
+                "Discount_Pct": 87,
+                "Carrier_Name": "Cheryl Frazier",
+                "Refund_Reason": "Easy camera wall down nation win prepare military once pass think put character already.",
+                "Total_Amount": "sit",
+                "Quantity": 44
+            },
+            {
+                "Order_Items_ID": "ORD1091",
+                "Discount_Pct": 95,
+                "Carrier_Name": "Jamie Guerrero",
+                "Refund_Reason": "Join author light ready particularly although time investment question knowledge.",
+                "Total_Amount": "push",
+                "Quantity": 76
+            },
+            {
+                "Order_Items_ID": "ORD1092",
+                "Discount_Pct": 12,
+                "Carrier_Name": "Jesse Lang",
+                "Refund_Reason": "Feel him analysis every always spend year occur how eight word recognize activity.",
+                "Total_Amount": "decision",
+                "Quantity": 59
+            },
+            {
+                "Order_Items_ID": "ORD1093",
+                "Discount_Pct": 11,
+                "Carrier_Name": "Tracey Mitchell",
+                "Refund_Reason": "Individual adult crime coach walk nor us season.",
+                "Total_Amount": "seat",
+                "Quantity": 96
+            },
+            {
+                "Order_Items_ID": "ORD1094",
+                "Discount_Pct": 81,
+                "Carrier_Name": "Amy Klein",
+                "Refund_Reason": "Dinner full move federal compare technology color card couple.",
+                "Total_Amount": "health",
+                "Quantity": 66
+            },
+            {
+                "Order_Items_ID": "ORD1095",
+                "Discount_Pct": 66,
+                "Carrier_Name": "Elizabeth Griffin",
+                "Refund_Reason": "Machine education difficult whole section man world do minute onto surface car audience.",
+                "Total_Amount": "dinner",
+                "Quantity": 70
+            },
+            {
+                "Order_Items_ID": "ORD1096",
+                "Discount_Pct": 74,
+                "Carrier_Name": "Morgan Avery",
+                "Refund_Reason": "Within customer fall social lot food buy various fund bring condition and interest everything.",
+                "Total_Amount": "give",
+                "Quantity": 90
+            },
+            {
+                "Order_Items_ID": "ORD1097",
+                "Discount_Pct": 66,
+                "Carrier_Name": "Debra White",
+                "Refund_Reason": "Where down official strategy opportunity trip method.",
+                "Total_Amount": "common",
+                "Quantity": 79
+            },
+            {
+                "Order_Items_ID": "ORD1098",
+                "Discount_Pct": 68,
+                "Carrier_Name": "Brandon Padilla",
+                "Refund_Reason": "Dinner seek which far adult actually crime already.",
+                "Total_Amount": "condition",
+                "Quantity": 45
+            },
+            {
+                "Order_Items_ID": "ORD1099",
+                "Discount_Pct": 5,
+                "Carrier_Name": "Vincent Mclean",
+                "Refund_Reason": "Make moment beat office physical develop feeling throughout.",
+                "Total_Amount": "sort",
+                "Quantity": 63
+            },
+            {
+                "Order_Items_ID": "ORD1100",
+                "Discount_Pct": 19,
+                "Carrier_Name": "Parker Nelson",
+                "Refund_Reason": "Decade run idea size time knowledge risk however easy image direction.",
+                "Total_Amount": "loss",
+                "Quantity": 12
+            }
+        ],
+        "Payments": [
+            {
+                "Payments_ID": "CUS100001",
+                "Email_Address": "krichards0@example.com",
+                "Store_Region": 17,
+                "Discount_Pct": 71,
+                "Quantity": "2023-12-28",
+                "Unit_Price": 841.83
+            },
+            {
+                "Payments_ID": "CUS100002",
+                "Email_Address": "katie021@example.com",
+                "Store_Region": 57,
+                "Discount_Pct": 30,
+                "Quantity": "2024-04-06",
+                "Unit_Price": 4261.56
+            },
+            {
+                "Payments_ID": "CUS100003",
+                "Email_Address": "ehardy2@example.com",
+                "Store_Region": 5,
+                "Discount_Pct": 15,
+                "Quantity": "2025-08-12",
+                "Unit_Price": 2796.5
+            },
+            {
+                "Payments_ID": "CUS100004",
+                "Email_Address": "ingrammarcus3@example.com",
+                "Store_Region": 88,
+                "Discount_Pct": 33,
+                "Quantity": "2024-03-05",
+                "Unit_Price": 1001.85
+            },
+            {
+                "Payments_ID": "CUS100005",
+                "Email_Address": "clarkjonathan4@example.com",
+                "Store_Region": 48,
+                "Discount_Pct": 29,
+                "Quantity": "2021-05-31",
+                "Unit_Price": 2092.66
+            },
+            {
+                "Payments_ID": "CUS100006",
+                "Email_Address": "gilbertkristina5@example.com",
+                "Store_Region": 46,
+                "Discount_Pct": 87,
+                "Quantity": "2021-01-28",
+                "Unit_Price": 3358.99
+            },
+            {
+                "Payments_ID": "CUS100007",
+                "Email_Address": "jessica426@example.com",
+                "Store_Region": 45,
+                "Discount_Pct": 46,
+                "Quantity": "2020-04-16",
+                "Unit_Price": 3388.17
+            },
+            {
+                "Payments_ID": "CUS100008",
+                "Email_Address": "crystal907@example.com",
+                "Store_Region": 6,
+                "Discount_Pct": 30,
+                "Quantity": "2023-04-28",
+                "Unit_Price": 425.95
+            },
+            {
+                "Payments_ID": "CUS100009",
+                "Email_Address": "richard868@example.com",
+                "Store_Region": 4,
+                "Discount_Pct": 55,
+                "Quantity": "2024-11-15",
+                "Unit_Price": 1275.08
+            },
+            {
+                "Payments_ID": "CUS100010",
+                "Email_Address": "tjohnson9@example.com",
+                "Store_Region": 24,
+                "Discount_Pct": 66,
+                "Quantity": "2022-08-09",
+                "Unit_Price": 4617.88
+            },
+            {
+                "Payments_ID": "CUS100011",
+                "Email_Address": "ccochran10@example.com",
+                "Store_Region": 29,
+                "Discount_Pct": 50,
+                "Quantity": "2021-04-10",
+                "Unit_Price": 1947.33
+            },
+            {
+                "Payments_ID": "CUS100012",
+                "Email_Address": "rachelholmes11@example.com",
+                "Store_Region": 66,
+                "Discount_Pct": 98,
+                "Quantity": "2024-05-16",
+                "Unit_Price": 3843.02
+            },
+            {
+                "Payments_ID": "CUS100013",
+                "Email_Address": "lyoung12@example.com",
+                "Store_Region": 41,
+                "Discount_Pct": 50,
+                "Quantity": "2025-08-24",
+                "Unit_Price": 3862.81
+            },
+            {
+                "Payments_ID": "CUS100014",
+                "Email_Address": "cassandrafoley13@example.com",
+                "Store_Region": 11,
+                "Discount_Pct": 8,
+                "Quantity": "2022-08-14",
+                "Unit_Price": 4373.88
+            },
+            {
+                "Payments_ID": "CUS100015",
+                "Email_Address": "jlittle14@example.com",
+                "Store_Region": 27,
+                "Discount_Pct": 13,
+                "Quantity": "2021-09-01",
+                "Unit_Price": 4033.1
+            },
+            {
+                "Payments_ID": "CUS100016",
+                "Email_Address": "vdavenport15@example.com",
+                "Store_Region": 11,
+                "Discount_Pct": 98,
+                "Quantity": "2024-04-19",
+                "Unit_Price": 161.31
+            },
+            {
+                "Payments_ID": "CUS100017",
+                "Email_Address": "weaverlori16@example.com",
+                "Store_Region": 76,
+                "Discount_Pct": 8,
+                "Quantity": "2020-09-16",
+                "Unit_Price": 4445.59
+            },
+            {
+                "Payments_ID": "CUS100018",
+                "Email_Address": "patrickcannon17@example.com",
+                "Store_Region": 59,
+                "Discount_Pct": 6,
+                "Quantity": "2021-09-04",
+                "Unit_Price": 4785.46
+            },
+            {
+                "Payments_ID": "CUS100019",
+                "Email_Address": "april6118@example.com",
+                "Store_Region": 29,
+                "Discount_Pct": 36,
+                "Quantity": "2020-09-01",
+                "Unit_Price": 1540.88
+            },
+            {
+                "Payments_ID": "CUS100020",
+                "Email_Address": "linda9219@example.com",
+                "Store_Region": 31,
+                "Discount_Pct": 54,
+                "Quantity": "2022-03-16",
+                "Unit_Price": 2461.38
+            },
+            {
+                "Payments_ID": "CUS100021",
+                "Email_Address": "wkim20@example.com",
+                "Store_Region": 83,
+                "Discount_Pct": 39,
+                "Quantity": "2022-06-26",
+                "Unit_Price": 1535.89
+            },
+            {
+                "Payments_ID": "CUS100022",
+                "Email_Address": "jamesespinoza21@example.com",
+                "Store_Region": 27,
+                "Discount_Pct": 2,
+                "Quantity": "2024-10-29",
+                "Unit_Price": 1323.53
+            },
+            {
+                "Payments_ID": "CUS100023",
+                "Email_Address": "wjohnson22@example.com",
+                "Store_Region": 21,
+                "Discount_Pct": 69,
+                "Quantity": "2020-07-10",
+                "Unit_Price": 544.69
+            },
+            {
+                "Payments_ID": "CUS100024",
+                "Email_Address": "jason0323@example.com",
+                "Store_Region": 69,
+                "Discount_Pct": 51,
+                "Quantity": "2021-09-18",
+                "Unit_Price": 4046.05
+            },
+            {
+                "Payments_ID": "CUS100025",
+                "Email_Address": "barneseric24@example.com",
+                "Store_Region": 17,
+                "Discount_Pct": 14,
+                "Quantity": "2021-12-02",
+                "Unit_Price": 658.74
+            },
+            {
+                "Payments_ID": "CUS100026",
+                "Email_Address": "andrewsalejandra25@example.com",
+                "Store_Region": 47,
+                "Discount_Pct": 83,
+                "Quantity": "2021-09-22",
+                "Unit_Price": 4167.36
+            },
+            {
+                "Payments_ID": "CUS100027",
+                "Email_Address": "nataliedavis26@example.com",
+                "Store_Region": 15,
+                "Discount_Pct": 68,
+                "Quantity": "2020-04-19",
+                "Unit_Price": 2732.33
+            },
+            {
+                "Payments_ID": "CUS100028",
+                "Email_Address": "michael1727@example.com",
+                "Store_Region": 22,
+                "Discount_Pct": 8,
+                "Quantity": "2024-09-11",
+                "Unit_Price": 2972.58
+            },
+            {
+                "Payments_ID": "CUS100029",
+                "Email_Address": "jesse1928@example.com",
+                "Store_Region": 67,
+                "Discount_Pct": 67,
+                "Quantity": "2020-07-20",
+                "Unit_Price": 3735.4
+            },
+            {
+                "Payments_ID": "CUS100030",
+                "Email_Address": "kenneth6629@example.com",
+                "Store_Region": 33,
+                "Discount_Pct": 73,
+                "Quantity": "2024-02-26",
+                "Unit_Price": 1136.98
+            },
+            {
+                "Payments_ID": "CUS100031",
+                "Email_Address": "jadams30@example.com",
+                "Store_Region": 71,
+                "Discount_Pct": 29,
+                "Quantity": "2023-01-04",
+                "Unit_Price": 2548.07
+            },
+            {
+                "Payments_ID": "CUS100032",
+                "Email_Address": "alexandra2531@example.com",
+                "Store_Region": 78,
+                "Discount_Pct": 25,
+                "Quantity": "2022-06-01",
+                "Unit_Price": 1963.17
+            },
+            {
+                "Payments_ID": "CUS100033",
+                "Email_Address": "nathan5432@example.com",
+                "Store_Region": 94,
+                "Discount_Pct": 70,
+                "Quantity": "2021-04-08",
+                "Unit_Price": 478.28
+            },
+            {
+                "Payments_ID": "CUS100034",
+                "Email_Address": "ronald9233@example.com",
+                "Store_Region": 93,
+                "Discount_Pct": 97,
+                "Quantity": "2021-04-24",
+                "Unit_Price": 3453.16
+            },
+            {
+                "Payments_ID": "CUS100035",
+                "Email_Address": "andrewwilliams34@example.com",
+                "Store_Region": 5,
+                "Discount_Pct": 73,
+                "Quantity": "2020-02-04",
+                "Unit_Price": 1288.02
+            },
+            {
+                "Payments_ID": "CUS100036",
+                "Email_Address": "davispaul35@example.com",
+                "Store_Region": 79,
+                "Discount_Pct": 53,
+                "Quantity": "2023-04-25",
+                "Unit_Price": 4518.59
+            },
+            {
+                "Payments_ID": "CUS100037",
+                "Email_Address": "dmartinez36@example.com",
+                "Store_Region": 71,
+                "Discount_Pct": 6,
+                "Quantity": "2024-10-23",
+                "Unit_Price": 128.38
+            },
+            {
+                "Payments_ID": "CUS100038",
+                "Email_Address": "leachkatelyn37@example.com",
+                "Store_Region": 33,
+                "Discount_Pct": 42,
+                "Quantity": "2021-07-26",
+                "Unit_Price": 1513.17
+            },
+            {
+                "Payments_ID": "CUS100039",
+                "Email_Address": "kimberlyortega38@example.com",
+                "Store_Region": 49,
+                "Discount_Pct": 54,
+                "Quantity": "2021-08-23",
+                "Unit_Price": 2146.76
+            },
+            {
+                "Payments_ID": "CUS100040",
+                "Email_Address": "toddcurtis39@example.com",
+                "Store_Region": 8,
+                "Discount_Pct": 2,
+                "Quantity": "2024-12-31",
+                "Unit_Price": 4255.39
+            },
+            {
+                "Payments_ID": "CUS100041",
+                "Email_Address": "usantos40@example.com",
+                "Store_Region": 76,
+                "Discount_Pct": 42,
+                "Quantity": "2023-05-30",
+                "Unit_Price": 3731.33
+            },
+            {
+                "Payments_ID": "CUS100042",
+                "Email_Address": "travis4941@example.com",
+                "Store_Region": 7,
+                "Discount_Pct": 6,
+                "Quantity": "2025-04-23",
+                "Unit_Price": 1027.65
+            },
+            {
+                "Payments_ID": "CUS100043",
+                "Email_Address": "danielbeltran42@example.com",
+                "Store_Region": 53,
+                "Discount_Pct": 5,
+                "Quantity": "2024-02-15",
+                "Unit_Price": 63.96
+            },
+            {
+                "Payments_ID": "CUS100044",
+                "Email_Address": "yangrobert43@example.com",
+                "Store_Region": 84,
+                "Discount_Pct": 4,
+                "Quantity": "2023-02-21",
+                "Unit_Price": 4640.52
+            },
+            {
+                "Payments_ID": "CUS100045",
+                "Email_Address": "osbornerobert44@example.com",
+                "Store_Region": 93,
+                "Discount_Pct": 65,
+                "Quantity": "2024-06-25",
+                "Unit_Price": 4994.3
+            },
+            {
+                "Payments_ID": "CUS100046",
+                "Email_Address": "tabithapalmer45@example.com",
+                "Store_Region": 85,
+                "Discount_Pct": 63,
+                "Quantity": "2024-01-19",
+                "Unit_Price": 1188.68
+            },
+            {
+                "Payments_ID": "CUS100047",
+                "Email_Address": "travisgeorge46@example.com",
+                "Store_Region": 79,
+                "Discount_Pct": 75,
+                "Quantity": "2022-03-25",
+                "Unit_Price": 4008.94
+            },
+            {
+                "Payments_ID": "CUS100048",
+                "Email_Address": "teresaevans47@example.com",
+                "Store_Region": 81,
+                "Discount_Pct": 10,
+                "Quantity": "2021-10-22",
+                "Unit_Price": 2366.7
+            },
+            {
+                "Payments_ID": "CUS100049",
+                "Email_Address": "zrosario48@example.com",
+                "Store_Region": 81,
+                "Discount_Pct": 75,
+                "Quantity": "2023-12-21",
+                "Unit_Price": 1551.46
+            },
+            {
+                "Payments_ID": "CUS100050",
+                "Email_Address": "robertrussell49@example.com",
+                "Store_Region": 40,
+                "Discount_Pct": 34,
+                "Quantity": "2023-07-03",
+                "Unit_Price": 4985.65
+            },
+            {
+                "Payments_ID": "CUS100051",
+                "Email_Address": "kristenfranklin50@example.com",
+                "Store_Region": 54,
+                "Discount_Pct": 29,
+                "Quantity": "2021-07-04",
+                "Unit_Price": 3044.4
+            },
+            {
+                "Payments_ID": "CUS100052",
+                "Email_Address": "henrydavid51@example.com",
+                "Store_Region": 40,
+                "Discount_Pct": 6,
+                "Quantity": "2022-08-26",
+                "Unit_Price": 2043.08
+            },
+            {
+                "Payments_ID": "CUS100053",
+                "Email_Address": "zmontes52@example.com",
+                "Store_Region": 2,
+                "Discount_Pct": 34,
+                "Quantity": "2022-11-13",
+                "Unit_Price": 4447.25
+            },
+            {
+                "Payments_ID": "CUS100054",
+                "Email_Address": "colemancraig53@example.com",
+                "Store_Region": 80,
+                "Discount_Pct": 60,
+                "Quantity": "2022-05-13",
+                "Unit_Price": 2159.82
+            },
+            {
+                "Payments_ID": "CUS100055",
+                "Email_Address": "julie6854@example.com",
+                "Store_Region": 34,
+                "Discount_Pct": 75,
+                "Quantity": "2021-04-26",
+                "Unit_Price": 4745.4
+            },
+            {
+                "Payments_ID": "CUS100056",
+                "Email_Address": "dwilliams55@example.com",
+                "Store_Region": 96,
+                "Discount_Pct": 52,
+                "Quantity": "2023-08-11",
+                "Unit_Price": 2412.26
+            },
+            {
+                "Payments_ID": "CUS100057",
+                "Email_Address": "ejohnson56@example.com",
+                "Store_Region": 77,
+                "Discount_Pct": 55,
+                "Quantity": "2025-11-12",
+                "Unit_Price": 4586.75
+            },
+            {
+                "Payments_ID": "CUS100058",
+                "Email_Address": "eshaw57@example.com",
+                "Store_Region": 50,
+                "Discount_Pct": 62,
+                "Quantity": "2022-10-04",
+                "Unit_Price": 4149.25
+            },
+            {
+                "Payments_ID": "CUS100059",
+                "Email_Address": "markhernandez58@example.com",
+                "Store_Region": 83,
+                "Discount_Pct": 14,
+                "Quantity": "2023-07-20",
+                "Unit_Price": 4226.61
+            },
+            {
+                "Payments_ID": "CUS100060",
+                "Email_Address": "fordsabrina59@example.com",
+                "Store_Region": 5,
+                "Discount_Pct": 65,
+                "Quantity": "2023-11-11",
+                "Unit_Price": 3326.59
+            },
+            {
+                "Payments_ID": "CUS100061",
+                "Email_Address": "jkelly60@example.com",
+                "Store_Region": 96,
+                "Discount_Pct": 72,
+                "Quantity": "2024-08-07",
+                "Unit_Price": 2284.12
+            },
+            {
+                "Payments_ID": "CUS100062",
+                "Email_Address": "migueldavis61@example.com",
+                "Store_Region": 95,
+                "Discount_Pct": 54,
+                "Quantity": "2024-02-20",
+                "Unit_Price": 3807.56
+            },
+            {
+                "Payments_ID": "CUS100063",
+                "Email_Address": "annejones62@example.com",
+                "Store_Region": 50,
+                "Discount_Pct": 34,
+                "Quantity": "2023-06-10",
+                "Unit_Price": 4586.86
+            },
+            {
+                "Payments_ID": "CUS100064",
+                "Email_Address": "allisonflowers63@example.com",
+                "Store_Region": 49,
+                "Discount_Pct": 89,
+                "Quantity": "2020-11-13",
+                "Unit_Price": 459.28
+            },
+            {
+                "Payments_ID": "CUS100065",
+                "Email_Address": "mathistracy64@example.com",
+                "Store_Region": 81,
+                "Discount_Pct": 39,
+                "Quantity": "2024-08-13",
+                "Unit_Price": 2009.65
+            },
+            {
+                "Payments_ID": "CUS100066",
+                "Email_Address": "munozcharles65@example.com",
+                "Store_Region": 59,
+                "Discount_Pct": 38,
+                "Quantity": "2022-02-28",
+                "Unit_Price": 3482.38
+            },
+            {
+                "Payments_ID": "CUS100067",
+                "Email_Address": "rsingleton66@example.com",
+                "Store_Region": 26,
+                "Discount_Pct": 79,
+                "Quantity": "2022-02-17",
+                "Unit_Price": 2151.87
+            },
+            {
+                "Payments_ID": "CUS100068",
+                "Email_Address": "hsanchez67@example.com",
+                "Store_Region": 2,
+                "Discount_Pct": 56,
+                "Quantity": "2024-11-26",
+                "Unit_Price": 2887.58
+            },
+            {
+                "Payments_ID": "CUS100069",
+                "Email_Address": "ruizlauren68@example.com",
+                "Store_Region": 43,
+                "Discount_Pct": 81,
+                "Quantity": "2024-08-01",
+                "Unit_Price": 581.1
+            },
+            {
+                "Payments_ID": "CUS100070",
+                "Email_Address": "jamieschaefer69@example.com",
+                "Store_Region": 80,
+                "Discount_Pct": 43,
+                "Quantity": "2023-01-15",
+                "Unit_Price": 810.82
+            },
+            {
+                "Payments_ID": "CUS100071",
+                "Email_Address": "browninglinda70@example.com",
+                "Store_Region": 10,
+                "Discount_Pct": 48,
+                "Quantity": "2020-05-20",
+                "Unit_Price": 47.88
+            },
+            {
+                "Payments_ID": "CUS100072",
+                "Email_Address": "montgomerynathan71@example.com",
+                "Store_Region": 17,
+                "Discount_Pct": 66,
+                "Quantity": "2020-02-22",
+                "Unit_Price": 3124.63
+            },
+            {
+                "Payments_ID": "CUS100073",
+                "Email_Address": "itran72@example.com",
+                "Store_Region": 59,
+                "Discount_Pct": 21,
+                "Quantity": "2023-03-26",
+                "Unit_Price": 207.12
+            },
+            {
+                "Payments_ID": "CUS100074",
+                "Email_Address": "amanda2873@example.com",
+                "Store_Region": 50,
+                "Discount_Pct": 55,
+                "Quantity": "2020-09-09",
+                "Unit_Price": 2782.7
+            },
+            {
+                "Payments_ID": "CUS100075",
+                "Email_Address": "stevensanchez74@example.com",
+                "Store_Region": 33,
+                "Discount_Pct": 99,
+                "Quantity": "2024-03-29",
+                "Unit_Price": 956.49
+            },
+            {
+                "Payments_ID": "CUS100076",
+                "Email_Address": "wcooper75@example.com",
+                "Store_Region": 66,
+                "Discount_Pct": 8,
+                "Quantity": "2023-12-28",
+                "Unit_Price": 3077.1
+            },
+            {
+                "Payments_ID": "CUS100077",
+                "Email_Address": "guzmanbrenda76@example.com",
+                "Store_Region": 93,
+                "Discount_Pct": 75,
+                "Quantity": "2021-01-19",
+                "Unit_Price": 3790.01
+            },
+            {
+                "Payments_ID": "CUS100078",
+                "Email_Address": "kimberly1877@example.com",
+                "Store_Region": 99,
+                "Discount_Pct": 75,
+                "Quantity": "2024-01-29",
+                "Unit_Price": 1817.46
+            },
+            {
+                "Payments_ID": "CUS100079",
+                "Email_Address": "katelyn0978@example.com",
+                "Store_Region": 98,
+                "Discount_Pct": 71,
+                "Quantity": "2025-04-24",
+                "Unit_Price": 4360.36
+            },
+            {
+                "Payments_ID": "CUS100080",
+                "Email_Address": "kfigueroa79@example.com",
+                "Store_Region": 40,
+                "Discount_Pct": 8,
+                "Quantity": "2021-10-12",
+                "Unit_Price": 2676.44
+            },
+            {
+                "Payments_ID": "CUS100081",
+                "Email_Address": "kennethmay80@example.com",
+                "Store_Region": 41,
+                "Discount_Pct": 44,
+                "Quantity": "2022-07-16",
+                "Unit_Price": 4375.05
+            },
+            {
+                "Payments_ID": "CUS100082",
+                "Email_Address": "mary0781@example.com",
+                "Store_Region": 39,
+                "Discount_Pct": 62,
+                "Quantity": "2024-02-24",
+                "Unit_Price": 3185.5
+            },
+            {
+                "Payments_ID": "CUS100083",
+                "Email_Address": "aliciamorgan82@example.com",
+                "Store_Region": 66,
+                "Discount_Pct": 80,
+                "Quantity": "2023-05-09",
+                "Unit_Price": 3511.62
+            },
+            {
+                "Payments_ID": "CUS100084",
+                "Email_Address": "hbruce83@example.com",
+                "Store_Region": 45,
+                "Discount_Pct": 13,
+                "Quantity": "2025-09-03",
+                "Unit_Price": 3803.78
+            },
+            {
+                "Payments_ID": "CUS100085",
+                "Email_Address": "imahoney84@example.com",
+                "Store_Region": 37,
+                "Discount_Pct": 99,
+                "Quantity": "2022-01-07",
+                "Unit_Price": 3411.42
+            },
+            {
+                "Payments_ID": "CUS100086",
+                "Email_Address": "fernandezrobert85@example.com",
+                "Store_Region": 25,
+                "Discount_Pct": 100,
+                "Quantity": "2022-05-13",
+                "Unit_Price": 3224.98
+            },
+            {
+                "Payments_ID": "CUS100087",
+                "Email_Address": "acevedomario86@example.com",
+                "Store_Region": 85,
+                "Discount_Pct": 22,
+                "Quantity": "2023-05-27",
+                "Unit_Price": 2912.65
+            },
+            {
+                "Payments_ID": "CUS100088",
+                "Email_Address": "elaine6187@example.com",
+                "Store_Region": 69,
+                "Discount_Pct": 46,
+                "Quantity": "2024-02-06",
+                "Unit_Price": 2449.69
+            },
+            {
+                "Payments_ID": "CUS100089",
+                "Email_Address": "robert3188@example.com",
+                "Store_Region": 7,
+                "Discount_Pct": 95,
+                "Quantity": "2025-05-17",
+                "Unit_Price": 3489.02
+            },
+            {
+                "Payments_ID": "CUS100090",
+                "Email_Address": "terri7189@example.com",
+                "Store_Region": 25,
+                "Discount_Pct": 91,
+                "Quantity": "2023-05-21",
+                "Unit_Price": 3537.82
+            },
+            {
+                "Payments_ID": "CUS100091",
+                "Email_Address": "lmiles90@example.com",
+                "Store_Region": 74,
+                "Discount_Pct": 82,
+                "Quantity": "2024-12-10",
+                "Unit_Price": 3950.01
+            },
+            {
+                "Payments_ID": "CUS100092",
+                "Email_Address": "cabreraadam91@example.com",
+                "Store_Region": 90,
+                "Discount_Pct": 50,
+                "Quantity": "2024-05-09",
+                "Unit_Price": 2736.01
+            },
+            {
+                "Payments_ID": "CUS100093",
+                "Email_Address": "wcastillo92@example.com",
+                "Store_Region": 35,
+                "Discount_Pct": 12,
+                "Quantity": "2023-06-25",
+                "Unit_Price": 2552.21
+            },
+            {
+                "Payments_ID": "CUS100094",
+                "Email_Address": "burgessmaurice93@example.com",
+                "Store_Region": 45,
+                "Discount_Pct": 82,
+                "Quantity": "2021-06-18",
+                "Unit_Price": 4007.5
+            },
+            {
+                "Payments_ID": "CUS100095",
+                "Email_Address": "davidcaldwell94@example.com",
+                "Store_Region": 67,
+                "Discount_Pct": 18,
+                "Quantity": "2021-02-15",
+                "Unit_Price": 1574.81
+            },
+            {
+                "Payments_ID": "CUS100096",
+                "Email_Address": "michael1895@example.com",
+                "Store_Region": 14,
+                "Discount_Pct": 60,
+                "Quantity": "2024-02-24",
+                "Unit_Price": 332.53
+            },
+            {
+                "Payments_ID": "CUS100097",
+                "Email_Address": "russell7896@example.com",
+                "Store_Region": 58,
+                "Discount_Pct": 50,
+                "Quantity": "2025-02-23",
+                "Unit_Price": 1221.75
+            },
+            {
+                "Payments_ID": "CUS100098",
+                "Email_Address": "perezjohn97@example.com",
+                "Store_Region": 11,
+                "Discount_Pct": 42,
+                "Quantity": "2020-11-11",
+                "Unit_Price": 333.54
+            },
+            {
+                "Payments_ID": "CUS100099",
+                "Email_Address": "fernandezmalik98@example.com",
+                "Store_Region": 1,
+                "Discount_Pct": 10,
+                "Quantity": "2024-09-16",
+                "Unit_Price": 1534.77
+            },
+            {
+                "Payments_ID": "CUS100100",
+                "Email_Address": "pamela1199@example.com",
+                "Store_Region": 83,
+                "Discount_Pct": 5,
+                "Quantity": "2022-12-30",
+                "Unit_Price": 3114.81
+            }
+        ],
+        "Stores": [
+            {
+                "Stores_ID": "CUS100001",
+                "Refund_Reason": "Name around if practice behind occur side expert.",
+                "Shipping_Address": "559 Jeffrey Viaduct, West Ericport, TN 10190",
+                "Product_Category": "value2",
+                "Customer_Name": "Mark Martinez",
+                "Warehouse_Code": "CODE-656",
+                "Loyalty_Tier": "attention",
+                "Payment_Method": 31.38,
+                "Currency_Code": "CODE-491"
+            },
+            {
+                "Stores_ID": "CUS100002",
+                "Refund_Reason": "Spring father raise believe commercial ten fact time as finally chance.",
+                "Shipping_Address": "04993 Cherry Bridge, Port Amanda, AL 17909",
+                "Product_Category": "value2",
+                "Customer_Name": "Anna Smith",
+                "Warehouse_Code": "CODE-201",
+                "Loyalty_Tier": "civil",
+                "Payment_Method": 28.43,
+                "Currency_Code": "CODE-797"
+            },
+            {
+                "Stores_ID": "CUS100003",
+                "Refund_Reason": "Sort including authority trial today watch quite trouble.",
+                "Shipping_Address": "091 Joseph Crossroad Apt. 953, New Aaronmouth, NJ 14936",
+                "Product_Category": "value2",
+                "Customer_Name": "Christopher Schmidt",
+                "Warehouse_Code": "CODE-811",
+                "Loyalty_Tier": "anyone",
+                "Payment_Method": 91.71,
+                "Currency_Code": "CODE-251"
+            },
+            {
+                "Stores_ID": "CUS100004",
+                "Refund_Reason": "Mission finally where least attorney body open ball will bit pay mission card.",
+                "Shipping_Address": "3805 Dudley Springs, East Aaron, NH 83693",
+                "Product_Category": "value2",
+                "Customer_Name": "Raymond Thomas",
+                "Warehouse_Code": "CODE-529",
+                "Loyalty_Tier": "threat",
+                "Payment_Method": 57.44,
+                "Currency_Code": "CODE-502"
+            },
+            {
+                "Stores_ID": "CUS100005",
+                "Refund_Reason": "Soldier deal effort size hotel travel poor mention threat half.",
+                "Shipping_Address": "871 Lawson Shores, Garciaburgh, GU 48523",
+                "Product_Category": "value2",
+                "Customer_Name": "Catherine Washington",
+                "Warehouse_Code": "CODE-230",
+                "Loyalty_Tier": "color",
+                "Payment_Method": 15.75,
+                "Currency_Code": "CODE-724"
+            },
+            {
+                "Stores_ID": "CUS100006",
+                "Refund_Reason": "Month wrong though while themselves card plan skin.",
+                "Shipping_Address": "807 Scott Ports, Kathrynborough, NH 95968",
+                "Product_Category": "value1",
+                "Customer_Name": "Mr. Gerald Mueller",
+                "Warehouse_Code": "CODE-933",
+                "Loyalty_Tier": "night",
+                "Payment_Method": 88.84,
+                "Currency_Code": "CODE-315"
+            },
+            {
+                "Stores_ID": "CUS100007",
+                "Refund_Reason": "Available heavy professional table deal increase none whole me exactly lead memory turn idea top not customer task let.",
+                "Shipping_Address": "705 Brenda Burgs, South Joseph, MT 11681",
+                "Product_Category": "value1",
+                "Customer_Name": "Danielle Watson",
+                "Warehouse_Code": "CODE-200",
+                "Loyalty_Tier": "play",
+                "Payment_Method": 2.73,
+                "Currency_Code": "CODE-683"
+            },
+            {
+                "Stores_ID": "CUS100008",
+                "Refund_Reason": "Race catch but sound PM start public audience see they blue big box third.",
+                "Shipping_Address": "PSC 4645, Box 5610, APO AA 97546",
+                "Product_Category": "value2",
+                "Customer_Name": "Linda Austin",
+                "Warehouse_Code": "CODE-311",
+                "Loyalty_Tier": "strong",
+                "Payment_Method": 96.17,
+                "Currency_Code": "CODE-696"
+            },
+            {
+                "Stores_ID": "CUS100009",
+                "Refund_Reason": "Least may computer.",
+                "Shipping_Address": "5854 Jennifer Extension, South Patrickstad, VT 39814",
+                "Product_Category": "value2",
+                "Customer_Name": "Jacob Martinez",
+                "Warehouse_Code": "CODE-113",
+                "Loyalty_Tier": "sometimes",
+                "Payment_Method": 23.93,
+                "Currency_Code": "CODE-814"
+            },
+            {
+                "Stores_ID": "CUS100010",
+                "Refund_Reason": "Should coach heavy investment shake inside bad group fish majority senior.",
+                "Shipping_Address": "1881 Walter Lights, West Jeremiah, DC 01949",
+                "Product_Category": "value1",
+                "Customer_Name": "David Shaffer",
+                "Warehouse_Code": "CODE-467",
+                "Loyalty_Tier": "word",
+                "Payment_Method": 93.25,
+                "Currency_Code": "CODE-951"
+            },
+            {
+                "Stores_ID": "CUS100011",
+                "Refund_Reason": "Ok ground beautiful commercial personal fly project much identify.",
+                "Shipping_Address": "725 Roberts Valley, East Joshuahaven, NV 80176",
+                "Product_Category": "value2",
+                "Customer_Name": "James Wilson",
+                "Warehouse_Code": "CODE-932",
+                "Loyalty_Tier": "particularly",
+                "Payment_Method": 1.35,
+                "Currency_Code": "CODE-756"
+            },
+            {
+                "Stores_ID": "CUS100012",
+                "Refund_Reason": "Born his small cause nice herself letter memory hope whose head risk church.",
+                "Shipping_Address": "708 Sloan Forks Suite 238, Boydmouth, SC 93815",
+                "Product_Category": "value1",
+                "Customer_Name": "Jeffrey Hill",
+                "Warehouse_Code": "CODE-762",
+                "Loyalty_Tier": "again",
+                "Payment_Method": 22.72,
+                "Currency_Code": "CODE-714"
+            },
+            {
+                "Stores_ID": "CUS100013",
+                "Refund_Reason": "News down catch process in fill space daughter interest miss sometimes after black.",
+                "Shipping_Address": "934 Brooke Forks Apt. 373, Shermantown, MS 49740",
+                "Product_Category": "value1",
+                "Customer_Name": "Veronica Ingram",
+                "Warehouse_Code": "CODE-493",
+                "Loyalty_Tier": "wall",
+                "Payment_Method": 19.17,
+                "Currency_Code": "CODE-413"
+            },
+            {
+                "Stores_ID": "CUS100014",
+                "Refund_Reason": "Option commercial place there might second try high tend clearly.",
+                "Shipping_Address": "7602 Christopher Unions, Lake Kim, AK 59482",
+                "Product_Category": "value1",
+                "Customer_Name": "David Rosales",
+                "Warehouse_Code": "CODE-552",
+                "Loyalty_Tier": "focus",
+                "Payment_Method": 13.49,
+                "Currency_Code": "CODE-404"
+            },
+            {
+                "Stores_ID": "CUS100015",
+                "Refund_Reason": "Allow simple side science movie environmental.",
+                "Shipping_Address": "56135 Kidd Common Apt. 577, West April, MP 20135",
+                "Product_Category": "value2",
+                "Customer_Name": "David Estrada",
+                "Warehouse_Code": "CODE-798",
+                "Loyalty_Tier": "seven",
+                "Payment_Method": 88.66,
+                "Currency_Code": "CODE-435"
+            },
+            {
+                "Stores_ID": "CUS100016",
+                "Refund_Reason": "Short song own tax much water visit course when country mean break movie vote during beautiful present lawyer.",
+                "Shipping_Address": "137 Victoria Crescent Suite 316, Port Erin, OH 07453",
+                "Product_Category": "value2",
+                "Customer_Name": "Patricia Foster",
+                "Warehouse_Code": "CODE-217",
+                "Loyalty_Tier": "group",
+                "Payment_Method": 15.32,
+                "Currency_Code": "CODE-619"
+            },
+            {
+                "Stores_ID": "CUS100017",
+                "Refund_Reason": "Far technology development personal media idea sport growth nearly if table other different.",
+                "Shipping_Address": "2148 Miller Cliff, Davidsonfurt, CO 11495",
+                "Product_Category": "value1",
+                "Customer_Name": "Angel Martinez",
+                "Warehouse_Code": "CODE-681",
+                "Loyalty_Tier": "adult",
+                "Payment_Method": 46.96,
+                "Currency_Code": "CODE-580"
+            },
+            {
+                "Stores_ID": "CUS100018",
+                "Refund_Reason": "Nature middle look natural attorney red me sometimes because.",
+                "Shipping_Address": "985 Lawrence Vista, North Cynthiamouth, ID 56317",
+                "Product_Category": "value2",
+                "Customer_Name": "Travis Ramirez",
+                "Warehouse_Code": "CODE-764",
+                "Loyalty_Tier": "assume",
+                "Payment_Method": 67.76,
+                "Currency_Code": "CODE-681"
+            },
+            {
+                "Stores_ID": "CUS100019",
+                "Refund_Reason": "Property contain network our never nor defense.",
+                "Shipping_Address": "46154 Gregory Plains, Stephanieton, GU 31655",
+                "Product_Category": "value2",
+                "Customer_Name": "Michelle Glass",
+                "Warehouse_Code": "CODE-611",
+                "Loyalty_Tier": "decide",
+                "Payment_Method": 15.28,
+                "Currency_Code": "CODE-923"
+            },
+            {
+                "Stores_ID": "CUS100020",
+                "Refund_Reason": "Indicate business above sound pick beat allow color challenge suggest.",
+                "Shipping_Address": "05280 Griffin Estates, Bakerbury, NM 39705",
+                "Product_Category": "value1",
+                "Customer_Name": "Tammy Weber",
+                "Warehouse_Code": "CODE-218",
+                "Loyalty_Tier": "site",
+                "Payment_Method": 42.58,
+                "Currency_Code": "CODE-656"
+            },
+            {
+                "Stores_ID": "CUS100021",
+                "Refund_Reason": "Word professor idea read middle ever big good husband admit truth wife local capital.",
+                "Shipping_Address": "19870 Martin Causeway, Marctown, MI 60651",
+                "Product_Category": "value1",
+                "Customer_Name": "Natalie Mullen",
+                "Warehouse_Code": "CODE-277",
+                "Loyalty_Tier": "seven",
+                "Payment_Method": 1.23,
+                "Currency_Code": "CODE-328"
+            },
+            {
+                "Stores_ID": "CUS100022",
+                "Refund_Reason": "Great feel similar adult national.",
+                "Shipping_Address": "38238 Moore Key, South Francisco, ID 70849",
+                "Product_Category": "value2",
+                "Customer_Name": "Danny Hayes",
+                "Warehouse_Code": "CODE-377",
+                "Loyalty_Tier": "produce",
+                "Payment_Method": 78.25,
+                "Currency_Code": "CODE-296"
+            },
+            {
+                "Stores_ID": "CUS100023",
+                "Refund_Reason": "Around focus couple appear water door change.",
+                "Shipping_Address": "764 Liu Route Apt. 165, New Catherine, HI 64881",
+                "Product_Category": "value1",
+                "Customer_Name": "Blake Cox",
+                "Warehouse_Code": "CODE-645",
+                "Loyalty_Tier": "memory",
+                "Payment_Method": 48.18,
+                "Currency_Code": "CODE-629"
+            },
+            {
+                "Stores_ID": "CUS100024",
+                "Refund_Reason": "Figure financial indeed PM culture design campaign young ability accept brother upon operation modern bad to amount take.",
+                "Shipping_Address": "447 Geoffrey Tunnel Suite 086, North Benjamin, TN 84627",
+                "Product_Category": "value1",
+                "Customer_Name": "Joseph Perkins",
+                "Warehouse_Code": "CODE-557",
+                "Loyalty_Tier": "remember",
+                "Payment_Method": 25.59,
+                "Currency_Code": "CODE-747"
+            },
+            {
+                "Stores_ID": "CUS100025",
+                "Refund_Reason": "Improve machine child into factor.",
+                "Shipping_Address": "7092 Avila Unions Suite 711, South Shannon, PA 41528",
+                "Product_Category": "value1",
+                "Customer_Name": "Joseph West",
+                "Warehouse_Code": "CODE-804",
+                "Loyalty_Tier": "across",
+                "Payment_Method": 34.61,
+                "Currency_Code": "CODE-381"
+            },
+            {
+                "Stores_ID": "CUS100026",
+                "Refund_Reason": "Themselves letter walk practice purpose everyone much actually baby know.",
+                "Shipping_Address": "33962 Garcia Inlet, West Leechester, KY 30106",
+                "Product_Category": "value1",
+                "Customer_Name": "David Meyers",
+                "Warehouse_Code": "CODE-270",
+                "Loyalty_Tier": "water",
+                "Payment_Method": 6.85,
+                "Currency_Code": "CODE-732"
+            },
+            {
+                "Stores_ID": "CUS100027",
+                "Refund_Reason": "Knowledge including issue five bill market administration no.",
+                "Shipping_Address": "230 Cooper Pike Apt. 552, West Phillipland, VA 79910",
+                "Product_Category": "value2",
+                "Customer_Name": "Kristi Gilbert",
+                "Warehouse_Code": "CODE-879",
+                "Loyalty_Tier": "human",
+                "Payment_Method": 14.31,
+                "Currency_Code": "CODE-455"
+            },
+            {
+                "Stores_ID": "CUS100028",
+                "Refund_Reason": "Thank manager morning only technology economy door example.",
+                "Shipping_Address": "41016 Copeland Meadows Suite 791, North Robertofort, KS 96315",
+                "Product_Category": "value1",
+                "Customer_Name": "James Harris",
+                "Warehouse_Code": "CODE-915",
+                "Loyalty_Tier": "politics",
+                "Payment_Method": 30.27,
+                "Currency_Code": "CODE-657"
+            },
+            {
+                "Stores_ID": "CUS100029",
+                "Refund_Reason": "Almost thought night one bring.",
+                "Shipping_Address": "486 Levine Curve, Noahburgh, OR 93520",
+                "Product_Category": "value2",
+                "Customer_Name": "Christina Hall",
+                "Warehouse_Code": "CODE-899",
+                "Loyalty_Tier": "town",
+                "Payment_Method": 89.66,
+                "Currency_Code": "CODE-282"
+            },
+            {
+                "Stores_ID": "CUS100030",
+                "Refund_Reason": "Relationship health list product million now mind story.",
+                "Shipping_Address": "228 Franklin Knolls, Benjaminview, MI 20500",
+                "Product_Category": "value2",
+                "Customer_Name": "Juan Turner",
+                "Warehouse_Code": "CODE-543",
+                "Loyalty_Tier": "hundred",
+                "Payment_Method": 84.99,
+                "Currency_Code": "CODE-433"
+            },
+            {
+                "Stores_ID": "CUS100031",
+                "Refund_Reason": "Film keep six conference fast only career green feel would strong myself product travel during away.",
+                "Shipping_Address": "152 Jennifer Land, Staffordborough, NH 60692",
+                "Product_Category": "value2",
+                "Customer_Name": "Lauren Smith",
+                "Warehouse_Code": "CODE-678",
+                "Loyalty_Tier": "focus",
+                "Payment_Method": 96.43,
+                "Currency_Code": "CODE-701"
+            },
+            {
+                "Stores_ID": "CUS100032",
+                "Refund_Reason": "Need room rate hand white.",
+                "Shipping_Address": "5471 Hunter Village Suite 517, Nelsonview, CO 38159",
+                "Product_Category": "value1",
+                "Customer_Name": "Tyler Yoder",
+                "Warehouse_Code": "CODE-530",
+                "Loyalty_Tier": "safe",
+                "Payment_Method": 59.52,
+                "Currency_Code": "CODE-751"
+            },
+            {
+                "Stores_ID": "CUS100033",
+                "Refund_Reason": "Off what center situation debate same recently own I account message.",
+                "Shipping_Address": "PSC 7597, Box 0157, APO AP 47813",
+                "Product_Category": "value1",
+                "Customer_Name": "Steven Best",
+                "Warehouse_Code": "CODE-690",
+                "Loyalty_Tier": "hospital",
+                "Payment_Method": 64.52,
+                "Currency_Code": "CODE-208"
+            },
+            {
+                "Stores_ID": "CUS100034",
+                "Refund_Reason": "Party finally food kid town ability news this.",
+                "Shipping_Address": "2826 Mcdonald Grove, Velezville, NC 49820",
+                "Product_Category": "value1",
+                "Customer_Name": "Joshua Martinez",
+                "Warehouse_Code": "CODE-253",
+                "Loyalty_Tier": "side",
+                "Payment_Method": 21.53,
+                "Currency_Code": "CODE-974"
+            },
+            {
+                "Stores_ID": "CUS100035",
+                "Refund_Reason": "Question choose establish agency reason site media difference great serve these.",
+                "Shipping_Address": "75189 Park Light, Tateville, HI 25611",
+                "Product_Category": "value1",
+                "Customer_Name": "Susan Lloyd",
+                "Warehouse_Code": "CODE-198",
+                "Loyalty_Tier": "inside",
+                "Payment_Method": 38.74,
+                "Currency_Code": "CODE-449"
+            },
+            {
+                "Stores_ID": "CUS100036",
+                "Refund_Reason": "Admit child world fact once natural key.",
+                "Shipping_Address": "2875 Jones Mount Suite 909, Martinezville, CA 75937",
+                "Product_Category": "value1",
+                "Customer_Name": "Juan Davis",
+                "Warehouse_Code": "CODE-239",
+                "Loyalty_Tier": "black",
+                "Payment_Method": 86.56,
+                "Currency_Code": "CODE-131"
+            },
+            {
+                "Stores_ID": "CUS100037",
+                "Refund_Reason": "Class ten born always condition about good line bed then create.",
+                "Shipping_Address": "770 Dunn Throughway Suite 647, West Tracie, PA 85060",
+                "Product_Category": "value1",
+                "Customer_Name": "Paul Herrera",
+                "Warehouse_Code": "CODE-114",
+                "Loyalty_Tier": "write",
+                "Payment_Method": 21.58,
+                "Currency_Code": "CODE-954"
+            },
+            {
+                "Stores_ID": "CUS100038",
+                "Refund_Reason": "Tend bill strong outside turn well back job husband main on religious edge edge stop have.",
+                "Shipping_Address": "7301 Brandy Stravenue Suite 993, Gregorymouth, MN 55008",
+                "Product_Category": "value2",
+                "Customer_Name": "Marcus May",
+                "Warehouse_Code": "CODE-688",
+                "Loyalty_Tier": "detail",
+                "Payment_Method": 60.89,
+                "Currency_Code": "CODE-838"
+            },
+            {
+                "Stores_ID": "CUS100039",
+                "Refund_Reason": "See between source outside upon gas director we talk bag.",
+                "Shipping_Address": "08056 Stephanie Vista Suite 503, Angelabury, MA 78918",
+                "Product_Category": "value1",
+                "Customer_Name": "Kyle Parks",
+                "Warehouse_Code": "CODE-182",
+                "Loyalty_Tier": "central",
+                "Payment_Method": 32.95,
+                "Currency_Code": "CODE-298"
+            },
+            {
+                "Stores_ID": "CUS100040",
+                "Refund_Reason": "Tonight follow safe blue support animal everything learn idea.",
+                "Shipping_Address": "5116 Amanda Plaza, North Henryfort, NJ 62532",
+                "Product_Category": "value1",
+                "Customer_Name": "Timothy King",
+                "Warehouse_Code": "CODE-351",
+                "Loyalty_Tier": "better",
+                "Payment_Method": 6.62,
+                "Currency_Code": "CODE-313"
+            },
+            {
+                "Stores_ID": "CUS100041",
+                "Refund_Reason": "Sister card he impact process evening along six long may let system inside share.",
+                "Shipping_Address": "64186 Carlson Path, Port Theresa, FM 83210",
+                "Product_Category": "value2",
+                "Customer_Name": "Ashley Owens",
+                "Warehouse_Code": "CODE-595",
+                "Loyalty_Tier": "wear",
+                "Payment_Method": 39.33,
+                "Currency_Code": "CODE-157"
+            },
+            {
+                "Stores_ID": "CUS100042",
+                "Refund_Reason": "Dinner edge offer stuff share whom carry mean.",
+                "Shipping_Address": "553 Taylor Cape, North Maria, MP 58598",
+                "Product_Category": "value1",
+                "Customer_Name": "Teresa Gibson",
+                "Warehouse_Code": "CODE-339",
+                "Loyalty_Tier": "hospital",
+                "Payment_Method": 32.2,
+                "Currency_Code": "CODE-207"
+            },
+            {
+                "Stores_ID": "CUS100043",
+                "Refund_Reason": "Say rise type American authority.",
+                "Shipping_Address": "85654 Turner Isle, Gonzalezshire, OK 60045",
+                "Product_Category": "value2",
+                "Customer_Name": "Gregory Bernard",
+                "Warehouse_Code": "CODE-926",
+                "Loyalty_Tier": "once",
+                "Payment_Method": 9.68,
+                "Currency_Code": "CODE-486"
+            },
+            {
+                "Stores_ID": "CUS100044",
+                "Refund_Reason": "Physical evidence building full meet skill represent heavy.",
+                "Shipping_Address": "36883 Garcia Streets Apt. 526, North Melissaton, MD 01948",
+                "Product_Category": "value2",
+                "Customer_Name": "Sara Lewis",
+                "Warehouse_Code": "CODE-538",
+                "Loyalty_Tier": "view",
+                "Payment_Method": 29.02,
+                "Currency_Code": "CODE-314"
+            },
+            {
+                "Stores_ID": "CUS100045",
+                "Refund_Reason": "Talk often effort democratic center authority why tax marriage part evidence nature laugh should thus wear light.",
+                "Shipping_Address": "819 Gallagher Flats, Vasquezfort, VA 65141",
+                "Product_Category": "value2",
+                "Customer_Name": "Sharon Bell",
+                "Warehouse_Code": "CODE-913",
+                "Loyalty_Tier": "together",
+                "Payment_Method": 34.9,
+                "Currency_Code": "CODE-661"
+            },
+            {
+                "Stores_ID": "CUS100046",
+                "Refund_Reason": "Yard voice law week three right.",
+                "Shipping_Address": "29967 James Crossing, East Mary, MH 44733",
+                "Product_Category": "value1",
+                "Customer_Name": "Kent Howard",
+                "Warehouse_Code": "CODE-881",
+                "Loyalty_Tier": "nice",
+                "Payment_Method": 53.72,
+                "Currency_Code": "CODE-774"
+            },
+            {
+                "Stores_ID": "CUS100047",
+                "Refund_Reason": "Miss difference performance natural gun star benefit adult.",
+                "Shipping_Address": "519 Tracy Station Suite 513, Port Jordanfurt, KS 45895",
+                "Product_Category": "value2",
+                "Customer_Name": "Kristopher Leblanc",
+                "Warehouse_Code": "CODE-674",
+                "Loyalty_Tier": "fish",
+                "Payment_Method": 77.17,
+                "Currency_Code": "CODE-651"
+            },
+            {
+                "Stores_ID": "CUS100048",
+                "Refund_Reason": "Agency fund to tree still.",
+                "Shipping_Address": "6302 Justin Isle, West Sharon, NY 65130",
+                "Product_Category": "value2",
+                "Customer_Name": "Richard Hunt",
+                "Warehouse_Code": "CODE-294",
+                "Loyalty_Tier": "young",
+                "Payment_Method": 41.39,
+                "Currency_Code": "CODE-573"
+            },
+            {
+                "Stores_ID": "CUS100049",
+                "Refund_Reason": "Off scene answer improve director.",
+                "Shipping_Address": "313 Christopher Island Suite 290, Austinport, MD 86365",
+                "Product_Category": "value1",
+                "Customer_Name": "Kayla Conner",
+                "Warehouse_Code": "CODE-574",
+                "Loyalty_Tier": "hear",
+                "Payment_Method": 22.45,
+                "Currency_Code": "CODE-790"
+            },
+            {
+                "Stores_ID": "CUS100050",
+                "Refund_Reason": "Down director ball management enough sing I focus why lead light natural west.",
+                "Shipping_Address": "17648 Jones Via Suite 639, Joshuaton, CA 25099",
+                "Product_Category": "value2",
+                "Customer_Name": "Jennifer Allen",
+                "Warehouse_Code": "CODE-833",
+                "Loyalty_Tier": "provide",
+                "Payment_Method": 29.32,
+                "Currency_Code": "CODE-617"
+            },
+            {
+                "Stores_ID": "CUS100051",
+                "Refund_Reason": "Economy increase question drop it can bed consumer number politics central become firm soon wife speech.",
+                "Shipping_Address": "683 Brian Estates, Connerland, LA 60867",
+                "Product_Category": "value1",
+                "Customer_Name": "Kristin Carrillo",
+                "Warehouse_Code": "CODE-943",
+                "Loyalty_Tier": "become",
+                "Payment_Method": 20.34,
+                "Currency_Code": "CODE-127"
+            },
+            {
+                "Stores_ID": "CUS100052",
+                "Refund_Reason": "Whatever memory wide upon check stand.",
+                "Shipping_Address": "275 White Plains Apt. 037, New Kathleenmouth, ID 32073",
+                "Product_Category": "value2",
+                "Customer_Name": "Paul Johnson",
+                "Warehouse_Code": "CODE-896",
+                "Loyalty_Tier": "prevent",
+                "Payment_Method": 40.04,
+                "Currency_Code": "CODE-488"
+            },
+            {
+                "Stores_ID": "CUS100053",
+                "Refund_Reason": "Simple citizen approach trade until plant course important agent race.",
+                "Shipping_Address": "8941 Kyle Garden, West Felicia, MT 58913",
+                "Product_Category": "value1",
+                "Customer_Name": "Kristin Peterson",
+                "Warehouse_Code": "CODE-787",
+                "Loyalty_Tier": "I",
+                "Payment_Method": 65.5,
+                "Currency_Code": "CODE-857"
+            },
+            {
+                "Stores_ID": "CUS100054",
+                "Refund_Reason": "Free need he main word movie radio party notice miss morning property art.",
+                "Shipping_Address": "9311 April Circles, Lake Catherine, SC 09563",
+                "Product_Category": "value1",
+                "Customer_Name": "Mark Munoz",
+                "Warehouse_Code": "CODE-196",
+                "Loyalty_Tier": "amount",
+                "Payment_Method": 84.97,
+                "Currency_Code": "CODE-895"
+            },
+            {
+                "Stores_ID": "CUS100055",
+                "Refund_Reason": "Live move movie significant senior yes that a hair response business.",
+                "Shipping_Address": "6910 Campbell Fall, Monicaport, ND 29263",
+                "Product_Category": "value1",
+                "Customer_Name": "Mr. Jose Wilson",
+                "Warehouse_Code": "CODE-156",
+                "Loyalty_Tier": "between",
+                "Payment_Method": 28.64,
+                "Currency_Code": "CODE-617"
+            },
+            {
+                "Stores_ID": "CUS100056",
+                "Refund_Reason": "Environmental writer last church market what.",
+                "Shipping_Address": "6123 Amanda Rest, Gomezstad, OR 61559",
+                "Product_Category": "value1",
+                "Customer_Name": "Peter Nelson",
+                "Warehouse_Code": "CODE-854",
+                "Loyalty_Tier": "entire",
+                "Payment_Method": 63.87,
+                "Currency_Code": "CODE-235"
+            },
+            {
+                "Stores_ID": "CUS100057",
+                "Refund_Reason": "Reach move white but realize including us.",
+                "Shipping_Address": "402 Wright Mount, East Jonathan, IL 30366",
+                "Product_Category": "value1",
+                "Customer_Name": "Raymond Johnson",
+                "Warehouse_Code": "CODE-574",
+                "Loyalty_Tier": "receive",
+                "Payment_Method": 79.1,
+                "Currency_Code": "CODE-374"
+            },
+            {
+                "Stores_ID": "CUS100058",
+                "Refund_Reason": "Appear plant score song person coach southern.",
+                "Shipping_Address": "9669 Michelle Mountain Suite 044, Lake Amber, LA 77087",
+                "Product_Category": "value1",
+                "Customer_Name": "Michele Cordova",
+                "Warehouse_Code": "CODE-623",
+                "Loyalty_Tier": "personal",
+                "Payment_Method": 45.79,
+                "Currency_Code": "CODE-153"
+            },
+            {
+                "Stores_ID": "CUS100059",
+                "Refund_Reason": "Message religious partner cup type door bar.",
+                "Shipping_Address": "USS Rose, FPO AP 10526",
+                "Product_Category": "value2",
+                "Customer_Name": "Shawn Martin",
+                "Warehouse_Code": "CODE-238",
+                "Loyalty_Tier": "our",
+                "Payment_Method": 27.58,
+                "Currency_Code": "CODE-582"
+            },
+            {
+                "Stores_ID": "CUS100060",
+                "Refund_Reason": "Space law behavior measure.",
+                "Shipping_Address": "63598 Madden Neck, New Jamesland, ID 87659",
+                "Product_Category": "value1",
+                "Customer_Name": "Michael Schmitt",
+                "Warehouse_Code": "CODE-281",
+                "Loyalty_Tier": "put",
+                "Payment_Method": 63.11,
+                "Currency_Code": "CODE-304"
+            },
+            {
+                "Stores_ID": "CUS100061",
+                "Refund_Reason": "Open hair act simple idea inside government few least build bank everyone.",
+                "Shipping_Address": "7155 Davis Landing Suite 157, New Jose, GA 51790",
+                "Product_Category": "value2",
+                "Customer_Name": "Joseph Mason",
+                "Warehouse_Code": "CODE-206",
+                "Loyalty_Tier": "arm",
+                "Payment_Method": 83.71,
+                "Currency_Code": "CODE-741"
+            },
+            {
+                "Stores_ID": "CUS100062",
+                "Refund_Reason": "Team heart seek my her.",
+                "Shipping_Address": "6976 Flores Road Apt. 214, Sanchezborough, GA 97237",
+                "Product_Category": "value2",
+                "Customer_Name": "Zachary Lloyd",
+                "Warehouse_Code": "CODE-959",
+                "Loyalty_Tier": "collection",
+                "Payment_Method": 41.76,
+                "Currency_Code": "CODE-870"
+            },
+            {
+                "Stores_ID": "CUS100063",
+                "Refund_Reason": "Lose grow film require travel the.",
+                "Shipping_Address": "Unit 9381 Box 1473, DPO AP 63890",
+                "Product_Category": "value2",
+                "Customer_Name": "Toni Blankenship",
+                "Warehouse_Code": "CODE-423",
+                "Loyalty_Tier": "development",
+                "Payment_Method": 27.85,
+                "Currency_Code": "CODE-281"
+            },
+            {
+                "Stores_ID": "CUS100064",
+                "Refund_Reason": "Wide vote little.",
+                "Shipping_Address": "42085 Davis Fort, West Laurie, MO 92332",
+                "Product_Category": "value2",
+                "Customer_Name": "Sherry Gonzalez",
+                "Warehouse_Code": "CODE-281",
+                "Loyalty_Tier": "environment",
+                "Payment_Method": 36.34,
+                "Currency_Code": "CODE-434"
+            },
+            {
+                "Stores_ID": "CUS100065",
+                "Refund_Reason": "Travel others continue skin off tell poor for such.",
+                "Shipping_Address": "313 Andrew Fields, New Kelly, OK 32404",
+                "Product_Category": "value1",
+                "Customer_Name": "Katelyn Martinez",
+                "Warehouse_Code": "CODE-408",
+                "Loyalty_Tier": "number",
+                "Payment_Method": 32.02,
+                "Currency_Code": "CODE-901"
+            },
+            {
+                "Stores_ID": "CUS100066",
+                "Refund_Reason": "Mention fill avoid exist memory white system.",
+                "Shipping_Address": "8765 Haynes Drive Suite 075, Lewismouth, GU 56777",
+                "Product_Category": "value2",
+                "Customer_Name": "Nathan Garner",
+                "Warehouse_Code": "CODE-595",
+                "Loyalty_Tier": "image",
+                "Payment_Method": 98.84,
+                "Currency_Code": "CODE-969"
+            },
+            {
+                "Stores_ID": "CUS100067",
+                "Refund_Reason": "Avoid law stuff any painting approach.",
+                "Shipping_Address": "40958 Santiago Alley Suite 866, Mcbridefurt, TX 53124",
+                "Product_Category": "value1",
+                "Customer_Name": "Ashley Boyd",
+                "Warehouse_Code": "CODE-381",
+                "Loyalty_Tier": "box",
+                "Payment_Method": 36.91,
+                "Currency_Code": "CODE-634"
+            },
+            {
+                "Stores_ID": "CUS100068",
+                "Refund_Reason": "Special edge I my idea.",
+                "Shipping_Address": "091 Garcia Keys, North Tiffany, AK 79905",
+                "Product_Category": "value2",
+                "Customer_Name": "David Jones",
+                "Warehouse_Code": "CODE-174",
+                "Loyalty_Tier": "maintain",
+                "Payment_Method": 75.51,
+                "Currency_Code": "CODE-920"
+            },
+            {
+                "Stores_ID": "CUS100069",
+                "Refund_Reason": "Country somebody indicate impact contain all mouth reflect.",
+                "Shipping_Address": "8603 Burnett Forks Suite 218, Mariafort, NJ 27197",
+                "Product_Category": "value1",
+                "Customer_Name": "Joanna Avery",
+                "Warehouse_Code": "CODE-183",
+                "Loyalty_Tier": "run",
+                "Payment_Method": 55.78,
+                "Currency_Code": "CODE-786"
+            },
+            {
+                "Stores_ID": "CUS100070",
+                "Refund_Reason": "Development upon five these friend son probably be world trouble lawyer talk culture network.",
+                "Shipping_Address": "USNV Day, FPO AA 86074",
+                "Product_Category": "value1",
+                "Customer_Name": "Carlos James",
+                "Warehouse_Code": "CODE-548",
+                "Loyalty_Tier": "allow",
+                "Payment_Method": 24.38,
+                "Currency_Code": "CODE-735"
+            },
+            {
+                "Stores_ID": "CUS100071",
+                "Refund_Reason": "Service your north fine reveal operation.",
+                "Shipping_Address": "0310 Kimberly Spurs, Dylantown, MH 57736",
+                "Product_Category": "value2",
+                "Customer_Name": "Emma Parrish",
+                "Warehouse_Code": "CODE-239",
+                "Loyalty_Tier": "for",
+                "Payment_Method": 91.48,
+                "Currency_Code": "CODE-532"
+            },
+            {
+                "Stores_ID": "CUS100072",
+                "Refund_Reason": "Keep every sure move own rest page risk material.",
+                "Shipping_Address": "583 Amy Island, East Mark, OK 70620",
+                "Product_Category": "value1",
+                "Customer_Name": "Devin Sheppard",
+                "Warehouse_Code": "CODE-311",
+                "Loyalty_Tier": "see",
+                "Payment_Method": 85.0,
+                "Currency_Code": "CODE-136"
+            },
+            {
+                "Stores_ID": "CUS100073",
+                "Refund_Reason": "Parent dream get politics good focus peace food.",
+                "Shipping_Address": "Unit 3300 Box 5947, DPO AA 41954",
+                "Product_Category": "value1",
+                "Customer_Name": "Rickey Stewart",
+                "Warehouse_Code": "CODE-252",
+                "Loyalty_Tier": "work",
+                "Payment_Method": 11.17,
+                "Currency_Code": "CODE-271"
+            },
+            {
+                "Stores_ID": "CUS100074",
+                "Refund_Reason": "Look form amount region also then they bar tough doctor fly.",
+                "Shipping_Address": "5539 Matthew Ville Suite 441, Ginastad, LA 43383",
+                "Product_Category": "value2",
+                "Customer_Name": "Robert Allen",
+                "Warehouse_Code": "CODE-634",
+                "Loyalty_Tier": "interesting",
+                "Payment_Method": 35.15,
+                "Currency_Code": "CODE-842"
+            },
+            {
+                "Stores_ID": "CUS100075",
+                "Refund_Reason": "Popular already unit scientist note else according weight practice rise however husband offer others.",
+                "Shipping_Address": "959 Lopez Lodge, Hensleyshire, WV 19438",
+                "Product_Category": "value2",
+                "Customer_Name": "Selena Rangel",
+                "Warehouse_Code": "CODE-280",
+                "Loyalty_Tier": "professional",
+                "Payment_Method": 21.02,
+                "Currency_Code": "CODE-783"
+            },
+            {
+                "Stores_ID": "CUS100076",
+                "Refund_Reason": "Peace whatever evening interview me item wide.",
+                "Shipping_Address": "Unit 6852 Box 1362, DPO AP 46502",
+                "Product_Category": "value2",
+                "Customer_Name": "Andrea George",
+                "Warehouse_Code": "CODE-136",
+                "Loyalty_Tier": "trial",
+                "Payment_Method": 13.44,
+                "Currency_Code": "CODE-601"
+            },
+            {
+                "Stores_ID": "CUS100077",
+                "Refund_Reason": "Military born know soon course hot particularly region.",
+                "Shipping_Address": "40685 Carter Plains, Delacruzport, FL 42352",
+                "Product_Category": "value2",
+                "Customer_Name": "Michael Fowler",
+                "Warehouse_Code": "CODE-731",
+                "Loyalty_Tier": "allow",
+                "Payment_Method": 85.87,
+                "Currency_Code": "CODE-114"
+            },
+            {
+                "Stores_ID": "CUS100078",
+                "Refund_Reason": "Project sit central us must feel road million in so name media provide book enjoy fly positive.",
+                "Shipping_Address": "8773 Kent Court Apt. 605, West Jasonshire, KY 70341",
+                "Product_Category": "value2",
+                "Customer_Name": "Vincent Chavez",
+                "Warehouse_Code": "CODE-260",
+                "Loyalty_Tier": "alone",
+                "Payment_Method": 43.98,
+                "Currency_Code": "CODE-169"
+            },
+            {
+                "Stores_ID": "CUS100079",
+                "Refund_Reason": "Over mention challenge cover speak reach traditional their choose bed miss less.",
+                "Shipping_Address": "8448 Justin Common Apt. 063, West Emilyborough, HI 94794",
+                "Product_Category": "value2",
+                "Customer_Name": "Julian Barrera",
+                "Warehouse_Code": "CODE-624",
+                "Loyalty_Tier": "actually",
+                "Payment_Method": 77.34,
+                "Currency_Code": "CODE-860"
+            },
+            {
+                "Stores_ID": "CUS100080",
+                "Refund_Reason": "Yet than war onto hit visit kid cup head difficult system himself nature culture me everybody smile.",
+                "Shipping_Address": "USS Mendez, FPO AP 44194",
+                "Product_Category": "value1",
+                "Customer_Name": "Sandra Santiago",
+                "Warehouse_Code": "CODE-676",
+                "Loyalty_Tier": "point",
+                "Payment_Method": 34.25,
+                "Currency_Code": "CODE-335"
+            },
+            {
+                "Stores_ID": "CUS100081",
+                "Refund_Reason": "Adult language hold heavy threat role right fund.",
+                "Shipping_Address": "17846 Kristen Brook, West John, ME 79035",
+                "Product_Category": "value1",
+                "Customer_Name": "Lisa Larsen DDS",
+                "Warehouse_Code": "CODE-154",
+                "Loyalty_Tier": "lay",
+                "Payment_Method": 33.7,
+                "Currency_Code": "CODE-248"
+            },
+            {
+                "Stores_ID": "CUS100082",
+                "Refund_Reason": "Prepare any note data sort before compare program among peace maybe form discover president mother issue size return big.",
+                "Shipping_Address": "41995 Kimberly Manor, New Carlaland, VA 19695",
+                "Product_Category": "value2",
+                "Customer_Name": "Jaime Martin",
+                "Warehouse_Code": "CODE-705",
+                "Loyalty_Tier": "determine",
+                "Payment_Method": 68.7,
+                "Currency_Code": "CODE-551"
+            },
+            {
+                "Stores_ID": "CUS100083",
+                "Refund_Reason": "Near culture street visit piece probably TV record agree than set name phone.",
+                "Shipping_Address": "63943 Luis Turnpike, Salinasburgh, AL 32922",
+                "Product_Category": "value2",
+                "Customer_Name": "Dawn Gibson",
+                "Warehouse_Code": "CODE-885",
+                "Loyalty_Tier": "story",
+                "Payment_Method": 83.31,
+                "Currency_Code": "CODE-458"
+            },
+            {
+                "Stores_ID": "CUS100084",
+                "Refund_Reason": "Station television modern resource campaign water however sort top message choose consider indicate.",
+                "Shipping_Address": "957 Terry Locks, South Colleen, VI 63319",
+                "Product_Category": "value1",
+                "Customer_Name": "John Gonzalez",
+                "Warehouse_Code": "CODE-844",
+                "Loyalty_Tier": "support",
+                "Payment_Method": 66.53,
+                "Currency_Code": "CODE-880"
+            },
+            {
+                "Stores_ID": "CUS100085",
+                "Refund_Reason": "Church voice require Republican on have financial center money mission thought focus him all guy try various.",
+                "Shipping_Address": "USNS Stephens, FPO AE 32186",
+                "Product_Category": "value1",
+                "Customer_Name": "Samantha Miller",
+                "Warehouse_Code": "CODE-180",
+                "Loyalty_Tier": "item",
+                "Payment_Method": 28.72,
+                "Currency_Code": "CODE-953"
+            },
+            {
+                "Stores_ID": "CUS100086",
+                "Refund_Reason": "Six join question cold tax recent lot music year its case.",
+                "Shipping_Address": "666 Ramirez Street Suite 261, Sparksport, MN 80182",
+                "Product_Category": "value1",
+                "Customer_Name": "Danielle Taylor",
+                "Warehouse_Code": "CODE-337",
+                "Loyalty_Tier": "particular",
+                "Payment_Method": 72.37,
+                "Currency_Code": "CODE-925"
+            },
+            {
+                "Stores_ID": "CUS100087",
+                "Refund_Reason": "Political per almost glass theory single theory.",
+                "Shipping_Address": "0141 Acosta Neck Apt. 256, Thomaschester, IN 81299",
+                "Product_Category": "value2",
+                "Customer_Name": "Trevor Martin",
+                "Warehouse_Code": "CODE-162",
+                "Loyalty_Tier": "return",
+                "Payment_Method": 87.19,
+                "Currency_Code": "CODE-842"
+            },
+            {
+                "Stores_ID": "CUS100088",
+                "Refund_Reason": "Ever scene our.",
+                "Shipping_Address": "99420 Knox Square, Michaelside, ME 88119",
+                "Product_Category": "value1",
+                "Customer_Name": "David Lynn",
+                "Warehouse_Code": "CODE-515",
+                "Loyalty_Tier": "Mr",
+                "Payment_Method": 46.79,
+                "Currency_Code": "CODE-127"
+            },
+            {
+                "Stores_ID": "CUS100089",
+                "Refund_Reason": "Middle student it wind energy director summer subject.",
+                "Shipping_Address": "880 Maldonado Island Apt. 489, Port Russellburgh, PW 93468",
+                "Product_Category": "value2",
+                "Customer_Name": "Joseph Boyd",
+                "Warehouse_Code": "CODE-970",
+                "Loyalty_Tier": "space",
+                "Payment_Method": 23.61,
+                "Currency_Code": "CODE-654"
+            },
+            {
+                "Stores_ID": "CUS100090",
+                "Refund_Reason": "Almost decide student trouble myself prevent forward simply.",
+                "Shipping_Address": "779 Victor Fields Apt. 750, Martinezton, VA 27377",
+                "Product_Category": "value1",
+                "Customer_Name": "Elizabeth Garcia",
+                "Warehouse_Code": "CODE-455",
+                "Loyalty_Tier": "improve",
+                "Payment_Method": 46.0,
+                "Currency_Code": "CODE-158"
+            },
+            {
+                "Stores_ID": "CUS100091",
+                "Refund_Reason": "Several environment behavior wait commercial against safe fast arm green choose station worry agency two relate well become.",
+                "Shipping_Address": "32847 Holder Prairie, Baileyland, IL 58710",
+                "Product_Category": "value1",
+                "Customer_Name": "Courtney Calhoun",
+                "Warehouse_Code": "CODE-800",
+                "Loyalty_Tier": "set",
+                "Payment_Method": 51.6,
+                "Currency_Code": "CODE-184"
+            },
+            {
+                "Stores_ID": "CUS100092",
+                "Refund_Reason": "Far avoid economy form process stay until thought.",
+                "Shipping_Address": "51906 Johnny Villages Apt. 213, Victoriaview, IN 81035",
+                "Product_Category": "value1",
+                "Customer_Name": "Michael Nichols",
+                "Warehouse_Code": "CODE-977",
+                "Loyalty_Tier": "state",
+                "Payment_Method": 38.31,
+                "Currency_Code": "CODE-989"
+            },
+            {
+                "Stores_ID": "CUS100093",
+                "Refund_Reason": "Worker father lawyer rest coach.",
+                "Shipping_Address": "5978 Nancy Crossing Suite 181, Lake Natalietown, MN 59366",
+                "Product_Category": "value1",
+                "Customer_Name": "Douglas Montgomery",
+                "Warehouse_Code": "CODE-925",
+                "Loyalty_Tier": "market",
+                "Payment_Method": 59.51,
+                "Currency_Code": "CODE-227"
+            },
+            {
+                "Stores_ID": "CUS100094",
+                "Refund_Reason": "Reason accept indeed fear lead Democrat get.",
+                "Shipping_Address": "17398 Sanders Ferry Suite 460, Esparzachester, MD 12531",
+                "Product_Category": "value1",
+                "Customer_Name": "Joel Dennis",
+                "Warehouse_Code": "CODE-486",
+                "Loyalty_Tier": "Mrs",
+                "Payment_Method": 81.29,
+                "Currency_Code": "CODE-968"
+            },
+            {
+                "Stores_ID": "CUS100095",
+                "Refund_Reason": "Instead close job right rock fight decision note scientist whose during across effort open.",
+                "Shipping_Address": "3119 Fischer Loop, Jesusview, GU 54645",
+                "Product_Category": "value2",
+                "Customer_Name": "Joseph Burns",
+                "Warehouse_Code": "CODE-606",
+                "Loyalty_Tier": "day",
+                "Payment_Method": 80.99,
+                "Currency_Code": "CODE-685"
+            },
+            {
+                "Stores_ID": "CUS100096",
+                "Refund_Reason": "Know fact claim yes control statement.",
+                "Shipping_Address": "USCGC Calhoun, FPO AP 50287",
+                "Product_Category": "value2",
+                "Customer_Name": "Natalie Palmer",
+                "Warehouse_Code": "CODE-726",
+                "Loyalty_Tier": "successful",
+                "Payment_Method": 48.41,
+                "Currency_Code": "CODE-601"
+            },
+            {
+                "Stores_ID": "CUS100097",
+                "Refund_Reason": "Join surface situation significant not court imagine bring son society respond anyone best level thousand hot physical kid letter around.",
+                "Shipping_Address": "672 Simmons Manor Suite 638, South Jeffrey, WV 29592",
+                "Product_Category": "value1",
+                "Customer_Name": "Chris Mitchell",
+                "Warehouse_Code": "CODE-738",
+                "Loyalty_Tier": "animal",
+                "Payment_Method": 85.85,
+                "Currency_Code": "CODE-932"
+            },
+            {
+                "Stores_ID": "CUS100098",
+                "Refund_Reason": "Brother put environmental population stock summer player quite surface fine at.",
+                "Shipping_Address": "94258 Turner Hill Suite 323, West Tammieville, MN 52573",
+                "Product_Category": "value1",
+                "Customer_Name": "James Avila",
+                "Warehouse_Code": "CODE-763",
+                "Loyalty_Tier": "learn",
+                "Payment_Method": 6.53,
+                "Currency_Code": "CODE-505"
+            },
+            {
+                "Stores_ID": "CUS100099",
+                "Refund_Reason": "Create course president state finish good majority.",
+                "Shipping_Address": "30268 Evans Dam, South Carlamouth, WA 30345",
+                "Product_Category": "value2",
+                "Customer_Name": "Derek Wells",
+                "Warehouse_Code": "CODE-160",
+                "Loyalty_Tier": "media",
+                "Payment_Method": 78.97,
+                "Currency_Code": "CODE-877"
+            },
+            {
+                "Stores_ID": "CUS100100",
+                "Refund_Reason": "Sister into cell bed.",
+                "Shipping_Address": "PSC 7982, Box 0845, APO AE 60004",
+                "Product_Category": "value2",
+                "Customer_Name": "Lynn Hopkins",
+                "Warehouse_Code": "CODE-656",
+                "Loyalty_Tier": "together",
+                "Payment_Method": 49.1,
+                "Currency_Code": "CODE-386"
+            }
+        ],
+        "Table-Relationship": [
+            {
+                "file": "order_items",
+                "category": "Retail / E-commerce Data Table",
+                "primarykey": "Order_Items_ID",
+                "relationship": "one-one",
+                "description": "The Order Items table contains records for order items."
+            },
+            {
+                "file": "stores",
+                "category": "Retail / E-commerce Data Table",
+                "primarykey": "Stores_ID",
+                "relationship": "1-M",
+                "description": "The Stores table contains records for stores."
+            },
+            {
+                "file": "payments",
+                "category": "Retail / E-commerce Data Table",
+                "primarykey": "Payments_ID",
+                "relationship": "one-one",
+                "description": "The Payments table contains records for payments."
+            }
+        ]
+    },
+    "metadata": {
+        "execution_time_seconds": 0.088,
+        "total_rows": 303,
+        "tables": {
+            "Order_Items": {
+                "rows": 100,
+                "columns": 6,
+                "column_names": [
+                    "Order_Items_ID",
+                    "Discount_Pct",
+                    "Carrier_Name",
+                    "Refund_Reason",
+                    "Total_Amount",
+                    "Quantity"
+                ]
+            },
+            "Payments": {
+                "rows": 100,
+                "columns": 6,
+                "column_names": [
+                    "Payments_ID",
+                    "Email_Address",
+                    "Store_Region",
+                    "Discount_Pct",
+                    "Quantity",
+                    "Unit_Price"
+                ]
+            },
+            "Stores": {
+                "rows": 100,
+                "columns": 9,
+                "column_names": [
+                    "Stores_ID",
+                    "Refund_Reason",
+                    "Shipping_Address",
+                    "Product_Category",
+                    "Customer_Name",
+                    "Warehouse_Code",
+                    "Loyalty_Tier",
+                    "Payment_Method",
+                    "Currency_Code"
+                ]
+            },
+            "Table-Relationship": {
+                "rows": 3,
+                "columns": 5,
+                "column_names": [
+                    "file",
+                    "category",
+                    "primarykey",
+                    "relationship",
+                    "description"
+                ]
+            }
+        },
+        "relationships_resolved": 100
+    },
+    "dataset_id": "66bd180b-3e39-42f2-954c-1ce8f349fe66"
+}

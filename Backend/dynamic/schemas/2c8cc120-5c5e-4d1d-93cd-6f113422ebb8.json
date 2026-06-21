@@ -1,0 +1,1461 @@
+{
+    "filename": "Retail_Ecommerce_DD (1).xlsx",
+    "file_type": "excel_specification",
+    "workbook_structure": {
+        "data_model_sheet": "Table-Relationship",
+        "relationships_sheet": null,
+        "table_definition_sheets": [
+            "Customers",
+            "Orders",
+            "Order_Items",
+            "Products",
+            "Inventory",
+            "Payments",
+            "Shipping",
+            "Returns",
+            "Reviews",
+            "Promotions",
+            "Stores",
+            "Suppliers"
+        ],
+        "master_table_sheets": [],
+        "ignored_sheets": []
+    },
+    "table_metadata": {},
+    "relationships": [],
+    "master_data": {},
+    "sheets": [
+        {
+            "sheet_name": "Customers",
+            "is_empty": false,
+            "row_count": 100,
+            "columns": [
+                {
+                    "name": "Customer_ID",
+                    "datatype": "integer",
+                    "order": 0,
+                    "sample_values": [],
+                    "description": "Unique identifier for each customer.",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": true,
+                        "min": 1,
+                        "max": 100
+                    },
+                    "semantic_type": "customer_id",
+                    "generator_hint": "pattern",
+                    "confidence": 0.73,
+                    "source": "dictionary"
+                },
+                {
+                    "name": "Customer_Name",
+                    "datatype": "string",
+                    "order": 1,
+                    "sample_values": [],
+                    "description": "Full name of the customer.",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "min_length": 1,
+                        "max_length": 100
+                    },
+                    "semantic_type": "full_name",
+                    "generator_hint": "name",
+                    "confidence": 0.68,
+                    "source": "dictionary"
+                },
+                {
+                    "name": "Email_Address",
+                    "datatype": "string",
+                    "order": 2,
+                    "sample_values": [],
+                    "description": "Customer's registered email address.",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "min_length": 1,
+                        "max_length": 100
+                    },
+                    "semantic_type": "email",
+                    "generator_hint": "email",
+                    "confidence": 0.8,
+                    "source": "description"
+                },
+                {
+                    "name": "Phone_Number",
+                    "datatype": "string",
+                    "order": 3,
+                    "sample_values": [],
+                    "description": "Customer's contact phone number.",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "min_length": 1,
+                        "max_length": 15
+                    },
+                    "semantic_type": "phone",
+                    "generator_hint": "phone",
+                    "confidence": 0.8,
+                    "source": "description"
+                },
+                {
+                    "name": "Billing_Address",
+                    "datatype": "string",
+                    "order": 4,
+                    "sample_values": [],
+                    "description": "Customer's billing address.",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "min_length": 1,
+                        "max_length": 150
+                    },
+                    "semantic_type": "address",
+                    "generator_hint": "address",
+                    "confidence": 0.76,
+                    "source": "description"
+                },
+                {
+                    "name": "Shipping_Address",
+                    "datatype": "string",
+                    "order": 5,
+                    "sample_values": [],
+                    "description": "Customer's default shipping address.",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "min_length": 1,
+                        "max_length": 150
+                    },
+                    "semantic_type": "address",
+                    "generator_hint": "address",
+                    "confidence": 0.76,
+                    "source": "description"
+                },
+                {
+                    "name": "Loyalty_Tier",
+                    "datatype": "category",
+                    "order": 6,
+                    "sample_values": [],
+                    "description": "Customer loyalty tier. 1=Bronze, 2=Silver, 3=Gold, 4=Platinum.",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "min_length": 1,
+                        "max_length": 1,
+                        "categories": [
+                            "1",
+                            "2",
+                            "3",
+                            "4"
+                        ]
+                    },
+                    "semantic_type": "loyalty_tier",
+                    "generator_hint": "category_generator",
+                    "confidence": 0.98,
+                    "source": "description"
+                },
+                {
+                    "name": "Registration_Date",
+                    "datatype": "date",
+                    "order": 7,
+                    "sample_values": [],
+                    "description": "Date the customer registered on the platform.",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "start_date": "2020-01-01T00:00:00",
+                        "end_date": "2025-12-31T00:00:00",
+                        "categories": [
+                            "2020-01-01",
+                            "2021-01-01"
+                        ]
+                    },
+                    "semantic_type": "generic_date",
+                    "generator_hint": "date_generator",
+                    "confidence": 0.95,
+                    "source": "pattern"
+                }
+            ]
+        },
+        {
+            "sheet_name": "Orders",
+            "is_empty": false,
+            "row_count": 100,
+            "columns": [
+                {
+                    "name": "Order_ID",
+                    "datatype": "integer",
+                    "order": 0,
+                    "sample_values": [],
+                    "description": "Unique identifier for each order.",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": true,
+                        "min": 1,
+                        "max": 100
+                    },
+                    "semantic_type": "order_id",
+                    "generator_hint": "order_id_generator",
+                    "confidence": 0.73,
+                    "source": "dictionary"
+                },
+                {
+                    "name": "Customer_ID",
+                    "datatype": "integer",
+                    "order": 1,
+                    "sample_values": [],
+                    "description": "Foreign key referencing the Customers table.",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "min": 1,
+                        "max": 100
+                    },
+                    "semantic_type": "customer_id",
+                    "generator_hint": "pattern",
+                    "confidence": 0.73,
+                    "source": "dictionary"
+                },
+                {
+                    "name": "Order_Date",
+                    "datatype": "date",
+                    "order": 2,
+                    "sample_values": [],
+                    "description": "Date the order was placed.",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "start_date": "2020-01-01T00:00:00",
+                        "end_date": "2025-12-31T00:00:00",
+                        "categories": [
+                            "2020-01-01",
+                            "2021-01-01"
+                        ]
+                    },
+                    "semantic_type": "generic_date",
+                    "generator_hint": "date_generator",
+                    "confidence": 0.95,
+                    "source": "pattern"
+                },
+                {
+                    "name": "Order_Status",
+                    "datatype": "category",
+                    "order": 3,
+                    "sample_values": [],
+                    "description": "Status of the order. 1=Pending, 2=Shipped, 3=Delivered, 4=Cancelled, 5=Returned.",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "min_length": 1,
+                        "max_length": 1,
+                        "categories": [
+                            "1",
+                            "2",
+                            "3",
+                            "4",
+                            "5"
+                        ]
+                    },
+                    "semantic_type": "order_status",
+                    "generator_hint": "category_generator",
+                    "confidence": 0.98,
+                    "source": "description"
+                },
+                {
+                    "name": "Payment_Method",
+                    "datatype": "category",
+                    "order": 4,
+                    "sample_values": [],
+                    "description": "Method used for payment. 1=Credit Card, 2=Debit Card, 3=UPI, 4=Net Banking, 5=COD.",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "min_length": 1,
+                        "max_length": 1,
+                        "categories": [
+                            "1",
+                            "2",
+                            "3",
+                            "4",
+                            "5"
+                        ]
+                    },
+                    "semantic_type": "payment_method",
+                    "generator_hint": "category_generator",
+                    "confidence": 0.98,
+                    "source": "description"
+                },
+                {
+                    "name": "Discount_Code",
+                    "datatype": "string",
+                    "order": 5,
+                    "sample_values": [],
+                    "description": "Promo or discount code applied to the order, if any.",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "min_length": 1,
+                        "max_length": 15,
+                        "categories": [
+                            "value1",
+                            "value2"
+                        ]
+                    },
+                    "semantic_type": "discount_code",
+                    "generator_hint": "category_generator",
+                    "confidence": 0.98,
+                    "source": "description"
+                },
+                {
+                    "name": "Tax_Amount",
+                    "datatype": "float",
+                    "order": 6,
+                    "sample_values": [],
+                    "description": "Tax amount applied to the order.",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "min": 0.0,
+                        "max": 100.0
+                    },
+                    "semantic_type": "tax",
+                    "generator_hint": "float",
+                    "confidence": 0.78,
+                    "source": "description"
+                },
+                {
+                    "name": "Total_Amount",
+                    "datatype": "float",
+                    "order": 7,
+                    "sample_values": [],
+                    "description": "Final total amount charged for the order, including tax.",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "min": 0.0,
+                        "max": 100.0
+                    },
+                    "semantic_type": "amount",
+                    "generator_hint": "float",
+                    "confidence": 0.64,
+                    "source": "dictionary"
+                },
+                {
+                    "name": "Currency_Code",
+                    "datatype": "category",
+                    "order": 8,
+                    "sample_values": [],
+                    "description": "Currency of the transaction, e.g. USD, INR, EUR, GBP.",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "min_length": 1,
+                        "max_length": 3,
+                        "categories": [
+                            "USD",
+                            "INR",
+                            "EUR",
+                            "GBP"
+                        ]
+                    },
+                    "semantic_type": "currency_code",
+                    "generator_hint": "category_generator",
+                    "confidence": 0.98,
+                    "source": "description"
+                }
+            ]
+        },
+        {
+            "sheet_name": "Order_Items",
+            "is_empty": false,
+            "row_count": 100,
+            "columns": [
+                {
+                    "name": "Order_Item_ID",
+                    "datatype": "integer",
+                    "order": 0,
+                    "sample_values": [],
+                    "description": "Unique identifier for each order line item.",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": true,
+                        "min": 1,
+                        "max": 100
+                    },
+                    "semantic_type": "order_items_id",
+                    "generator_hint": "order_items_id_generator",
+                    "confidence": 0.68,
+                    "source": "dictionary"
+                },
+                {
+                    "name": "Order_ID",
+                    "datatype": "integer",
+                    "order": 1,
+                    "sample_values": [],
+                    "description": "Foreign key referencing the Orders table.",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "min": 1,
+                        "max": 100
+                    },
+                    "semantic_type": "order_id",
+                    "generator_hint": "order_id_generator",
+                    "confidence": 0.73,
+                    "source": "dictionary"
+                },
+                {
+                    "name": "Product_ID",
+                    "datatype": "integer",
+                    "order": 2,
+                    "sample_values": [],
+                    "description": "Foreign key referencing the Products table.",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "min": 1,
+                        "max": 100
+                    },
+                    "semantic_type": "product_id",
+                    "generator_hint": "product_id_generator",
+                    "confidence": 0.68,
+                    "source": "dictionary"
+                },
+                {
+                    "name": "Quantity",
+                    "datatype": "integer",
+                    "order": 3,
+                    "sample_values": [],
+                    "description": "Number of units ordered for this line item.",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "min": 1,
+                        "max": 100
+                    },
+                    "semantic_type": "count",
+                    "generator_hint": "int",
+                    "confidence": 0.66,
+                    "source": "pattern"
+                },
+                {
+                    "name": "Unit_Price",
+                    "datatype": "float",
+                    "order": 4,
+                    "sample_values": [],
+                    "description": "Price per unit at the time of order.",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "min": 0.0,
+                        "max": 100.0
+                    },
+                    "semantic_type": "amount",
+                    "generator_hint": "float",
+                    "confidence": 0.64,
+                    "source": "dictionary"
+                },
+                {
+                    "name": "Discount_Pct",
+                    "datatype": "float",
+                    "order": 5,
+                    "sample_values": [],
+                    "description": "Discount percentage applied to this line item, range 0-100.",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "min": 0,
+                        "max": 100
+                    },
+                    "semantic_type": "count",
+                    "generator_hint": "int",
+                    "confidence": 0.66,
+                    "source": "pattern"
+                },
+                {
+                    "name": "Line_Total",
+                    "datatype": "float",
+                    "order": 6,
+                    "sample_values": [],
+                    "description": "Quantity multiplied by unit price after discount.",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "min": 0.0,
+                        "max": 100.0,
+                        "date_after_column": "discount"
+                    },
+                    "semantic_type": "float",
+                    "generator_hint": "float",
+                    "confidence": 0.5,
+                    "source": "fallback"
+                }
+            ]
+        },
+        {
+            "sheet_name": "Products",
+            "is_empty": false,
+            "row_count": 100,
+            "columns": [
+                {
+                    "name": "Product_ID",
+                    "datatype": "integer",
+                    "order": 0,
+                    "sample_values": [],
+                    "description": "Unique identifier for each product.",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": true,
+                        "min": 1,
+                        "max": 100
+                    },
+                    "semantic_type": "product_id",
+                    "generator_hint": "product_id_generator",
+                    "confidence": 0.68,
+                    "source": "dictionary"
+                },
+                {
+                    "name": "Product_SKU",
+                    "datatype": "string",
+                    "order": 1,
+                    "sample_values": [],
+                    "description": "Stock keeping unit code for the product.",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "min_length": 1,
+                        "max_length": 20,
+                        "categories": [
+                            "value1",
+                            "value2"
+                        ]
+                    },
+                    "semantic_type": "product_sku",
+                    "generator_hint": "category_generator",
+                    "confidence": 0.98,
+                    "source": "description"
+                },
+                {
+                    "name": "Product_Name",
+                    "datatype": "string",
+                    "order": 2,
+                    "sample_values": [],
+                    "description": "Display name of the product.",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "min_length": 1,
+                        "max_length": 100
+                    },
+                    "semantic_type": "product_name",
+                    "generator_hint": "product_name_generator",
+                    "confidence": 0.68,
+                    "source": "dictionary"
+                },
+                {
+                    "name": "Product_Category",
+                    "datatype": "category",
+                    "order": 3,
+                    "sample_values": [],
+                    "description": "Category code. 1=Electronics, 2=Apparel, 3=Home & Kitchen, 4=Beauty, 5=Sports & Outdoors.",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "min_length": 1,
+                        "max_length": 1,
+                        "categories": [
+                            "1",
+                            "2",
+                            "3",
+                            "4",
+                            "5"
+                        ]
+                    },
+                    "semantic_type": "product_category",
+                    "generator_hint": "category_generator",
+                    "confidence": 0.98,
+                    "source": "description"
+                },
+                {
+                    "name": "Unit_Price",
+                    "datatype": "float",
+                    "order": 4,
+                    "sample_values": [],
+                    "description": "Standard listed price for the product.",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "min": 0.0,
+                        "max": 100.0
+                    },
+                    "semantic_type": "amount",
+                    "generator_hint": "float",
+                    "confidence": 0.64,
+                    "source": "dictionary"
+                },
+                {
+                    "name": "Supplier_ID",
+                    "datatype": "integer",
+                    "order": 5,
+                    "sample_values": [],
+                    "description": "Foreign key referencing the Suppliers table.",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "min": 1,
+                        "max": 100
+                    },
+                    "semantic_type": "supplier_id",
+                    "generator_hint": "supplier_id_generator",
+                    "confidence": 0.68,
+                    "source": "dictionary"
+                }
+            ]
+        },
+        {
+            "sheet_name": "Inventory",
+            "is_empty": false,
+            "row_count": 100,
+            "columns": [
+                {
+                    "name": "Inventory_ID",
+                    "datatype": "integer",
+                    "order": 0,
+                    "sample_values": [],
+                    "description": "Unique identifier for each inventory record.",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": true,
+                        "min": 1,
+                        "max": 100
+                    },
+                    "semantic_type": "inventory_id",
+                    "generator_hint": "inventory_id_generator",
+                    "confidence": 0.68,
+                    "source": "dictionary"
+                },
+                {
+                    "name": "Product_ID",
+                    "datatype": "integer",
+                    "order": 1,
+                    "sample_values": [],
+                    "description": "Foreign key referencing the Products table.",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "min": 1,
+                        "max": 100
+                    },
+                    "semantic_type": "product_id",
+                    "generator_hint": "product_id_generator",
+                    "confidence": 0.68,
+                    "source": "dictionary"
+                },
+                {
+                    "name": "Warehouse_Code",
+                    "datatype": "string",
+                    "order": 2,
+                    "sample_values": [],
+                    "description": "Code identifying the warehouse holding the stock.",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "min_length": 1,
+                        "max_length": 10,
+                        "categories": [
+                            "value1",
+                            "value2"
+                        ]
+                    },
+                    "semantic_type": "warehouse_code",
+                    "generator_hint": "category_generator",
+                    "confidence": 0.98,
+                    "source": "description"
+                },
+                {
+                    "name": "Quantity_On_Hand",
+                    "datatype": "integer",
+                    "order": 3,
+                    "sample_values": [],
+                    "description": "Current available stock quantity.",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "min": 1,
+                        "max": 100
+                    },
+                    "semantic_type": "count",
+                    "generator_hint": "int",
+                    "confidence": 0.66,
+                    "source": "pattern"
+                },
+                {
+                    "name": "Reorder_Level",
+                    "datatype": "integer",
+                    "order": 4,
+                    "sample_values": [],
+                    "description": "Stock threshold at which reordering is triggered.",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "min": 1,
+                        "max": 100
+                    },
+                    "semantic_type": "integer",
+                    "generator_hint": "int",
+                    "confidence": 0.5,
+                    "source": "fallback"
+                }
+            ]
+        },
+        {
+            "sheet_name": "Payments",
+            "is_empty": false,
+            "row_count": 100,
+            "columns": [
+                {
+                    "name": "Payment_ID",
+                    "datatype": "integer",
+                    "order": 0,
+                    "sample_values": [],
+                    "description": "Unique identifier for each payment transaction.",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": true,
+                        "min": 1,
+                        "max": 100
+                    },
+                    "semantic_type": "payment_id",
+                    "generator_hint": "payment_id_generator",
+                    "confidence": 0.68,
+                    "source": "dictionary"
+                },
+                {
+                    "name": "Order_ID",
+                    "datatype": "integer",
+                    "order": 1,
+                    "sample_values": [],
+                    "description": "Foreign key referencing the Orders table.",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "min": 1,
+                        "max": 100
+                    },
+                    "semantic_type": "order_id",
+                    "generator_hint": "order_id_generator",
+                    "confidence": 0.73,
+                    "source": "dictionary"
+                },
+                {
+                    "name": "Payment_Method",
+                    "datatype": "category",
+                    "order": 2,
+                    "sample_values": [],
+                    "description": "Method used for payment. 1=Credit Card, 2=Debit Card, 3=UPI, 4=Net Banking, 5=COD.",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "min_length": 1,
+                        "max_length": 1,
+                        "categories": [
+                            "1",
+                            "2",
+                            "3",
+                            "4",
+                            "5"
+                        ]
+                    },
+                    "semantic_type": "payment_method",
+                    "generator_hint": "category_generator",
+                    "confidence": 0.98,
+                    "source": "description"
+                },
+                {
+                    "name": "Payment_Status",
+                    "datatype": "category",
+                    "order": 3,
+                    "sample_values": [],
+                    "description": "Status of payment. 1=Success, 2=Failed, 3=Refunded, 4=Pending.",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "min_length": 1,
+                        "max_length": 1,
+                        "categories": [
+                            "1",
+                            "2",
+                            "3",
+                            "4"
+                        ]
+                    },
+                    "semantic_type": "payment_status",
+                    "generator_hint": "category_generator",
+                    "confidence": 0.98,
+                    "source": "description"
+                },
+                {
+                    "name": "Amount_Paid",
+                    "datatype": "float",
+                    "order": 4,
+                    "sample_values": [],
+                    "description": "Amount paid in this transaction.",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "min": 0.0,
+                        "max": 100.0
+                    },
+                    "semantic_type": "amount",
+                    "generator_hint": "float",
+                    "confidence": 0.64,
+                    "source": "dictionary"
+                },
+                {
+                    "name": "Payment_Date",
+                    "datatype": "date",
+                    "order": 5,
+                    "sample_values": [],
+                    "description": "Date the payment was processed.",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "start_date": "2020-01-01T00:00:00",
+                        "end_date": "2025-12-31T00:00:00",
+                        "categories": [
+                            "2020-01-01",
+                            "2021-01-01"
+                        ]
+                    },
+                    "semantic_type": "order_date",
+                    "generator_hint": "date",
+                    "confidence": 0.67,
+                    "source": "pattern"
+                }
+            ]
+        },
+        {
+            "sheet_name": "Shipping",
+            "is_empty": false,
+            "row_count": 100,
+            "columns": [
+                {
+                    "name": "Shipping_ID",
+                    "datatype": "integer",
+                    "order": 0,
+                    "sample_values": [],
+                    "description": "Unique identifier for each shipment.",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": true,
+                        "min": 1,
+                        "max": 100
+                    },
+                    "semantic_type": "generic_identifier",
+                    "generator_hint": "customer_id_generator",
+                    "confidence": 0.95,
+                    "source": "pattern"
+                },
+                {
+                    "name": "Order_ID",
+                    "datatype": "integer",
+                    "order": 1,
+                    "sample_values": [],
+                    "description": "Foreign key referencing the Orders table.",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "min": 1,
+                        "max": 100
+                    },
+                    "semantic_type": "order_id",
+                    "generator_hint": "order_id_generator",
+                    "confidence": 0.73,
+                    "source": "dictionary"
+                },
+                {
+                    "name": "Carrier_Name",
+                    "datatype": "category",
+                    "order": 2,
+                    "sample_values": [],
+                    "description": "Logistics carrier handling delivery, e.g. FedEx, DHL, BlueDart, Delhivery, UPS.",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "min_length": 1,
+                        "max_length": 30,
+                        "categories": [
+                            "FedEx",
+                            "DHL",
+                            "BlueDart",
+                            "Delhivery",
+                            "UPS"
+                        ]
+                    },
+                    "semantic_type": "carrier_name",
+                    "generator_hint": "category_generator",
+                    "confidence": 0.98,
+                    "source": "description"
+                },
+                {
+                    "name": "Tracking_Number",
+                    "datatype": "calculated",
+                    "order": 3,
+                    "sample_values": [],
+                    "description": "Carrier-issued tracking number for the shipment.",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "min_length": 1,
+                        "max_length": 20,
+                        "formula": "Carrier-issued tracking number for the shipment",
+                        "categories": [
+                            "value1",
+                            "value2"
+                        ]
+                    },
+                    "semantic_type": "tracking_number",
+                    "generator_hint": "tracking_generator",
+                    "confidence": 0.68,
+                    "source": "dictionary"
+                },
+                {
+                    "name": "Shipped_Date",
+                    "datatype": "date",
+                    "order": 4,
+                    "sample_values": [],
+                    "description": "Date the order was shipped.",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "start_date": "2020-01-01T00:00:00",
+                        "end_date": "2025-12-31T00:00:00",
+                        "categories": [
+                            "2020-01-01",
+                            "2021-01-01"
+                        ]
+                    },
+                    "semantic_type": "order_date",
+                    "generator_hint": "date",
+                    "confidence": 0.67,
+                    "source": "pattern"
+                },
+                {
+                    "name": "Delivered_Date",
+                    "datatype": "date",
+                    "order": 5,
+                    "sample_values": [],
+                    "description": "Date the order was delivered.",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "start_date": "2020-01-01T00:00:00",
+                        "end_date": "2025-12-31T00:00:00",
+                        "categories": [
+                            "2020-01-01",
+                            "2021-01-01"
+                        ]
+                    },
+                    "semantic_type": "order_date",
+                    "generator_hint": "date",
+                    "confidence": 0.67,
+                    "source": "pattern"
+                },
+                {
+                    "name": "Delivery_Status",
+                    "datatype": "category",
+                    "order": 6,
+                    "sample_values": [],
+                    "description": "Status of delivery. 1=In Transit, 2=Delivered, 3=Delayed, 4=Returned to Sender.",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "min_length": 1,
+                        "max_length": 1,
+                        "categories": [
+                            "1",
+                            "2",
+                            "3",
+                            "4"
+                        ]
+                    },
+                    "semantic_type": "delivery_status",
+                    "generator_hint": "category_generator",
+                    "confidence": 0.98,
+                    "source": "description"
+                }
+            ]
+        },
+        {
+            "sheet_name": "Returns",
+            "is_empty": false,
+            "row_count": 100,
+            "columns": [
+                {
+                    "name": "Return_ID",
+                    "datatype": "integer",
+                    "order": 0,
+                    "sample_values": [],
+                    "description": "Unique identifier for each return record.",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": true,
+                        "min": 1,
+                        "max": 100
+                    },
+                    "semantic_type": "generic_identifier",
+                    "generator_hint": "customer_id_generator",
+                    "confidence": 0.95,
+                    "source": "pattern"
+                },
+                {
+                    "name": "Order_Item_ID",
+                    "datatype": "integer",
+                    "order": 1,
+                    "sample_values": [],
+                    "description": "Foreign key referencing the Order_Items table.",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "min": 1,
+                        "max": 100
+                    },
+                    "semantic_type": "order_items_id",
+                    "generator_hint": "order_items_id_generator",
+                    "confidence": 0.68,
+                    "source": "dictionary"
+                },
+                {
+                    "name": "Refund_Reason",
+                    "datatype": "category",
+                    "order": 2,
+                    "sample_values": [],
+                    "description": "Reason for return. 1=Defective, 2=Wrong Item, 3=Size Issue, 4=Changed Mind, 5=Late Delivery.",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "min_length": 1,
+                        "max_length": 1,
+                        "categories": [
+                            "1",
+                            "2",
+                            "3",
+                            "4",
+                            "5"
+                        ]
+                    },
+                    "semantic_type": "refund_reason",
+                    "generator_hint": "category_generator",
+                    "confidence": 0.98,
+                    "source": "description"
+                },
+                {
+                    "name": "Refund_Amount",
+                    "datatype": "float",
+                    "order": 3,
+                    "sample_values": [],
+                    "description": "Amount refunded to the customer.",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "min": 0.0,
+                        "max": 100.0
+                    },
+                    "semantic_type": "amount",
+                    "generator_hint": "float",
+                    "confidence": 0.64,
+                    "source": "dictionary"
+                },
+                {
+                    "name": "Return_Date",
+                    "datatype": "date",
+                    "order": 4,
+                    "sample_values": [],
+                    "description": "Date the return was processed.",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "start_date": "2020-01-01T00:00:00",
+                        "end_date": "2025-12-31T00:00:00",
+                        "categories": [
+                            "2020-01-01",
+                            "2021-01-01"
+                        ]
+                    },
+                    "semantic_type": "generic_date",
+                    "generator_hint": "date_generator",
+                    "confidence": 0.95,
+                    "source": "pattern"
+                }
+            ]
+        },
+        {
+            "sheet_name": "Reviews",
+            "is_empty": false,
+            "row_count": 100,
+            "columns": [
+                {
+                    "name": "Review_ID",
+                    "datatype": "integer",
+                    "order": 0,
+                    "sample_values": [],
+                    "description": "Unique identifier for each review.",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": true,
+                        "min": 1,
+                        "max": 100
+                    },
+                    "semantic_type": "review_id",
+                    "generator_hint": "review_id_generator",
+                    "confidence": 0.68,
+                    "source": "dictionary"
+                },
+                {
+                    "name": "Customer_ID",
+                    "datatype": "integer",
+                    "order": 1,
+                    "sample_values": [],
+                    "description": "Foreign key referencing the Customers table.",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "min": 1,
+                        "max": 100
+                    },
+                    "semantic_type": "customer_id",
+                    "generator_hint": "pattern",
+                    "confidence": 0.73,
+                    "source": "dictionary"
+                },
+                {
+                    "name": "Product_ID",
+                    "datatype": "integer",
+                    "order": 2,
+                    "sample_values": [],
+                    "description": "Foreign key referencing the Products table.",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "min": 1,
+                        "max": 100
+                    },
+                    "semantic_type": "product_id",
+                    "generator_hint": "product_id_generator",
+                    "confidence": 0.68,
+                    "source": "dictionary"
+                },
+                {
+                    "name": "Rating",
+                    "datatype": "integer",
+                    "order": 3,
+                    "sample_values": [],
+                    "description": "Star rating given by the customer, ranging from 1 to 5.",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "min": 1,
+                        "max": 5
+                    },
+                    "semantic_type": "rating",
+                    "generator_hint": "category_generator",
+                    "confidence": 0.68,
+                    "source": "dictionary"
+                },
+                {
+                    "name": "Review_Text",
+                    "datatype": "calculated",
+                    "order": 4,
+                    "sample_values": [],
+                    "description": "Free-text review comments left by the customer.",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "min_length": 1,
+                        "max_length": 255,
+                        "formula": "Free-text review comments left by the customer",
+                        "categories": [
+                            "value1",
+                            "value2"
+                        ]
+                    },
+                    "semantic_type": "review_text",
+                    "generator_hint": "review_generator",
+                    "confidence": 0.68,
+                    "source": "dictionary"
+                }
+            ]
+        },
+        {
+            "sheet_name": "Promotions",
+            "is_empty": false,
+            "row_count": 100,
+            "columns": [
+                {
+                    "name": "Promotion_ID",
+                    "datatype": "integer",
+                    "order": 0,
+                    "sample_values": [],
+                    "description": "Unique identifier for each promotion.",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": true,
+                        "min": 1,
+                        "max": 100
+                    },
+                    "semantic_type": "generic_identifier",
+                    "generator_hint": "customer_id_generator",
+                    "confidence": 0.95,
+                    "source": "pattern"
+                },
+                {
+                    "name": "Discount_Code",
+                    "datatype": "string",
+                    "order": 1,
+                    "sample_values": [],
+                    "description": "Code customers enter to redeem the promotion.",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "min_length": 1,
+                        "max_length": 15,
+                        "categories": [
+                            "value1",
+                            "value2"
+                        ]
+                    },
+                    "semantic_type": "discount_code",
+                    "generator_hint": "category_generator",
+                    "confidence": 0.98,
+                    "source": "description"
+                },
+                {
+                    "name": "Discount_Pct",
+                    "datatype": "float",
+                    "order": 2,
+                    "sample_values": [],
+                    "description": "Discount percentage offered, range 0-100.",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "min": 0,
+                        "max": 100
+                    },
+                    "semantic_type": "count",
+                    "generator_hint": "int",
+                    "confidence": 0.66,
+                    "source": "pattern"
+                },
+                {
+                    "name": "Start_Date",
+                    "datatype": "date",
+                    "order": 3,
+                    "sample_values": [],
+                    "description": "Date the promotion becomes active.",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "start_date": "2020-01-01T00:00:00",
+                        "end_date": "2025-12-31T00:00:00",
+                        "categories": [
+                            "2020-01-01",
+                            "2021-01-01"
+                        ]
+                    },
+                    "semantic_type": "start_date",
+                    "generator_hint": "date",
+                    "confidence": 0.68,
+                    "source": "dictionary"
+                },
+                {
+                    "name": "End_Date",
+                    "datatype": "date",
+                    "order": 4,
+                    "sample_values": [],
+                    "description": "Date the promotion expires.",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "start_date": "2020-01-01T00:00:00",
+                        "end_date": "2025-12-31T00:00:00",
+                        "categories": [
+                            "2020-01-01",
+                            "2021-01-01"
+                        ]
+                    },
+                    "semantic_type": "end_date",
+                    "generator_hint": "date",
+                    "confidence": 0.68,
+                    "source": "dictionary"
+                }
+            ]
+        },
+        {
+            "sheet_name": "Stores",
+            "is_empty": false,
+            "row_count": 100,
+            "columns": [
+                {
+                    "name": "Store_ID",
+                    "datatype": "integer",
+                    "order": 0,
+                    "sample_values": [],
+                    "description": "Unique identifier for each store.",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": true,
+                        "min": 1,
+                        "max": 100
+                    },
+                    "semantic_type": "store_id",
+                    "generator_hint": "store_id_generator",
+                    "confidence": 0.68,
+                    "source": "dictionary"
+                },
+                {
+                    "name": "Store_Region",
+                    "datatype": "category",
+                    "order": 1,
+                    "sample_values": [],
+                    "description": "Region code. 1=North, 2=South, 3=East, 4=West, 5=Central.",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "min_length": 1,
+                        "max_length": 1,
+                        "categories": [
+                            "1",
+                            "2",
+                            "3",
+                            "4",
+                            "5"
+                        ]
+                    },
+                    "semantic_type": "store_region",
+                    "generator_hint": "category_generator",
+                    "confidence": 0.98,
+                    "source": "description"
+                },
+                {
+                    "name": "Store_Manager",
+                    "datatype": "string",
+                    "order": 2,
+                    "sample_values": [],
+                    "description": "Full name of the store manager.",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "min_length": 1,
+                        "max_length": 100,
+                        "categories": [
+                            "value1",
+                            "value2"
+                        ]
+                    },
+                    "semantic_type": "store_manager",
+                    "generator_hint": "category_generator",
+                    "confidence": 0.98,
+                    "source": "description"
+                },
+                {
+                    "name": "Store_Opened_Date",
+                    "datatype": "date",
+                    "order": 3,
+                    "sample_values": [],
+                    "description": "Date the store became operational.",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "start_date": "2020-01-01T00:00:00",
+                        "end_date": "2025-12-31T00:00:00",
+                        "categories": [
+                            "2020-01-01",
+                            "2021-01-01"
+                        ]
+                    },
+                    "semantic_type": "generic_date",
+                    "generator_hint": "date_generator",
+                    "confidence": 0.95,
+                    "source": "pattern"
+                }
+            ]
+        },
+        {
+            "sheet_name": "Suppliers",
+            "is_empty": false,
+            "row_count": 100,
+            "columns": [
+                {
+                    "name": "Supplier_ID",
+                    "datatype": "integer",
+                    "order": 0,
+                    "sample_values": [],
+                    "description": "Unique identifier for each supplier.",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": true,
+                        "min": 1,
+                        "max": 100
+                    },
+                    "semantic_type": "supplier_id",
+                    "generator_hint": "supplier_id_generator",
+                    "confidence": 0.68,
+                    "source": "dictionary"
+                },
+                {
+                    "name": "Supplier_Name",
+                    "datatype": "string",
+                    "order": 1,
+                    "sample_values": [],
+                    "description": "Registered business name of the supplier.",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "min_length": 1,
+                        "max_length": 100
+                    },
+                    "semantic_type": "company_name",
+                    "generator_hint": "company_name_generator",
+                    "confidence": 0.68,
+                    "source": "dictionary"
+                },
+                {
+                    "name": "Supplier_Contact_Email",
+                    "datatype": "string",
+                    "order": 2,
+                    "sample_values": [],
+                    "description": "Primary contact email for the supplier.",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "min_length": 1,
+                        "max_length": 100
+                    },
+                    "semantic_type": "email",
+                    "generator_hint": "email",
+                    "confidence": 0.76,
+                    "source": "description"
+                },
+                {
+                    "name": "Supplier_Country",
+                    "datatype": "string",
+                    "order": 3,
+                    "sample_values": [],
+                    "description": "Country where the supplier is based.",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "min_length": 1,
+                        "max_length": 50
+                    },
+                    "semantic_type": "country",
+                    "generator_hint": "category_generator",
+                    "confidence": 0.64,
+                    "source": "dictionary"
+                }
+            ]
+        }
+    ],
+    "schema_id": "2c8cc120-5c5e-4d1d-93cd-6f113422ebb8"
+}

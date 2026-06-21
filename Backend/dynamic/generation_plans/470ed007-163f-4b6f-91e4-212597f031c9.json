@@ -1,0 +1,193 @@
+{
+    "source_blueprint_id": "1e06f071-ba11-420d-ab3b-b3dca059b527",
+    "filename": "Universal_Synthetic_Data_Test_File.xlsx",
+    "file_type": "excel",
+    "sheets": [
+        {
+            "sheet_name": "Customer",
+            "is_empty": false,
+            "plan": [
+                {
+                    "column": "CITY",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "city_generator"
+                },
+                {
+                    "column": "CUSTOMER_ID",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "customer_id_generator"
+                },
+                {
+                    "column": "CUSTOMER_NAME",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "name_generator"
+                },
+                {
+                    "column": "DOB",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "date_generator"
+                },
+                {
+                    "column": "EMAIL",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "email_generator"
+                },
+                {
+                    "column": "PHONE",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "integer_generator"
+                }
+            ]
+        },
+        {
+            "sheet_name": "Employee",
+            "is_empty": false,
+            "plan": [
+                {
+                    "column": "DEPARTMENT",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "string_generator"
+                },
+                {
+                    "column": "EMAIL",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "email_generator"
+                },
+                {
+                    "column": "EMP_ID",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "employee_id_generator"
+                },
+                {
+                    "column": "EMP_NAME",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "name_generator"
+                },
+                {
+                    "column": "JOINING_DATE",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "date_generator"
+                },
+                {
+                    "column": "SALARY",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "currency_generator"
+                }
+            ]
+        },
+        {
+            "sheet_name": "Patient",
+            "is_empty": false,
+            "plan": [
+                {
+                    "column": "ADMISSION_DATE",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "date_generator"
+                },
+                {
+                    "column": "AGE",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "integer_generator"
+                },
+                {
+                    "column": "DIAGNOSIS_CODE",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "string_generator"
+                },
+                {
+                    "column": "GENDER",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "string_generator"
+                },
+                {
+                    "column": "PATIENT_ID",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "patient_id_generator"
+                },
+                {
+                    "column": "PATIENT_NAME",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "name_generator"
+                }
+            ]
+        },
+        {
+            "sheet_name": "Custom",
+            "is_empty": false,
+            "plan": [
+                {
+                    "column": "ABC_ID",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "string_generator"
+                },
+                {
+                    "column": "AMT_VALUE",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "currency_generator"
+                },
+                {
+                    "column": "CUSTOM_FLAG",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "boolean_generator"
+                },
+                {
+                    "column": "PQR_DATE",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "string_generator"
+                },
+                {
+                    "column": "XYZ_CODE",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "string_generator"
+                }
+            ]
+        }
+    ],
+    "plan_id": "470ed007-163f-4b6f-91e4-212597f031c9"
+}

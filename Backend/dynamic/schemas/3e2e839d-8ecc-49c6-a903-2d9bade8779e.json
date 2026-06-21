@@ -1,0 +1,2812 @@
+{
+    "filename": "Finthrive DD.xlsx",
+    "file_type": "excel_specification",
+    "workbook_structure": {
+        "data_model_sheet": null,
+        "relationships_sheet": null,
+        "table_definition_sheets": [
+            "Episodes",
+            "CPT",
+            "procedures ",
+            "diagnoses",
+            "payers",
+            "cpt_code",
+            "cpt_modifier",
+            "employment_status",
+            "dtl_charges",
+            "charge_master ",
+            "Standard_Charge_Master",
+            "marital_status",
+            "provider",
+            "provider_cbsa",
+            "provider_county",
+            "ms_drg",
+            "patient_relation",
+            "File Counts"
+        ],
+        "master_table_sheets": [
+            "Table-Relationship"
+        ],
+        "ignored_sheets": [
+            "DataModel",
+            "Sheet1"
+        ]
+    },
+    "table_metadata": {},
+    "relationships": [],
+    "master_data": {
+        "table-relationship": {
+            "sheet_name": "Table-Relationship",
+            "columns": [
+                "File",
+                "Category",
+                "PrimaryKey",
+                "Relationship",
+                "Description"
+            ],
+            "data": [
+                {
+                    "file": "episodes",
+                    "category": "Patient Data Table",
+                    "primarykey": "Record_ID",
+                    "relationship": "one-one",
+                    "description": "The Episodes table contains the master record for the hospital visit including demographic and summary financial data. The table below describes the data elements available."
+                },
+                {
+                    "file": "cpt",
+                    "category": "Patient Data Table",
+                    "primarykey": "Record_ID,procedure_order",
+                    "relationship": "1-M",
+                    "description": "The CPT table contains the procedure codes for each hospital visit. The table below describes the data elements available."
+                },
+                {
+                    "file": "procedures",
+                    "category": "Patient Data Table",
+                    "primarykey": "Record_ID,Procedure_order",
+                    "relationship": "1-M",
+                    "description": "The Procedures table contains the procedure codes for each hospital visit. The table below describes the data elements available."
+                },
+                {
+                    "file": "patient_detail",
+                    "category": "Patient Data Table",
+                    "primarykey": "Record_ID",
+                    "relationship": "one-one",
+                    "description": "The patient_detail table contains the demographics information for each patient. The table below describes the data elements available."
+                },
+                {
+                    "file": "diagnoses",
+                    "category": "Patient Data Table",
+                    "primarykey": "Record_ID,diagnosis_order,ICD_DIAGNOSIS_CODE, CODE_TYPE ",
+                    "relationship": "1-M",
+                    "description": "The Diagnosis table contains the diagnosis codes for each hospital visit. The table below describes the data elements available."
+                },
+                {
+                    "file": "payers",
+                    "category": "Patient Data Table",
+                    "primarykey": "Record_ID,payer_order",
+                    "relationship": "1-M",
+                    "description": "The Payers table contains the payers for each patient visit. The table below describes the data elements available. Payers and insurance plan description provide similar information. In general, insurance plan provides more detail than payer, however, some patients may only have one field populated"
+                },
+                {
+                    "file": "cpt_code",
+                    "category": "Master",
+                    "primarykey": "cpt_code",
+                    "relationship": "one-one",
+                    "description": "The CPT code table contains the master list of CPT codes and descriptions. This table can link to the CPT patient data table to obtain the descriptions of the CPT codes."
+                },
+                {
+                    "file": "cpt_modifier",
+                    "category": "Master",
+                    "primarykey": "CPT_modifier_code(Unique Key)",
+                    "relationship": "1-M",
+                    "description": "The CPT_Modifier table contains the master list of CPT modifier codes and descriptions. This table can link to the CPT_modifier, CPT_modifier2, and CPT_modifier3 fields. The table below describes the data elements available"
+                },
+                {
+                    "file": "employment_status",
+                    "category": "Master",
+                    "primarykey": "emp_st_code",
+                    "relationship": "one-one",
+                    "description": "The Employment_Status table contains the master list of descriptions for patient employment status. The Employment_Status table links to the Episode and Payer patient data tables."
+                },
+                {
+                    "file": "dtl_charges",
+                    "category": "Patient Data Table",
+                    "primarykey": null,
+                    "relationship": "1-M",
+                    "description": "The Dtl_Charges table contains the detail charge records for each hospital visit. The table below describes the data elements available."
+                },
+                {
+                    "file": "charge_master",
+                    "category": "Master",
+                    "primarykey": "Charge_Id",
+                    "relationship": "one-one",
+                    "description": "The Chargemaster table contains the charge description master (CDM) for all clients. This table includes information the charge code and description as well as the charge and cost information for all billable goods and services for each hospital. The Chargemaster table links to the DtlCharge patient data table. The table below describes the data elements available."
+                },
+                {
+                    "file": "standard_charge_master",
+                    "category": "Master",
+                    "primarykey": "cdm_std_id",
+                    "relationship": "one-one",
+                    "description": "The Standard_Charge_Master table contains the master list of hospital charge description masters, including the version. The Standard_Charge_Master table links to the Charge_Master table. The master CDM data is available for approximately 50 percent of the hospitals. The table below describes the data elements available."
+                },
+                {
+                    "file": "marital_status",
+                    "category": "Master",
+                    "primarykey": "Pat_mar_stat",
+                    "relationship": "one-one",
+                    "description": "The Marital_Status table contains the master list of descriptions for patient marital status codes. The Marital_Status table links to the Episode patient data table."
+                },
+                {
+                    "file": "provider",
+                    "category": "Master",
+                    "primarykey": "ProviderId",
+                    "relationship": "one-one",
+                    "description": "The Provider table contains the master list of facilities submitting data as well as their characteristics. The Provider table links to other master tables and patient data tables. The table below describes the data elements available"
+                },
+                {
+                    "file": "provider_cbsa",
+                    "category": "Master",
+                    "primarykey": "ProviderId,cbsa",
+                    "relationship": "one-one",
+                    "description": "The provider_cbsa table contains the cbsa information for all the provider id. The table below describes the data elements available."
+                },
+                {
+                    "file": "provider_county",
+                    "category": "Master",
+                    "primarykey": "ProviderId,county",
+                    "relationship": "one-one",
+                    "description": "The provider_county table contains the county information for all the provider id. The table below describes the data elements available."
+                },
+                {
+                    "file": "ms_drg",
+                    "category": "Master",
+                    "primarykey": "MS_DRG_id",
+                    "relationship": "one-one",
+                    "description": "The MS_DRG table contains the master list of CMS Medicare Severity – Diagnosis Related Groups (MS-DRG) codes. The MS_DRG table links to the Episodes patient data table. The table below describes the data elements available."
+                },
+                {
+                    "file": "patient_relation",
+                    "category": "Master",
+                    "primarykey": "Pat_rel_code",
+                    "relationship": "one-one",
+                    "description": "The Patient_Relation table contains the master list of descriptions for patient relationship to the insured. The Patient_Relation table links to the Payers patient data table."
+                }
+            ]
+        }
+    },
+    "sheets": [
+        {
+            "sheet_name": "Episodes",
+            "is_empty": false,
+            "row_count": 100,
+            "columns": [
+                {
+                    "name": "Record_ID",
+                    "datatype": "integer",
+                    "order": 0,
+                    "sample_values": [],
+                    "description": "Unique blinded patient identifier for visit.  This field is not derived from or related to the individual and is compliant with CFR 45 Sec 164.514 (c )(1).",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "min": 1,
+                        "max": 100
+                    },
+                    "semantic_type": "generic_identifier",
+                    "generator_hint": "customer_id_generator",
+                    "confidence": 0.95
+                },
+                {
+                    "name": "Provider_ID",
+                    "datatype": "integer",
+                    "order": 1,
+                    "sample_values": [],
+                    "description": "Unique blinded hospital identifier",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "min": 1,
+                        "max": 100
+                    },
+                    "semantic_type": "generic_identifier",
+                    "generator_hint": "customer_id_generator",
+                    "confidence": 0.95
+                },
+                {
+                    "name": "Unique_Patient_ID",
+                    "datatype": "integer",
+                    "order": 2,
+                    "sample_values": [],
+                    "description": "Unique blinded identifier for patient across multiple visits within the same facility. This field is not derived from or related to the individual and is compliant with CFR 45 Sec 164.514 (c )(1).",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "min": 1,
+                        "max": 100
+                    },
+                    "semantic_type": "patient_id",
+                    "generator_hint": "pattern",
+                    "confidence": 0.69
+                },
+                {
+                    "name": "drg_id",
+                    "datatype": "integer",
+                    "order": 3,
+                    "sample_values": [],
+                    "description": "DRG ID for every ms-drg code.",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "min": 1,
+                        "max": 100
+                    },
+                    "semantic_type": "generic_identifier",
+                    "generator_hint": "customer_id_generator",
+                    "confidence": 0.95
+                },
+                {
+                    "name": "Ms_drg_Code",
+                    "datatype": "string",
+                    "order": 4,
+                    "sample_values": [],
+                    "description": "Identifier for Medicare Severity DRG (MS-DRG) assigned to inpatient upon discharge. Join to MS_DRG master table for code and description.",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "min_length": 1,
+                        "max_length": 7,
+                        "parent_table": "MS_DRG master table for code and description",
+                        "parent_field": null,
+                        "categories": [
+                            "value1",
+                            "value2"
+                        ]
+                    },
+                    "semantic_type": "generic_code",
+                    "generator_hint": "code_generator",
+                    "confidence": 0.95
+                },
+                {
+                    "name": "Bill_Type",
+                    "datatype": "integer",
+                    "order": 5,
+                    "sample_values": [],
+                    "description": "3 digit bill type as submitted in the UB92/UB04 form.  A reference regarding the bill types can be found in Appendix A.",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "min": 1,
+                        "max": 100
+                    },
+                    "semantic_type": "integer",
+                    "generator_hint": "int",
+                    "confidence": 0.5
+                },
+                {
+                    "name": "Patient_Type",
+                    "datatype": "category",
+                    "order": 6,
+                    "sample_values": [],
+                    "description": "I=Inpatient, O=Outpatient",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "min_length": 1,
+                        "max_length": 1,
+                        "categories": [
+                            "I",
+                            "O"
+                        ]
+                    },
+                    "semantic_type": "generic_string",
+                    "generator_hint": "string_generator",
+                    "confidence": 0.5
+                },
+                {
+                    "name": "Gender",
+                    "datatype": "category",
+                    "order": 7,
+                    "sample_values": [],
+                    "description": "Patient gender:  M=Male,  F=Female, U=Unknown.",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "min_length": 1,
+                        "max_length": 1,
+                        "categories": [
+                            "M",
+                            "F",
+                            "U"
+                        ]
+                    },
+                    "semantic_type": "gender",
+                    "generator_hint": "category_generator",
+                    "confidence": 0.68
+                },
+                {
+                    "name": "Age",
+                    "datatype": "integer",
+                    "order": 8,
+                    "sample_values": [],
+                    "description": "Patient age.  Ages over 89 will be truncated to 90 per HIPAA regulations.",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "min": 1,
+                        "max": 100
+                    },
+                    "semantic_type": "integer",
+                    "generator_hint": "int",
+                    "confidence": 0.5
+                },
+                {
+                    "name": "Age_days",
+                    "datatype": "integer",
+                    "order": 9,
+                    "sample_values": [],
+                    "description": "Age in days where age in years is less than one.",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "min": 1,
+                        "max": 100
+                    },
+                    "semantic_type": "integer",
+                    "generator_hint": "int",
+                    "confidence": 0.5
+                },
+                {
+                    "name": "Pat_mar_stat",
+                    "datatype": "string",
+                    "order": 10,
+                    "sample_values": [],
+                    "description": "Patient marital status code.  Join to Marital Status master table for description.",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "min_length": 1,
+                        "max_length": 1,
+                        "parent_table": "Marital Status master table for description",
+                        "parent_field": null,
+                        "categories": [
+                            "value1",
+                            "value2"
+                        ]
+                    },
+                    "semantic_type": "generic_string",
+                    "generator_hint": "string_generator",
+                    "confidence": 0.5
+                },
+                {
+                    "name": "Admit_Date",
+                    "datatype": "date",
+                    "order": 11,
+                    "sample_values": [],
+                    "description": "Full date patient admitted. (YYYY-MM-DD)",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "start_date": "2020-01-01T00:00:00",
+                        "end_date": "2025-12-31T00:00:00",
+                        "categories": [
+                            "2020-01-01",
+                            "2021-01-01"
+                        ]
+                    },
+                    "semantic_type": "generic_date",
+                    "generator_hint": "date_generator",
+                    "confidence": 0.95
+                },
+                {
+                    "name": "Discharge_Date",
+                    "datatype": "date",
+                    "order": 12,
+                    "sample_values": [],
+                    "description": "Full date patient discharged. (YYYY-MM-DD)",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "start_date": "2020-01-01T00:00:00",
+                        "end_date": "2025-12-31T00:00:00",
+                        "categories": [
+                            "2020-01-01",
+                            "2021-01-01"
+                        ]
+                    },
+                    "semantic_type": "discharge_date",
+                    "generator_hint": "date",
+                    "confidence": 0.73
+                },
+                {
+                    "name": "Admission_source",
+                    "datatype": "string",
+                    "order": 13,
+                    "sample_values": [],
+                    "description": "Source of Admission as submitted in the UB92/UB billing form.",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "min_length": 1,
+                        "max_length": 4,
+                        "categories": [
+                            "value1",
+                            "value2"
+                        ]
+                    },
+                    "semantic_type": "generic_string",
+                    "generator_hint": "string_generator",
+                    "confidence": 0.5
+                },
+                {
+                    "name": "Admit_source_desc",
+                    "datatype": "string",
+                    "order": 14,
+                    "sample_values": [],
+                    "description": "Description of admission source.",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "min_length": 1,
+                        "max_length": 80,
+                        "categories": [
+                            "value1",
+                            "value2"
+                        ]
+                    },
+                    "semantic_type": "generic_string",
+                    "generator_hint": "string_generator",
+                    "confidence": 0.5
+                },
+                {
+                    "name": "Admission_type",
+                    "datatype": "string",
+                    "order": 15,
+                    "sample_values": [],
+                    "description": "Type of Admission as submitted in the UB92/UB04 billing form.",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "min_length": 1,
+                        "max_length": 1,
+                        "categories": [
+                            "value1",
+                            "value2"
+                        ]
+                    },
+                    "semantic_type": "generic_string",
+                    "generator_hint": "string_generator",
+                    "confidence": 0.5
+                },
+                {
+                    "name": "Admit_type_desc",
+                    "datatype": "string",
+                    "order": 16,
+                    "sample_values": [],
+                    "description": "Description of admission type.",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "min_length": 1,
+                        "max_length": 25,
+                        "categories": [
+                            "value1",
+                            "value2"
+                        ]
+                    },
+                    "semantic_type": "generic_string",
+                    "generator_hint": "string_generator",
+                    "confidence": 0.5
+                },
+                {
+                    "name": "Discharge_status",
+                    "datatype": "string",
+                    "order": 17,
+                    "sample_values": [],
+                    "description": "Patient Discharge Status as submitted in the UB92/UB04 billing form.",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "min_length": 1,
+                        "max_length": 2,
+                        "categories": [
+                            "value1",
+                            "value2"
+                        ]
+                    },
+                    "semantic_type": "status",
+                    "generator_hint": "category_generator",
+                    "confidence": 0.66
+                },
+                {
+                    "name": "Discharge_stat_desc",
+                    "datatype": "string",
+                    "order": 18,
+                    "sample_values": [],
+                    "description": "Description of discharge status.",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "min_length": 1,
+                        "max_length": 300,
+                        "categories": [
+                            "value1",
+                            "value2"
+                        ]
+                    },
+                    "semantic_type": "generic_string",
+                    "generator_hint": "string_generator",
+                    "confidence": 0.5
+                },
+                {
+                    "name": "Zip_code",
+                    "datatype": "string",
+                    "order": 19,
+                    "sample_values": [],
+                    "description": "Patient Zip Code.  Any zip codes containing less than 20,000 people will be set to a three digit default value per HIPAA regulations.",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "min_length": 1,
+                        "max_length": 5,
+                        "categories": [
+                            "value1",
+                            "value2"
+                        ]
+                    },
+                    "semantic_type": "generic_code",
+                    "generator_hint": "code_generator",
+                    "confidence": 0.95
+                },
+                {
+                    "name": "LOS",
+                    "datatype": "integer",
+                    "order": 20,
+                    "sample_values": [],
+                    "description": "Length of stay calculated as discharge date – admit date.",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "min": 1,
+                        "max": 100
+                    },
+                    "semantic_type": "integer",
+                    "generator_hint": "int",
+                    "confidence": 0.5
+                },
+                {
+                    "name": "Los_adm_pri_proc",
+                    "datatype": "integer",
+                    "order": 21,
+                    "sample_values": [],
+                    "description": "Length from admission to principle procedure.",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "min": 1,
+                        "max": 100
+                    },
+                    "semantic_type": "integer",
+                    "generator_hint": "int",
+                    "confidence": 0.5
+                },
+                {
+                    "name": "Los_pri_proc_disch",
+                    "datatype": "integer",
+                    "order": 22,
+                    "sample_values": [],
+                    "description": "Length from principle procedure to discharge",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "min": 1,
+                        "max": 100
+                    },
+                    "semantic_type": "integer",
+                    "generator_hint": "int",
+                    "confidence": 0.5
+                },
+                {
+                    "name": "Los_in_hrs",
+                    "datatype": "integer",
+                    "order": 23,
+                    "sample_values": [],
+                    "description": "Length of stay calculated in hours using admit date and hour and discharge date and hour where available.",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "min": 1,
+                        "max": 100
+                    },
+                    "semantic_type": "integer",
+                    "generator_hint": "int",
+                    "confidence": 0.5
+                },
+                {
+                    "name": "Mortality",
+                    "datatype": "integer",
+                    "order": 24,
+                    "sample_values": [],
+                    "description": "Flag to denote if the patient died during hospitalization.",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "min": 1,
+                        "max": 100
+                    },
+                    "semantic_type": "integer",
+                    "generator_hint": "int",
+                    "confidence": 0.5
+                },
+                {
+                    "name": "Total_charges",
+                    "datatype": "float",
+                    "order": 25,
+                    "sample_values": [],
+                    "description": "Patient's original total charge as submitted.  Represents total charges incurred during stay.",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "min": 0.0,
+                        "max": 100.0
+                    },
+                    "semantic_type": "float",
+                    "generator_hint": "float",
+                    "confidence": 0.5
+                },
+                {
+                    "name": "Payment_actual",
+                    "datatype": "float",
+                    "order": 26,
+                    "sample_values": [],
+                    "description": "Insurance payment for this encounter.",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "min": 0.0,
+                        "max": 100.0
+                    },
+                    "semantic_type": "salary",
+                    "generator_hint": "float",
+                    "confidence": 0.64
+                },
+                {
+                    "name": "Payment_expected",
+                    "datatype": "float",
+                    "order": 27,
+                    "sample_values": [],
+                    "description": "Total payments expected for visit based on product calculation. Expected payment is calculated as the total charges minus calculated payment adjustment.",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "min": 0.0,
+                        "max": 100.0
+                    },
+                    "semantic_type": "salary",
+                    "generator_hint": "float",
+                    "confidence": 0.64
+                },
+                {
+                    "name": "discount_amount",
+                    "datatype": "float",
+                    "order": 28,
+                    "sample_values": [],
+                    "description": "A discount (or writedown or reduction) off the billed price imposed by the insurer.",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "min": 0.0,
+                        "max": 100.0
+                    },
+                    "semantic_type": "amount",
+                    "generator_hint": "float",
+                    "confidence": 0.64
+                },
+                {
+                    "name": "pat_liability_amount",
+                    "datatype": "float",
+                    "order": 29,
+                    "sample_values": [],
+                    "description": "Patient liability populated from 835s",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "min": 0.0,
+                        "max": 100.0
+                    },
+                    "semantic_type": "amount",
+                    "generator_hint": "float",
+                    "confidence": 0.64
+                },
+                {
+                    "name": "pat_payment",
+                    "datatype": "float",
+                    "order": 30,
+                    "sample_values": [],
+                    "description": "Payments received from patient",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "min": 0.0,
+                        "max": 100.0
+                    },
+                    "semantic_type": "salary",
+                    "generator_hint": "float",
+                    "confidence": 0.64
+                },
+                {
+                    "name": "account_balance",
+                    "datatype": "float",
+                    "order": 31,
+                    "sample_values": [],
+                    "description": "Current account balance",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "min": 0.0,
+                        "max": 100.0
+                    },
+                    "semantic_type": "balance",
+                    "generator_hint": "float",
+                    "confidence": 0.81
+                },
+                {
+                    "name": "eob_writeoff",
+                    "datatype": "float",
+                    "order": 32,
+                    "sample_values": [],
+                    "description": "Contractual adjustments taken",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "min": 0.0,
+                        "max": 100.0
+                    },
+                    "semantic_type": "float",
+                    "generator_hint": "float",
+                    "confidence": 0.5
+                },
+                {
+                    "name": "contractual_adjustment",
+                    "datatype": "float",
+                    "order": 33,
+                    "sample_values": [],
+                    "description": "Transactions that reduce primary payers responsibility",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "min": 0.0,
+                        "max": 100.0
+                    },
+                    "semantic_type": "float",
+                    "generator_hint": "float",
+                    "confidence": 0.5
+                },
+                {
+                    "name": "other_adjustment",
+                    "datatype": "float",
+                    "order": 34,
+                    "sample_values": [],
+                    "description": "Adjustments made during the process of determining coverage, legal liability, and settling a claim.",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "min": 0.0,
+                        "max": 100.0
+                    },
+                    "semantic_type": "float",
+                    "generator_hint": "float",
+                    "confidence": 0.5
+                },
+                {
+                    "name": "other_payment",
+                    "datatype": "float",
+                    "order": 35,
+                    "sample_values": [],
+                    "description": "Miscellaneous payment/adjustment (does not affect account balance)",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "min": 0.0,
+                        "max": 100.0
+                    },
+                    "semantic_type": "salary",
+                    "generator_hint": "float",
+                    "confidence": 0.64
+                },
+                {
+                    "name": "amount_denied",
+                    "datatype": "float",
+                    "order": 36,
+                    "sample_values": [],
+                    "description": "Medical claims that have been received and processed by the payer, but have been marked as unpayable.",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "min": 0.0,
+                        "max": 100.0
+                    },
+                    "semantic_type": "amount",
+                    "generator_hint": "float",
+                    "confidence": 0.64
+                },
+                {
+                    "name": "amount_copay",
+                    "datatype": "float",
+                    "order": 37,
+                    "sample_values": [],
+                    "description": "A fixed amount ($20, for example) you pay for a covered health care service after you've paid your deductible.",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "min": 0.0,
+                        "max": 100.0
+                    },
+                    "semantic_type": "salary",
+                    "generator_hint": "float",
+                    "confidence": 0.64
+                },
+                {
+                    "name": "amount_deductible",
+                    "datatype": "float",
+                    "order": 38,
+                    "sample_values": [],
+                    "description": "The amount you pay for covered health care services before your insurance plan starts to pay.",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "min": 0.0,
+                        "max": 100.0
+                    },
+                    "semantic_type": "amount",
+                    "generator_hint": "float",
+                    "confidence": 0.64
+                },
+                {
+                    "name": "sec_insurance_payment",
+                    "datatype": "float",
+                    "order": 39,
+                    "sample_values": [],
+                    "description": "Secondary Insurance Payments",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "min": 0.0,
+                        "max": 100.0
+                    },
+                    "semantic_type": "salary",
+                    "generator_hint": "float",
+                    "confidence": 0.64
+                },
+                {
+                    "name": "days_to_readmit",
+                    "datatype": "integer",
+                    "order": 40,
+                    "sample_values": [],
+                    "description": "Calculation of days from an inpatient admission to another inpatient admission.",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "min": 1,
+                        "max": 100
+                    },
+                    "semantic_type": "integer",
+                    "generator_hint": "int",
+                    "confidence": 0.5
+                },
+                {
+                    "name": "readmit_record_id",
+                    "datatype": "integer",
+                    "order": 41,
+                    "sample_values": [],
+                    "description": "Record_ID for readmission encounter. A readmission is an inpatient visit followed up by another inpatient visit.",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "min": 1,
+                        "max": 100
+                    },
+                    "semantic_type": "generic_identifier",
+                    "generator_hint": "customer_id_generator",
+                    "confidence": 0.95
+                },
+                {
+                    "name": "Total_cost",
+                    "datatype": "float",
+                    "order": 42,
+                    "sample_values": [],
+                    "description": "Patient’s original total cost calculated using RCC methodology.",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "min": 0.0,
+                        "max": 100.0
+                    },
+                    "semantic_type": "amount",
+                    "generator_hint": "float",
+                    "confidence": 0.64
+                },
+                {
+                    "name": "Visit_order",
+                    "datatype": "integer",
+                    "order": 43,
+                    "sample_values": [],
+                    "description": "Sequencing variable to order records discharged within the same month.",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "min": 1,
+                        "max": 100
+                    },
+                    "semantic_type": "integer",
+                    "generator_hint": "int",
+                    "confidence": 0.5
+                },
+                {
+                    "name": "Days_to_nxt_visit",
+                    "datatype": "integer",
+                    "order": 44,
+                    "sample_values": [],
+                    "description": "Calculation of days to next inpatient or outpatient visit, if applicable.",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "min": 1,
+                        "max": 100
+                    },
+                    "semantic_type": "integer",
+                    "generator_hint": "int",
+                    "confidence": 0.5
+                },
+                {
+                    "name": "nxt_visit_record_id",
+                    "datatype": "integer",
+                    "order": 45,
+                    "sample_values": [],
+                    "description": "Record id for next visit (either inpatient or outpatient)",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "min": 1,
+                        "max": 100
+                    },
+                    "semantic_type": "generic_identifier",
+                    "generator_hint": "customer_id_generator",
+                    "confidence": 0.95
+                },
+                {
+                    "name": "time_or",
+                    "datatype": "category",
+                    "order": 46,
+                    "sample_values": [],
+                    "description": "Duration of operation room procedure (not required). Values are shown in mins.",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "min": 1,
+                        "max": 100,
+                        "categories": [
+                            "are shown in mins"
+                        ]
+                    },
+                    "semantic_type": "generic_string",
+                    "generator_hint": "string_generator",
+                    "confidence": 0.5
+                },
+                {
+                    "name": "icu_ccu_days",
+                    "datatype": "integer",
+                    "order": 47,
+                    "sample_values": [],
+                    "description": "Number of days the patient has spent in the ICU",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "min": 1,
+                        "max": 100
+                    },
+                    "semantic_type": "integer",
+                    "generator_hint": "int",
+                    "confidence": 0.5
+                },
+                {
+                    "name": "AttendingPhysicianNpi",
+                    "datatype": "string",
+                    "order": 48,
+                    "sample_values": [],
+                    "description": "Attending Provider National Provider Identifier code",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "min_length": 1,
+                        "max_length": 10,
+                        "categories": [
+                            "value1",
+                            "value2"
+                        ]
+                    },
+                    "semantic_type": "generic_string",
+                    "generator_hint": "string_generator",
+                    "confidence": 0.5
+                },
+                {
+                    "name": "OperatingPhysicianNpi",
+                    "datatype": "string",
+                    "order": 49,
+                    "sample_values": [],
+                    "description": "Operating Provider National Provider Identifier code",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "min_length": 1,
+                        "max_length": 10,
+                        "categories": [
+                            "value1",
+                            "value2"
+                        ]
+                    },
+                    "semantic_type": "rating",
+                    "generator_hint": "category_generator",
+                    "confidence": 0.64
+                },
+                {
+                    "name": "ReferringPhysicianNpi",
+                    "datatype": "string",
+                    "order": 50,
+                    "sample_values": [],
+                    "description": "Referring Provider National Provider Identifier code",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "min_length": 1,
+                        "max_length": 10,
+                        "categories": [
+                            "value1",
+                            "value2"
+                        ]
+                    },
+                    "semantic_type": "generic_string",
+                    "generator_hint": "string_generator",
+                    "confidence": 0.5
+                },
+                {
+                    "name": "AdmittingPhysicianNpi",
+                    "datatype": "string",
+                    "order": 51,
+                    "sample_values": [],
+                    "description": "Admitting Provider National Provider Identifier code",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "min_length": 1,
+                        "max_length": 10,
+                        "categories": [
+                            "value1",
+                            "value2"
+                        ]
+                    },
+                    "semantic_type": "generic_string",
+                    "generator_hint": "string_generator",
+                    "confidence": 0.5
+                },
+                {
+                    "name": "ServingPhysicianNpi",
+                    "datatype": "string",
+                    "order": 52,
+                    "sample_values": [],
+                    "description": "Serving Provider National Provider Identifier code",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "min_length": 1,
+                        "max_length": 10,
+                        "categories": [
+                            "value1",
+                            "value2"
+                        ]
+                    },
+                    "semantic_type": "generic_string",
+                    "generator_hint": "string_generator",
+                    "confidence": 0.5
+                },
+                {
+                    "name": "revised_Pay_Amount",
+                    "datatype": "float",
+                    "order": 53,
+                    "sample_values": [],
+                    "description": "Revised payment amount field",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "min": 0.0,
+                        "max": 100.0
+                    },
+                    "semantic_type": "salary",
+                    "generator_hint": "float",
+                    "confidence": 0.64
+                },
+                {
+                    "name": "revised_Pay_Amount_indicator",
+                    "datatype": "string",
+                    "order": 54,
+                    "sample_values": [],
+                    "description": "Revised payment indicator field.",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "min_length": 1,
+                        "max_length": 50,
+                        "categories": [
+                            "value1",
+                            "value2"
+                        ]
+                    },
+                    "semantic_type": "salary",
+                    "generator_hint": "float",
+                    "confidence": 0.64
+                }
+            ]
+        },
+        {
+            "sheet_name": "CPT",
+            "is_empty": true,
+            "columns": []
+        },
+        {
+            "sheet_name": "procedures ",
+            "is_empty": false,
+            "row_count": 100,
+            "columns": [
+                {
+                    "name": "Record_ID",
+                    "datatype": "integer",
+                    "order": 0,
+                    "sample_values": [],
+                    "description": "Unique blinded patient identifier for visit",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "min": 1,
+                        "max": 100
+                    },
+                    "semantic_type": "generic_identifier",
+                    "generator_hint": "customer_id_generator",
+                    "confidence": 0.95
+                },
+                {
+                    "name": "Icd_procedure_code",
+                    "datatype": "string",
+                    "order": 1,
+                    "sample_values": [],
+                    "description": "ICD-9/10 Procedure code",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "min_length": 1,
+                        "max_length": 8,
+                        "categories": [
+                            "value1",
+                            "value2"
+                        ]
+                    },
+                    "semantic_type": "generic_code",
+                    "generator_hint": "code_generator",
+                    "confidence": 0.95
+                },
+                {
+                    "name": "Icd_procedure_desc",
+                    "datatype": "string",
+                    "order": 2,
+                    "sample_values": [],
+                    "description": "ICD-9/10 Procedure code description",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "min_length": 1,
+                        "max_length": 200,
+                        "categories": [
+                            "value1",
+                            "value2"
+                        ]
+                    },
+                    "semantic_type": "diagnosis_code",
+                    "generator_hint": "string",
+                    "confidence": 0.66
+                },
+                {
+                    "name": "Proc_Class",
+                    "datatype": "integer",
+                    "order": 3,
+                    "sample_values": [],
+                    "description": "Id for donating procedure class.",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "min": 1,
+                        "max": 100
+                    },
+                    "semantic_type": "integer",
+                    "generator_hint": "int",
+                    "confidence": 0.5
+                },
+                {
+                    "name": "Proc_Class_Desc",
+                    "datatype": "string",
+                    "order": 4,
+                    "sample_values": [],
+                    "description": "Description of procedure class for every proc class id.",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "min_length": 1,
+                        "max_length": 500,
+                        "categories": [
+                            "value1",
+                            "value2"
+                        ]
+                    },
+                    "semantic_type": "generic_string",
+                    "generator_hint": "string_generator",
+                    "confidence": 0.5
+                },
+                {
+                    "name": "AHRQ_Version",
+                    "datatype": "integer",
+                    "order": 5,
+                    "sample_values": [],
+                    "description": "Agency for Healthcare Research and Quality(AHRQ) version for every procedure class.",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "min": 1,
+                        "max": 100
+                    },
+                    "semantic_type": "integer",
+                    "generator_hint": "int",
+                    "confidence": 0.5
+                },
+                {
+                    "name": "procedure_day",
+                    "datatype": "integer",
+                    "order": 6,
+                    "sample_values": [],
+                    "description": "Day of procedure (compared to admission).  Procedures occurring before admission will be negative",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "min": 1,
+                        "max": 100
+                    },
+                    "semantic_type": "integer",
+                    "generator_hint": "int",
+                    "confidence": 0.5
+                },
+                {
+                    "name": "procedure_order",
+                    "datatype": "category",
+                    "order": 7,
+                    "sample_values": [],
+                    "description": "Sequence of procedure (1 = Principal procedure, 2 = Secondary procedure, etc)",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "min": 1,
+                        "max": 100,
+                        "categories": [
+                            "1",
+                            "2"
+                        ]
+                    },
+                    "semantic_type": "generic_string",
+                    "generator_hint": "string_generator",
+                    "confidence": 0.5
+                }
+            ]
+        },
+        {
+            "sheet_name": "diagnoses",
+            "is_empty": false,
+            "row_count": 100,
+            "columns": [
+                {
+                    "name": "Record_ID",
+                    "datatype": "integer",
+                    "order": 0,
+                    "sample_values": [],
+                    "description": "Unique blinded patient identifier for visit",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "min": 1,
+                        "max": 100
+                    },
+                    "semantic_type": "generic_identifier",
+                    "generator_hint": "customer_id_generator",
+                    "confidence": 0.95
+                },
+                {
+                    "name": "icd_diagnosis_code",
+                    "datatype": "string",
+                    "order": 1,
+                    "sample_values": [],
+                    "description": "ICD-9/10 Diagnosis Code",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "min_length": 1,
+                        "max_length": 8,
+                        "categories": [
+                            "value1",
+                            "value2"
+                        ]
+                    },
+                    "semantic_type": "diagnosis_code",
+                    "generator_hint": "string",
+                    "confidence": 0.69
+                },
+                {
+                    "name": "icd_diagnosis_desc",
+                    "datatype": "string",
+                    "order": 2,
+                    "sample_values": [],
+                    "description": "ICD-9/10 Diagnosis code description",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "min_length": 1,
+                        "max_length": 250,
+                        "categories": [
+                            "value1",
+                            "value2"
+                        ]
+                    },
+                    "semantic_type": "diagnosis_code",
+                    "generator_hint": "string",
+                    "confidence": 0.71
+                },
+                {
+                    "name": "code_type",
+                    "datatype": "category",
+                    "order": 3,
+                    "sample_values": [],
+                    "description": "P=Principal, S=Secondary Diagnosis, A = Admitting diagnosis",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "min_length": 1,
+                        "max_length": 1,
+                        "categories": [
+                            "P",
+                            "S",
+                            "A"
+                        ]
+                    },
+                    "semantic_type": "generic_string",
+                    "generator_hint": "string_generator",
+                    "confidence": 0.5
+                },
+                {
+                    "name": "diagnosis_order",
+                    "datatype": "category",
+                    "order": 4,
+                    "sample_values": [],
+                    "description": "Sequence of diagnosis (1 = Principal diagnosis, 2 = Secondary diagnosis, etc)",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "min": 1,
+                        "max": 100,
+                        "categories": [
+                            "1",
+                            "2"
+                        ]
+                    },
+                    "semantic_type": "diagnosis_code",
+                    "generator_hint": "string",
+                    "confidence": 0.71
+                },
+                {
+                    "name": "present_on_admit",
+                    "datatype": "string",
+                    "order": 5,
+                    "sample_values": [],
+                    "description": "Present on admission indicator.",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "min_length": 1,
+                        "max_length": 1,
+                        "categories": [
+                            "value1",
+                            "value2"
+                        ]
+                    },
+                    "semantic_type": "generic_string",
+                    "generator_hint": "string_generator",
+                    "confidence": 0.5
+                },
+                {
+                    "name": "icd_diag_cc",
+                    "datatype": "string",
+                    "order": 6,
+                    "sample_values": [],
+                    "description": "Determines if the ICD-9/10 is defined as either a complication or comorbidity (CC).",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "min_length": 1,
+                        "max_length": 1,
+                        "categories": [
+                            "value1",
+                            "value2"
+                        ]
+                    },
+                    "semantic_type": "diagnosis_code",
+                    "generator_hint": "string",
+                    "confidence": 0.71
+                },
+                {
+                    "name": "icd_diag_mcc",
+                    "datatype": "integer",
+                    "order": 7,
+                    "sample_values": [],
+                    "description": "Determines if the ICD-9/10 is defined as either a a major complication or comorbidity (MCC)",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "min": 1,
+                        "max": 100
+                    },
+                    "semantic_type": "diagnosis_code",
+                    "generator_hint": "string",
+                    "confidence": 0.71
+                },
+                {
+                    "name": "chronic_condition_ind",
+                    "datatype": "category",
+                    "order": 8,
+                    "sample_values": [],
+                    "description": "flag for indication of (1=chronic or 0=non-chronic)",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "min": 1,
+                        "max": 100,
+                        "categories": [
+                            "1",
+                            "non"
+                        ]
+                    },
+                    "semantic_type": "generic_string",
+                    "generator_hint": "string_generator",
+                    "confidence": 0.5
+                },
+                {
+                    "name": "chronic_condition_ind_desc",
+                    "datatype": "category",
+                    "order": 9,
+                    "sample_values": [],
+                    "description": "Description for flag (1=chronic or 0=non-chronic)",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "min_length": 1,
+                        "max_length": 1,
+                        "categories": [
+                            "1",
+                            "non"
+                        ]
+                    },
+                    "semantic_type": "generic_string",
+                    "generator_hint": "string_generator",
+                    "confidence": 0.5
+                },
+                {
+                    "name": "body_system",
+                    "datatype": "integer",
+                    "order": 10,
+                    "sample_values": [],
+                    "description": "Body systems code",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "min": 1,
+                        "max": 100
+                    },
+                    "semantic_type": "integer",
+                    "generator_hint": "int",
+                    "confidence": 0.5
+                },
+                {
+                    "name": "body_system_desc",
+                    "datatype": "string",
+                    "order": 11,
+                    "sample_values": [],
+                    "description": "Body systems are groups of organs and tissues that work together to perform important functions in the body",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "min_length": 1,
+                        "max_length": 100,
+                        "categories": [
+                            "value1",
+                            "value2"
+                        ]
+                    },
+                    "semantic_type": "generic_string",
+                    "generator_hint": "string_generator",
+                    "confidence": 0.5
+                },
+                {
+                    "name": "AHRQ_version",
+                    "datatype": "integer",
+                    "order": 12,
+                    "sample_values": [],
+                    "description": "Agency for Healthcare Research and Quality(AHRQ) version for every procedure class.",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "min": 1,
+                        "max": 100
+                    },
+                    "semantic_type": "integer",
+                    "generator_hint": "int",
+                    "confidence": 0.5
+                }
+            ]
+        },
+        {
+            "sheet_name": "payers",
+            "is_empty": false,
+            "row_count": 100,
+            "columns": [
+                {
+                    "name": "Record_ID",
+                    "datatype": "integer",
+                    "order": 0,
+                    "sample_values": [],
+                    "description": "Unique blinded identifier for each patient visit.",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "min": 1,
+                        "max": 100
+                    },
+                    "semantic_type": "generic_identifier",
+                    "generator_hint": "customer_id_generator",
+                    "confidence": 0.95
+                },
+                {
+                    "name": "Payer_order",
+                    "datatype": "category",
+                    "order": 1,
+                    "sample_values": [],
+                    "description": "Indicates the order of payers.  1 = primary payer, 2 = secondary payer, etc.",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "min": 1,
+                        "max": 100,
+                        "categories": [
+                            "1",
+                            "2"
+                        ]
+                    },
+                    "semantic_type": "salary",
+                    "generator_hint": "float",
+                    "confidence": 0.69
+                },
+                {
+                    "name": "Emp_St_Code",
+                    "datatype": "integer",
+                    "order": 2,
+                    "sample_values": [],
+                    "description": "Employment status code, used for workman comp claims.  Join to Employment status master table for description.",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "min": 1,
+                        "max": 100,
+                        "parent_table": "Employment status master table for description",
+                        "parent_field": null
+                    },
+                    "semantic_type": "generic_code",
+                    "generator_hint": "code_generator",
+                    "confidence": 0.95
+                },
+                {
+                    "name": "Pat_Rel_Code",
+                    "datatype": "integer",
+                    "order": 3,
+                    "sample_values": [],
+                    "description": "Patient relation to insured.  Join to Patient Relationship master table for description.",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "min": 1,
+                        "max": 100,
+                        "parent_table": "Patient Relationship master table for description",
+                        "parent_field": null
+                    },
+                    "semantic_type": "generic_code",
+                    "generator_hint": "code_generator",
+                    "confidence": 0.95
+                },
+                {
+                    "name": "Payer_Desc",
+                    "datatype": "string",
+                    "order": 4,
+                    "sample_values": [],
+                    "description": "Description of patient’s payer.",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "min_length": 1,
+                        "max_length": 75,
+                        "categories": [
+                            "value1",
+                            "value2"
+                        ]
+                    },
+                    "semantic_type": "salary",
+                    "generator_hint": "float",
+                    "confidence": 0.69
+                },
+                {
+                    "name": "Ins_Plan_Desc",
+                    "datatype": "string",
+                    "order": 5,
+                    "sample_values": [],
+                    "description": "Description of patient's insurance provider.",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "min_length": 1,
+                        "max_length": 100,
+                        "categories": [
+                            "value1",
+                            "value2"
+                        ]
+                    },
+                    "semantic_type": "generic_string",
+                    "generator_hint": "string_generator",
+                    "confidence": 0.5
+                },
+                {
+                    "name": "Payer_cat",
+                    "datatype": "string",
+                    "order": 6,
+                    "sample_values": [],
+                    "description": "Standardized payer category",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "min_length": 1,
+                        "max_length": 10,
+                        "categories": [
+                            "value1",
+                            "value2"
+                        ]
+                    },
+                    "semantic_type": "salary",
+                    "generator_hint": "float",
+                    "confidence": 0.69
+                }
+            ]
+        },
+        {
+            "sheet_name": "cpt_code",
+            "is_empty": false,
+            "row_count": 100,
+            "columns": [
+                {
+                    "name": "CPT_code",
+                    "datatype": "string",
+                    "order": 0,
+                    "sample_values": [],
+                    "description": "CPT code",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "min_length": 1,
+                        "max_length": 5,
+                        "categories": [
+                            "value1",
+                            "value2"
+                        ]
+                    },
+                    "semantic_type": "cpt_code",
+                    "generator_hint": "string",
+                    "confidence": 0.8
+                },
+                {
+                    "name": "CPT_desc",
+                    "datatype": "string",
+                    "order": 1,
+                    "sample_values": [],
+                    "description": "CPT code description",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "min_length": 1,
+                        "max_length": 2500,
+                        "categories": [
+                            "value1",
+                            "value2"
+                        ]
+                    },
+                    "semantic_type": "cpt_code",
+                    "generator_hint": "string",
+                    "confidence": 0.76
+                }
+            ]
+        },
+        {
+            "sheet_name": "cpt_modifier",
+            "is_empty": false,
+            "row_count": 100,
+            "columns": [
+                {
+                    "name": "CPT_modifier_code",
+                    "datatype": "string",
+                    "order": 0,
+                    "sample_values": [],
+                    "description": "Unique Key CPT modifier code",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "min_length": 1,
+                        "max_length": 2,
+                        "categories": [
+                            "value1",
+                            "value2"
+                        ]
+                    },
+                    "semantic_type": "cpt_code",
+                    "generator_hint": "string",
+                    "confidence": 0.64
+                },
+                {
+                    "name": "CPT_modifier_desc",
+                    "datatype": "string",
+                    "order": 1,
+                    "sample_values": [],
+                    "description": "CPT modifier description",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "min_length": 1,
+                        "max_length": 200,
+                        "categories": [
+                            "value1",
+                            "value2"
+                        ]
+                    },
+                    "semantic_type": "cpt_code",
+                    "generator_hint": "string",
+                    "confidence": 0.64
+                }
+            ]
+        },
+        {
+            "sheet_name": "employment_status",
+            "is_empty": false,
+            "row_count": 100,
+            "columns": [
+                {
+                    "name": "Emp_St_Code",
+                    "datatype": "integer",
+                    "order": 0,
+                    "sample_values": [],
+                    "description": "Patient employment status.",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "min": 1,
+                        "max": 100
+                    },
+                    "semantic_type": "generic_code",
+                    "generator_hint": "code_generator",
+                    "confidence": 0.95
+                },
+                {
+                    "name": "Emp_St_Desc",
+                    "datatype": "string",
+                    "order": 1,
+                    "sample_values": [],
+                    "description": "Description of patient employment status.",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "min_length": 1,
+                        "max_length": 20,
+                        "categories": [
+                            "value1",
+                            "value2"
+                        ]
+                    },
+                    "semantic_type": "generic_string",
+                    "generator_hint": "string_generator",
+                    "confidence": 0.5
+                }
+            ]
+        },
+        {
+            "sheet_name": "dtl_charges",
+            "is_empty": false,
+            "row_count": 100,
+            "columns": [
+                {
+                    "name": "Record_ID",
+                    "datatype": "integer",
+                    "order": 0,
+                    "sample_values": [],
+                    "description": "Unique blinded patient identifier for visit",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "min": 1,
+                        "max": 100
+                    },
+                    "semantic_type": "generic_identifier",
+                    "generator_hint": "customer_id_generator",
+                    "confidence": 0.95
+                },
+                {
+                    "name": "Charge_ID",
+                    "datatype": "integer",
+                    "order": 1,
+                    "sample_values": [],
+                    "description": "Unique identifier for charge item.  Join to Charge Master master table for descriptions of charge items.",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "min": 1,
+                        "max": 100,
+                        "parent_table": "Charge Master master table for descriptions of charge items",
+                        "parent_field": null
+                    },
+                    "semantic_type": "generic_identifier",
+                    "generator_hint": "customer_id_generator",
+                    "confidence": 0.95
+                },
+                {
+                    "name": "Service_day",
+                    "datatype": "integer",
+                    "order": 2,
+                    "sample_values": [],
+                    "description": "Day of visit on which service occurred (compared to admission).  Services occurring prior to admission will be negative.",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "min": 1,
+                        "max": 100
+                    },
+                    "semantic_type": "integer",
+                    "generator_hint": "int",
+                    "confidence": 0.5
+                },
+                {
+                    "name": "Cpt_code",
+                    "datatype": "string",
+                    "order": 3,
+                    "sample_values": [],
+                    "description": "CPT code submitted by hospital for charge item if applicable.",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "min_length": 1,
+                        "max_length": 5,
+                        "categories": [
+                            "value1",
+                            "value2"
+                        ]
+                    },
+                    "semantic_type": "cpt_code",
+                    "generator_hint": "string",
+                    "confidence": 0.8
+                },
+                {
+                    "name": "Cpt_modifier",
+                    "datatype": "string",
+                    "order": 4,
+                    "sample_values": [],
+                    "description": "CPT modifier submitted by hospital for charge item if applicable.  Join to CPT Modifier master table for description.",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "min_length": 1,
+                        "max_length": 2,
+                        "parent_table": "CPT Modifier master table for description",
+                        "parent_field": null,
+                        "categories": [
+                            "value1",
+                            "value2"
+                        ]
+                    },
+                    "semantic_type": "cpt_code",
+                    "generator_hint": "string",
+                    "confidence": 0.64
+                },
+                {
+                    "name": "Units",
+                    "datatype": "float",
+                    "order": 5,
+                    "sample_values": [],
+                    "description": "Number of units of charge item",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "min": 0.0,
+                        "max": 100.0
+                    },
+                    "semantic_type": "float",
+                    "generator_hint": "float",
+                    "confidence": 0.5
+                },
+                {
+                    "name": "Charge",
+                    "datatype": "float",
+                    "order": 6,
+                    "sample_values": [],
+                    "description": "Total charge of charge item",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "min": 0.0,
+                        "max": 100.0
+                    },
+                    "semantic_type": "float",
+                    "generator_hint": "float",
+                    "confidence": 0.5
+                }
+            ]
+        },
+        {
+            "sheet_name": "charge_master ",
+            "is_empty": false,
+            "row_count": 100,
+            "columns": [
+                {
+                    "name": "Charge_ID",
+                    "datatype": "integer",
+                    "order": 0,
+                    "sample_values": [],
+                    "description": "Unique identifier for each hospital charge description master item.  Used to join to Dtl_Charges.",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "min": 1,
+                        "max": 100,
+                        "parent_table": "Dtl_Charges",
+                        "parent_field": null,
+                        "is_master_lookup": true,
+                        "master_table": "Dtl_Charges"
+                    },
+                    "semantic_type": "generic_identifier",
+                    "generator_hint": "customer_id_generator",
+                    "confidence": 0.95
+                },
+                {
+                    "name": "Cdm_Version",
+                    "datatype": "integer",
+                    "order": 1,
+                    "sample_values": [],
+                    "description": "CDM Version number where available.",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "min": 1,
+                        "max": 100
+                    },
+                    "semantic_type": "integer",
+                    "generator_hint": "int",
+                    "confidence": 0.5
+                },
+                {
+                    "name": "Charge_Code",
+                    "datatype": "string",
+                    "order": 2,
+                    "sample_values": [],
+                    "description": "CDM Charge Code",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "min_length": 1,
+                        "max_length": 25,
+                        "categories": [
+                            "value1",
+                            "value2"
+                        ]
+                    },
+                    "semantic_type": "generic_code",
+                    "generator_hint": "code_generator",
+                    "confidence": 0.95
+                },
+                {
+                    "name": "Charge_Desc",
+                    "datatype": "string",
+                    "order": 3,
+                    "sample_values": [],
+                    "description": "Description of hospital charge code",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "min_length": 1,
+                        "max_length": 300,
+                        "categories": [
+                            "value1",
+                            "value2"
+                        ]
+                    },
+                    "semantic_type": "generic_string",
+                    "generator_hint": "string_generator",
+                    "confidence": 0.5
+                },
+                {
+                    "name": "Cdm_Dept_Code",
+                    "datatype": "string",
+                    "order": 4,
+                    "sample_values": [],
+                    "description": "Hospital department code for charge code.",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "min_length": 1,
+                        "max_length": 10,
+                        "categories": [
+                            "value1",
+                            "value2"
+                        ]
+                    },
+                    "semantic_type": "generic_code",
+                    "generator_hint": "code_generator",
+                    "confidence": 0.95
+                },
+                {
+                    "name": "Cdm_Std_ID",
+                    "datatype": "integer",
+                    "order": 5,
+                    "sample_values": [],
+                    "description": "Foreign key to the standardized charge master.",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "min": 1,
+                        "max": 100,
+                        "parent_table": "the standardized charge master",
+                        "parent_field": null
+                    },
+                    "semantic_type": "generic_identifier",
+                    "generator_hint": "customer_id_generator",
+                    "confidence": 0.95
+                },
+                {
+                    "name": "Cdm_to_std_conv_factor",
+                    "datatype": "float",
+                    "order": 6,
+                    "sample_values": [],
+                    "description": "Factor to convert hospital charge master to standard charge master unit of measure",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "min": 0.0,
+                        "max": 100.0
+                    },
+                    "semantic_type": "float",
+                    "generator_hint": "float",
+                    "confidence": 0.5
+                },
+                {
+                    "name": "Chg_in_time",
+                    "datatype": "integer",
+                    "order": 7,
+                    "sample_values": [],
+                    "description": "Time stamp on record",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "min": 1,
+                        "max": 100
+                    },
+                    "semantic_type": "integer",
+                    "generator_hint": "int",
+                    "confidence": 0.5
+                },
+                {
+                    "name": "Effective_Date",
+                    "datatype": "date",
+                    "order": 8,
+                    "sample_values": [],
+                    "description": "Effective date for hospital charge code  (YYYY-MM-DD)",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "start_date": "2020-01-01T00:00:00",
+                        "end_date": "2025-12-31T00:00:00",
+                        "categories": [
+                            "2020-01-01",
+                            "2021-01-01"
+                        ]
+                    },
+                    "semantic_type": "generic_date",
+                    "generator_hint": "date_generator",
+                    "confidence": 0.95
+                },
+                {
+                    "name": "End_Date",
+                    "datatype": "date",
+                    "order": 9,
+                    "sample_values": [],
+                    "description": "Expiration date for hospital charge code (YYYY-MM-DD)",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "start_date": "2020-01-01T00:00:00",
+                        "end_date": "2025-12-31T00:00:00",
+                        "categories": [
+                            "2020-01-01",
+                            "2021-01-01"
+                        ]
+                    },
+                    "semantic_type": "end_date",
+                    "generator_hint": "date",
+                    "confidence": 0.68
+                },
+                {
+                    "name": "ICUIndicator",
+                    "datatype": "category",
+                    "order": 10,
+                    "sample_values": [],
+                    "description": "Indicator for patient's treatment occurs in ICU or not (0= No, 1=Yes)",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "min": 1,
+                        "max": 100,
+                        "categories": [
+                            "0",
+                            "1"
+                        ]
+                    },
+                    "semantic_type": "generic_string",
+                    "generator_hint": "string_generator",
+                    "confidence": 0.5
+                }
+            ]
+        },
+        {
+            "sheet_name": "Standard_Charge_Master",
+            "is_empty": true,
+            "columns": []
+        },
+        {
+            "sheet_name": "marital_status",
+            "is_empty": false,
+            "row_count": 100,
+            "columns": [
+                {
+                    "name": "Pat_Mar_Stat",
+                    "datatype": "string",
+                    "order": 0,
+                    "sample_values": [],
+                    "description": "Patient marital status.",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "min_length": 1,
+                        "max_length": 1,
+                        "categories": [
+                            "value1",
+                            "value2"
+                        ]
+                    },
+                    "semantic_type": "generic_string",
+                    "generator_hint": "string_generator",
+                    "confidence": 0.5
+                },
+                {
+                    "name": "Pat_Mar_Stat_Desc",
+                    "datatype": "string",
+                    "order": 1,
+                    "sample_values": [],
+                    "description": "Description of patient marital status.",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "min_length": 1,
+                        "max_length": 12,
+                        "categories": [
+                            "value1",
+                            "value2"
+                        ]
+                    },
+                    "semantic_type": "generic_string",
+                    "generator_hint": "string_generator",
+                    "confidence": 0.5
+                }
+            ]
+        },
+        {
+            "sheet_name": "provider",
+            "is_empty": false,
+            "row_count": 100,
+            "columns": [
+                {
+                    "name": "Provider_ID",
+                    "datatype": "integer",
+                    "order": 0,
+                    "sample_values": [],
+                    "description": "Unique blinded hospital identifier",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "min": 1,
+                        "max": 100
+                    },
+                    "semantic_type": "generic_identifier",
+                    "generator_hint": "customer_id_generator",
+                    "confidence": 0.95
+                },
+                {
+                    "name": "FacilityNPI",
+                    "datatype": "integer",
+                    "order": 1,
+                    "sample_values": [],
+                    "description": "Facility NPI",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "min": 1,
+                        "max": 100
+                    },
+                    "semantic_type": "integer",
+                    "generator_hint": "int",
+                    "confidence": 0.5
+                },
+                {
+                    "name": "Provider_Zip",
+                    "datatype": "string",
+                    "order": 2,
+                    "sample_values": [],
+                    "description": "Provider Zip Code.  Any zip codes containing less than 20,000 people will be set to a three digit default value per HIPAA regulations.",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "min_length": 1,
+                        "max_length": 10,
+                        "categories": [
+                            "value1",
+                            "value2"
+                        ]
+                    },
+                    "semantic_type": "zip_code",
+                    "generator_hint": "pattern",
+                    "confidence": 0.64
+                },
+                {
+                    "name": "Bed_Grp",
+                    "datatype": "integer",
+                    "order": 3,
+                    "sample_values": [],
+                    "description": "Bed_grp identifier",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "min": 1,
+                        "max": 100
+                    },
+                    "semantic_type": "integer",
+                    "generator_hint": "int",
+                    "confidence": 0.5
+                },
+                {
+                    "name": "Bed_Grp_Desc",
+                    "datatype": "category",
+                    "order": 4,
+                    "sample_values": [],
+                    "description": "Value of 1-5 based on bed size.  1= Less Than 100 Beds, 2=100-199 Beds, 3=200-299 Beds, 4=300-499 Beds, 5=500 or More Beds",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "min_length": 1,
+                        "max_length": 25,
+                        "categories": [
+                            "1",
+                            "2",
+                            "3",
+                            "4",
+                            "5"
+                        ]
+                    },
+                    "semantic_type": "generic_string",
+                    "generator_hint": "string_generator",
+                    "confidence": 0.5
+                },
+                {
+                    "name": "Teaching",
+                    "datatype": "string",
+                    "order": 5,
+                    "sample_values": [],
+                    "description": "Teaching status for provider.  Major teaching includes hospitals that are members of the Council of Teaching Hospitals.  Minor teaching includes hospitals who are not members but that have accredited residency programs.  Those that meet either criteria are classified as Non-teaching.",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "min_length": 1,
+                        "max_length": 14,
+                        "categories": [
+                            "value1",
+                            "value2"
+                        ]
+                    },
+                    "semantic_type": "generic_string",
+                    "generator_hint": "string_generator",
+                    "confidence": 0.5
+                },
+                {
+                    "name": "Urban_Rural",
+                    "datatype": "string",
+                    "order": 6,
+                    "sample_values": [],
+                    "description": "Urban/rural status for provider",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "min_length": 1,
+                        "max_length": 5,
+                        "categories": [
+                            "value1",
+                            "value2"
+                        ]
+                    },
+                    "semantic_type": "generic_string",
+                    "generator_hint": "string_generator",
+                    "confidence": 0.5
+                },
+                {
+                    "name": "State",
+                    "datatype": "string",
+                    "order": 7,
+                    "sample_values": [],
+                    "description": "Provider state",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "min_length": 1,
+                        "max_length": 2
+                    },
+                    "semantic_type": "state",
+                    "generator_hint": "category_generator",
+                    "confidence": 0.68
+                },
+                {
+                    "name": "Region",
+                    "datatype": "integer",
+                    "order": 8,
+                    "sample_values": [],
+                    "description": "Geographic region identifier in which provider is located.  Regions correspond with 9 US Census regions.",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "min": 1,
+                        "max": 100
+                    },
+                    "semantic_type": "integer",
+                    "generator_hint": "int",
+                    "confidence": 0.5
+                },
+                {
+                    "name": "Region_Desc",
+                    "datatype": "string",
+                    "order": 9,
+                    "sample_values": [],
+                    "description": "Description of geographic region.",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "min_length": 1,
+                        "max_length": 20
+                    },
+                    "semantic_type": "state",
+                    "generator_hint": "category_generator",
+                    "confidence": 0.64
+                },
+                {
+                    "name": "Geo_Division",
+                    "datatype": "integer",
+                    "order": 10,
+                    "sample_values": [],
+                    "description": "Geographic division identifier in which provider is located.  Areas correspond with 4 US Census geographic areas.",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "min": 1,
+                        "max": 100
+                    },
+                    "semantic_type": "integer",
+                    "generator_hint": "int",
+                    "confidence": 0.5
+                },
+                {
+                    "name": "Geo_Division_Desc",
+                    "datatype": "string",
+                    "order": 11,
+                    "sample_values": [],
+                    "description": "Description of geographic division.",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "min_length": 1,
+                        "max_length": 10,
+                        "categories": [
+                            "value1",
+                            "value2"
+                        ]
+                    },
+                    "semantic_type": "generic_string",
+                    "generator_hint": "string_generator",
+                    "confidence": 0.5
+                },
+                {
+                    "name": "RCC",
+                    "datatype": "float",
+                    "order": 12,
+                    "sample_values": [],
+                    "description": "Ratio of cost to charge for provider.",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "min": 0.0,
+                        "max": 100.0
+                    },
+                    "semantic_type": "float",
+                    "generator_hint": "float",
+                    "confidence": 0.5
+                }
+            ]
+        },
+        {
+            "sheet_name": "provider_cbsa",
+            "is_empty": false,
+            "row_count": 100,
+            "columns": [
+                {
+                    "name": "Provider_ID",
+                    "datatype": "integer",
+                    "order": 0,
+                    "sample_values": [],
+                    "description": "Unique blinded hospital identifier",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "min": 1,
+                        "max": 100
+                    },
+                    "semantic_type": "generic_identifier",
+                    "generator_hint": "customer_id_generator",
+                    "confidence": 0.95
+                },
+                {
+                    "name": "cbsa",
+                    "datatype": "string",
+                    "order": 1,
+                    "sample_values": [],
+                    "description": "CBSA identifier.",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "min_length": 1,
+                        "max_length": 20,
+                        "categories": [
+                            "value1",
+                            "value2"
+                        ]
+                    },
+                    "semantic_type": "generic_string",
+                    "generator_hint": "string_generator",
+                    "confidence": 0.5
+                },
+                {
+                    "name": "cbsa_res_ratio",
+                    "datatype": "float",
+                    "order": 2,
+                    "sample_values": [],
+                    "description": "The ratio of business addresses in the CBSA compared to the total number of business addresses in the entire zip code.",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "min": 0.0,
+                        "max": 100.0
+                    },
+                    "semantic_type": "float",
+                    "generator_hint": "float",
+                    "confidence": 0.5
+                }
+            ]
+        },
+        {
+            "sheet_name": "provider_county",
+            "is_empty": false,
+            "row_count": 100,
+            "columns": [
+                {
+                    "name": "Provider_ID",
+                    "datatype": "integer",
+                    "order": 0,
+                    "sample_values": [],
+                    "description": "Unique blinded hospital identifier",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "min": 1,
+                        "max": 100
+                    },
+                    "semantic_type": "generic_identifier",
+                    "generator_hint": "customer_id_generator",
+                    "confidence": 0.95
+                },
+                {
+                    "name": "County",
+                    "datatype": "string",
+                    "order": 1,
+                    "sample_values": [],
+                    "description": "County identifier",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "min_length": 1,
+                        "max_length": 20,
+                        "categories": [
+                            "value1",
+                            "value2"
+                        ]
+                    },
+                    "semantic_type": "count",
+                    "generator_hint": "int",
+                    "confidence": 0.66
+                },
+                {
+                    "name": "county_res_ratio",
+                    "datatype": "float",
+                    "order": 2,
+                    "sample_values": [],
+                    "description": "The ratio of business addresses in the county compared to the total number of business addresses in the entire zip code.",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "min": 0.0,
+                        "max": 100.0
+                    },
+                    "semantic_type": "count",
+                    "generator_hint": "int",
+                    "confidence": 0.66
+                }
+            ]
+        },
+        {
+            "sheet_name": "ms_drg",
+            "is_empty": false,
+            "row_count": 100,
+            "columns": [
+                {
+                    "name": "MS_DRG_id",
+                    "datatype": "integer",
+                    "order": 0,
+                    "sample_values": [],
+                    "description": "Unique identifier for MS-DRG code",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "min": 1,
+                        "max": 100
+                    },
+                    "semantic_type": "generic_identifier",
+                    "generator_hint": "customer_id_generator",
+                    "confidence": 0.95
+                },
+                {
+                    "name": "MS_DRG_code",
+                    "datatype": "integer",
+                    "order": 1,
+                    "sample_values": [],
+                    "description": "MS-DRG code",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "min": 1,
+                        "max": 100
+                    },
+                    "semantic_type": "generic_code",
+                    "generator_hint": "code_generator",
+                    "confidence": 0.95
+                },
+                {
+                    "name": "MS_DRG_desc",
+                    "datatype": "string",
+                    "order": 2,
+                    "sample_values": [],
+                    "description": "MS-DRG code description",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "min_length": 1,
+                        "max_length": 150,
+                        "categories": [
+                            "value1",
+                            "value2"
+                        ]
+                    },
+                    "semantic_type": "generic_string",
+                    "generator_hint": "string_generator",
+                    "confidence": 0.5
+                },
+                {
+                    "name": "MS_DRG_MDC_code",
+                    "datatype": "integer",
+                    "order": 3,
+                    "sample_values": [],
+                    "description": "MDC number",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "min": 1,
+                        "max": 100
+                    },
+                    "semantic_type": "generic_code",
+                    "generator_hint": "code_generator",
+                    "confidence": 0.95
+                },
+                {
+                    "name": "MS_DRG_MDC_desc",
+                    "datatype": "string",
+                    "order": 4,
+                    "sample_values": [],
+                    "description": "Label for MDC",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "min_length": 1,
+                        "max_length": 100,
+                        "categories": [
+                            "value1",
+                            "value2"
+                        ]
+                    },
+                    "semantic_type": "generic_string",
+                    "generator_hint": "string_generator",
+                    "confidence": 0.5
+                },
+                {
+                    "name": "Effective_date",
+                    "datatype": "date",
+                    "order": 5,
+                    "sample_values": [],
+                    "description": "Effective date for DRG code (YYYY-MM-DD)",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "start_date": "2020-01-01T00:00:00",
+                        "end_date": "2025-12-31T00:00:00",
+                        "categories": [
+                            "2020-01-01",
+                            "2021-01-01"
+                        ]
+                    },
+                    "semantic_type": "generic_date",
+                    "generator_hint": "date_generator",
+                    "confidence": 0.95
+                },
+                {
+                    "name": "Expiration_date",
+                    "datatype": "date",
+                    "order": 6,
+                    "sample_values": [],
+                    "description": "Expiration date for DRG code (YYYY-MM-DD)",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "start_date": "2020-01-01T00:00:00",
+                        "end_date": "2025-12-31T00:00:00",
+                        "categories": [
+                            "2020-01-01",
+                            "2021-01-01"
+                        ]
+                    },
+                    "semantic_type": "generic_date",
+                    "generator_hint": "date_generator",
+                    "confidence": 0.95
+                }
+            ]
+        },
+        {
+            "sheet_name": "patient_relation",
+            "is_empty": false,
+            "row_count": 100,
+            "columns": [
+                {
+                    "name": "Pat_Rel_Code",
+                    "datatype": "integer",
+                    "order": 0,
+                    "sample_values": [],
+                    "description": "Patient relation to insured",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "min": 1,
+                        "max": 100
+                    },
+                    "semantic_type": "generic_code",
+                    "generator_hint": "code_generator",
+                    "confidence": 0.95
+                },
+                {
+                    "name": "Pat_Rel_Desc",
+                    "datatype": "string",
+                    "order": 1,
+                    "sample_values": [],
+                    "description": "Description of patient relation to insured",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "min_length": 1,
+                        "max_length": 20,
+                        "categories": [
+                            "value1",
+                            "value2"
+                        ]
+                    },
+                    "semantic_type": "generic_string",
+                    "generator_hint": "string_generator",
+                    "confidence": 0.5
+                }
+            ]
+        },
+        {
+            "sheet_name": "File Counts",
+            "is_empty": false,
+            "row_count": 100,
+            "columns": [
+                {
+                    "name": "Filename",
+                    "datatype": "string",
+                    "order": 0,
+                    "sample_values": [],
+                    "description": null,
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "min_length": 1,
+                        "max_length": 100,
+                        "categories": [
+                            "value1",
+                            "value2"
+                        ]
+                    },
+                    "semantic_type": "full_name",
+                    "generator_hint": "name",
+                    "confidence": 0.64
+                },
+                {
+                    "name": "Record Count",
+                    "datatype": "string",
+                    "order": 1,
+                    "sample_values": [],
+                    "description": null,
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "min_length": 1,
+                        "max_length": 50,
+                        "categories": [
+                            "value1",
+                            "value2"
+                        ]
+                    },
+                    "semantic_type": "count",
+                    "generator_hint": "int",
+                    "confidence": 0.66
+                }
+            ]
+        }
+    ],
+    "schema_id": "3e2e839d-8ecc-49c6-a903-2d9bade8779e"
+}

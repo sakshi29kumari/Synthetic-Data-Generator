@@ -1,0 +1,647 @@
+{
+    "source_schema_id": "f383eaea-1c20-424d-a2e6-5e552af88187",
+    "filename": "Universal_Healthcare_DD_Test.xlsx",
+    "file_type": "excel",
+    "sheets": [
+        {
+            "sheet_name": "Table-Relationship",
+            "is_empty": false,
+            "columns": [
+                {
+                    "name": "File",
+                    "semantic_type": "generic_string",
+                    "generator": "string_generator",
+                    "unique": true,
+                    "nullable": false,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 9,
+                        "unique": true,
+                        "nullable": false,
+                        "allowed_values": null,
+                        "regex": null,
+                        "min_length": 6
+                    }
+                },
+                {
+                    "name": "Category",
+                    "semantic_type": "generic_string",
+                    "generator": "string_generator",
+                    "unique": false,
+                    "nullable": false,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 11,
+                        "unique": false,
+                        "nullable": false,
+                        "allowed_values": [
+                            "Master",
+                            "Transaction"
+                        ],
+                        "regex": null,
+                        "min_length": 6
+                    }
+                },
+                {
+                    "name": "PrimaryKey",
+                    "semantic_type": "generic_string",
+                    "generator": "string_generator",
+                    "unique": true,
+                    "nullable": false,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 11,
+                        "unique": true,
+                        "nullable": false,
+                        "allowed_values": null,
+                        "regex": null,
+                        "min_length": 8
+                    }
+                },
+                {
+                    "name": "Relationship",
+                    "semantic_type": "generic_string",
+                    "generator": "string_generator",
+                    "unique": true,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 10,
+                        "unique": true,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null,
+                        "min_length": 8
+                    }
+                },
+                {
+                    "name": "Description",
+                    "semantic_type": "generic_string",
+                    "generator": "string_generator",
+                    "unique": true,
+                    "nullable": false,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 20,
+                        "unique": true,
+                        "nullable": false,
+                        "allowed_values": null,
+                        "regex": null,
+                        "min_length": 14
+                    }
+                }
+            ]
+        },
+        {
+            "sheet_name": "Patients",
+            "is_empty": false,
+            "columns": [
+                {
+                    "name": "Column Order",
+                    "semantic_type": "integer",
+                    "generator": "integer_generator",
+                    "unique": true,
+                    "nullable": false,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 1,
+                        "max": 10,
+                        "length": null,
+                        "unique": true,
+                        "nullable": false,
+                        "allowed_values": null,
+                        "regex": null
+                    }
+                },
+                {
+                    "name": "Column Name",
+                    "semantic_type": "full_name",
+                    "generator": "name_generator",
+                    "unique": true,
+                    "nullable": false,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 14,
+                        "unique": true,
+                        "nullable": false,
+                        "allowed_values": null,
+                        "regex": null,
+                        "min_length": 3
+                    }
+                },
+                {
+                    "name": "Data Type",
+                    "semantic_type": "generic_string",
+                    "generator": "string_generator",
+                    "unique": false,
+                    "nullable": false,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 7,
+                        "unique": false,
+                        "nullable": false,
+                        "allowed_values": [
+                            "VARCHAR",
+                            "DATE"
+                        ],
+                        "regex": null,
+                        "min_length": 4
+                    }
+                },
+                {
+                    "name": "Length",
+                    "semantic_type": "integer",
+                    "generator": "integer_generator",
+                    "unique": false,
+                    "nullable": false,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 5,
+                        "max": 100,
+                        "length": null,
+                        "unique": false,
+                        "nullable": false,
+                        "allowed_values": null,
+                        "regex": null
+                    }
+                },
+                {
+                    "name": "Description",
+                    "semantic_type": "generic_string",
+                    "generator": "string_generator",
+                    "unique": true,
+                    "nullable": false,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 17,
+                        "unique": true,
+                        "nullable": false,
+                        "allowed_values": null,
+                        "regex": null,
+                        "min_length": 4
+                    }
+                }
+            ]
+        },
+        {
+            "sheet_name": "Visits",
+            "is_empty": false,
+            "columns": [
+                {
+                    "name": "Column Order",
+                    "semantic_type": "integer",
+                    "generator": "integer_generator",
+                    "unique": true,
+                    "nullable": false,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 1,
+                        "max": 8,
+                        "length": null,
+                        "unique": true,
+                        "nullable": false,
+                        "allowed_values": null,
+                        "regex": null
+                    }
+                },
+                {
+                    "name": "Column Name",
+                    "semantic_type": "full_name",
+                    "generator": "name_generator",
+                    "unique": true,
+                    "nullable": false,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 14,
+                        "unique": true,
+                        "nullable": false,
+                        "allowed_values": null,
+                        "regex": null,
+                        "min_length": 6
+                    }
+                },
+                {
+                    "name": "Data Type",
+                    "semantic_type": "generic_string",
+                    "generator": "string_generator",
+                    "unique": false,
+                    "nullable": false,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 7,
+                        "unique": false,
+                        "nullable": false,
+                        "allowed_values": [
+                            "VARCHAR",
+                            "DATE",
+                            "DECIMAL"
+                        ],
+                        "regex": null,
+                        "min_length": 4
+                    }
+                },
+                {
+                    "name": "Length",
+                    "semantic_type": "integer",
+                    "generator": "integer_generator",
+                    "unique": false,
+                    "nullable": false,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 10,
+                        "max": 20,
+                        "length": null,
+                        "unique": false,
+                        "nullable": false,
+                        "allowed_values": null,
+                        "regex": null
+                    }
+                },
+                {
+                    "name": "Description",
+                    "semantic_type": "generic_string",
+                    "generator": "string_generator",
+                    "unique": true,
+                    "nullable": false,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 12,
+                        "unique": true,
+                        "nullable": false,
+                        "allowed_values": null,
+                        "regex": null,
+                        "min_length": 8
+                    }
+                }
+            ]
+        },
+        {
+            "sheet_name": "Providers",
+            "is_empty": false,
+            "columns": [
+                {
+                    "name": "Column Order",
+                    "semantic_type": "integer",
+                    "generator": "integer_generator",
+                    "unique": true,
+                    "nullable": false,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 1,
+                        "max": 5,
+                        "length": null,
+                        "unique": true,
+                        "nullable": false,
+                        "allowed_values": null,
+                        "regex": null
+                    }
+                },
+                {
+                    "name": "Column Name",
+                    "semantic_type": "full_name",
+                    "generator": "name_generator",
+                    "unique": true,
+                    "nullable": false,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 13,
+                        "unique": true,
+                        "nullable": false,
+                        "allowed_values": null,
+                        "regex": null,
+                        "min_length": 4
+                    }
+                },
+                {
+                    "name": "Data Type",
+                    "semantic_type": "generic_string",
+                    "generator": "string_generator",
+                    "unique": false,
+                    "nullable": false,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 7,
+                        "unique": false,
+                        "nullable": false,
+                        "allowed_values": null,
+                        "regex": null,
+                        "min_length": 7
+                    }
+                },
+                {
+                    "name": "Length",
+                    "semantic_type": "integer",
+                    "generator": "integer_generator",
+                    "unique": false,
+                    "nullable": false,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 20,
+                        "max": 100,
+                        "length": null,
+                        "unique": false,
+                        "nullable": false,
+                        "allowed_values": null,
+                        "regex": null
+                    }
+                },
+                {
+                    "name": "Description",
+                    "semantic_type": "generic_string",
+                    "generator": "string_generator",
+                    "unique": true,
+                    "nullable": false,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 13,
+                        "unique": true,
+                        "nullable": false,
+                        "allowed_values": null,
+                        "regex": null,
+                        "min_length": 4
+                    }
+                }
+            ]
+        },
+        {
+            "sheet_name": "Claims",
+            "is_empty": false,
+            "columns": [
+                {
+                    "name": "Column Order",
+                    "semantic_type": "integer",
+                    "generator": "integer_generator",
+                    "unique": true,
+                    "nullable": false,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 1,
+                        "max": 5,
+                        "length": null,
+                        "unique": true,
+                        "nullable": false,
+                        "allowed_values": null,
+                        "regex": null
+                    }
+                },
+                {
+                    "name": "Column Name",
+                    "semantic_type": "full_name",
+                    "generator": "name_generator",
+                    "unique": true,
+                    "nullable": false,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 15,
+                        "unique": true,
+                        "nullable": false,
+                        "allowed_values": null,
+                        "regex": null,
+                        "min_length": 8
+                    }
+                },
+                {
+                    "name": "Data Type",
+                    "semantic_type": "generic_string",
+                    "generator": "string_generator",
+                    "unique": false,
+                    "nullable": false,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 7,
+                        "unique": false,
+                        "nullable": false,
+                        "allowed_values": [
+                            "VARCHAR",
+                            "DECIMAL"
+                        ],
+                        "regex": null,
+                        "min_length": 7
+                    }
+                },
+                {
+                    "name": "Length",
+                    "semantic_type": "integer",
+                    "generator": "integer_generator",
+                    "unique": false,
+                    "nullable": false,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 12,
+                        "max": 20,
+                        "length": null,
+                        "unique": false,
+                        "nullable": false,
+                        "allowed_values": null,
+                        "regex": null
+                    }
+                },
+                {
+                    "name": "Description",
+                    "semantic_type": "generic_string",
+                    "generator": "string_generator",
+                    "unique": true,
+                    "nullable": false,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 14,
+                        "unique": true,
+                        "nullable": false,
+                        "allowed_values": null,
+                        "regex": null,
+                        "min_length": 8
+                    }
+                }
+            ]
+        },
+        {
+            "sheet_name": "Payments",
+            "is_empty": false,
+            "columns": [
+                {
+                    "name": "Column Order",
+                    "semantic_type": "integer",
+                    "generator": "integer_generator",
+                    "unique": true,
+                    "nullable": false,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 1,
+                        "max": 5,
+                        "length": null,
+                        "unique": true,
+                        "nullable": false,
+                        "allowed_values": null,
+                        "regex": null
+                    }
+                },
+                {
+                    "name": "Column Name",
+                    "semantic_type": "full_name",
+                    "generator": "name_generator",
+                    "unique": true,
+                    "nullable": false,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 12,
+                        "unique": true,
+                        "nullable": false,
+                        "allowed_values": null,
+                        "regex": null,
+                        "min_length": 8
+                    }
+                },
+                {
+                    "name": "Data Type",
+                    "semantic_type": "generic_string",
+                    "generator": "string_generator",
+                    "unique": false,
+                    "nullable": false,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 7,
+                        "unique": false,
+                        "nullable": false,
+                        "allowed_values": null,
+                        "regex": null,
+                        "min_length": 4
+                    }
+                },
+                {
+                    "name": "Length",
+                    "semantic_type": "integer",
+                    "generator": "integer_generator",
+                    "unique": false,
+                    "nullable": false,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 10,
+                        "max": 20,
+                        "length": null,
+                        "unique": false,
+                        "nullable": false,
+                        "allowed_values": null,
+                        "regex": null
+                    }
+                },
+                {
+                    "name": "Description",
+                    "semantic_type": "generic_string",
+                    "generator": "string_generator",
+                    "unique": true,
+                    "nullable": false,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 12,
+                        "unique": true,
+                        "nullable": false,
+                        "allowed_values": null,
+                        "regex": null,
+                        "min_length": 4
+                    }
+                }
+            ]
+        }
+    ],
+    "blueprint_id": "7b203339-e20e-494e-b97c-e2ef13990d04"
+}

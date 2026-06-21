@@ -1,0 +1,2793 @@
+{
+    "source_blueprint_id": "12c26f04-904e-422b-8b76-cdf02126f7e9",
+    "filename": "Retail_Ecommerce_DD.xlsx",
+    "dataset": {
+        "Order_Items": [
+            {
+                "Order_Items_ID": "ORD1001",
+                "Discount_Pct": 38,
+                "Carrier_Name": "2023-08-17",
+                "Refund_Reason": "value1",
+                "Total_Amount": "grow",
+                "Quantity": 73
+            },
+            {
+                "Order_Items_ID": "ORD1002",
+                "Discount_Pct": 100,
+                "Carrier_Name": "2021-07-13",
+                "Refund_Reason": "value1",
+                "Total_Amount": "professional",
+                "Quantity": 50
+            },
+            {
+                "Order_Items_ID": "ORD1003",
+                "Discount_Pct": 33,
+                "Carrier_Name": "2022-03-10",
+                "Refund_Reason": "value1",
+                "Total_Amount": "our",
+                "Quantity": 63
+            },
+            {
+                "Order_Items_ID": "ORD1004",
+                "Discount_Pct": 10,
+                "Carrier_Name": "2023-10-23",
+                "Refund_Reason": "value1",
+                "Total_Amount": "yet",
+                "Quantity": 92
+            },
+            {
+                "Order_Items_ID": "ORD1005",
+                "Discount_Pct": 52,
+                "Carrier_Name": "2023-02-12",
+                "Refund_Reason": "value2",
+                "Total_Amount": "certainly",
+                "Quantity": 70
+            },
+            {
+                "Order_Items_ID": "ORD1006",
+                "Discount_Pct": 9,
+                "Carrier_Name": "2024-02-08",
+                "Refund_Reason": "value1",
+                "Total_Amount": "future",
+                "Quantity": 1
+            },
+            {
+                "Order_Items_ID": "ORD1007",
+                "Discount_Pct": 92,
+                "Carrier_Name": "2021-04-17",
+                "Refund_Reason": "value2",
+                "Total_Amount": "idea",
+                "Quantity": 11
+            },
+            {
+                "Order_Items_ID": "ORD1008",
+                "Discount_Pct": 93,
+                "Carrier_Name": "2023-05-11",
+                "Refund_Reason": "value1",
+                "Total_Amount": "through",
+                "Quantity": 42
+            },
+            {
+                "Order_Items_ID": "ORD1009",
+                "Discount_Pct": 34,
+                "Carrier_Name": "2023-12-26",
+                "Refund_Reason": "value2",
+                "Total_Amount": "choose",
+                "Quantity": 62
+            },
+            {
+                "Order_Items_ID": "ORD1010",
+                "Discount_Pct": 80,
+                "Carrier_Name": "2024-07-11",
+                "Refund_Reason": "value2",
+                "Total_Amount": "task",
+                "Quantity": 90
+            },
+            {
+                "Order_Items_ID": "ORD1011",
+                "Discount_Pct": 8,
+                "Carrier_Name": "2020-09-20",
+                "Refund_Reason": "value1",
+                "Total_Amount": "age",
+                "Quantity": 7
+            },
+            {
+                "Order_Items_ID": "ORD1012",
+                "Discount_Pct": 98,
+                "Carrier_Name": "2022-10-23",
+                "Refund_Reason": "value1",
+                "Total_Amount": "school",
+                "Quantity": 35
+            },
+            {
+                "Order_Items_ID": "ORD1013",
+                "Discount_Pct": 65,
+                "Carrier_Name": "2021-05-16",
+                "Refund_Reason": "value2",
+                "Total_Amount": "wear",
+                "Quantity": 51
+            },
+            {
+                "Order_Items_ID": "ORD1014",
+                "Discount_Pct": 68,
+                "Carrier_Name": "2021-04-15",
+                "Refund_Reason": "value1",
+                "Total_Amount": "leg",
+                "Quantity": 16
+            },
+            {
+                "Order_Items_ID": "ORD1015",
+                "Discount_Pct": 89,
+                "Carrier_Name": "2024-01-25",
+                "Refund_Reason": "value1",
+                "Total_Amount": "that",
+                "Quantity": 60
+            },
+            {
+                "Order_Items_ID": "ORD1016",
+                "Discount_Pct": 72,
+                "Carrier_Name": "2025-08-03",
+                "Refund_Reason": "value2",
+                "Total_Amount": "order",
+                "Quantity": 51
+            },
+            {
+                "Order_Items_ID": "ORD1017",
+                "Discount_Pct": 44,
+                "Carrier_Name": "2022-04-03",
+                "Refund_Reason": "value1",
+                "Total_Amount": "live",
+                "Quantity": 12
+            },
+            {
+                "Order_Items_ID": "ORD1018",
+                "Discount_Pct": 97,
+                "Carrier_Name": "2025-05-24",
+                "Refund_Reason": "value1",
+                "Total_Amount": "set",
+                "Quantity": 46
+            },
+            {
+                "Order_Items_ID": "ORD1019",
+                "Discount_Pct": 84,
+                "Carrier_Name": "2021-08-05",
+                "Refund_Reason": "value1",
+                "Total_Amount": "reason",
+                "Quantity": 27
+            },
+            {
+                "Order_Items_ID": "ORD1020",
+                "Discount_Pct": 20,
+                "Carrier_Name": "2021-09-12",
+                "Refund_Reason": "value2",
+                "Total_Amount": "on",
+                "Quantity": 57
+            },
+            {
+                "Order_Items_ID": "ORD1021",
+                "Discount_Pct": 78,
+                "Carrier_Name": "2021-04-04",
+                "Refund_Reason": "value1",
+                "Total_Amount": "fly",
+                "Quantity": 7
+            },
+            {
+                "Order_Items_ID": "ORD1022",
+                "Discount_Pct": 28,
+                "Carrier_Name": "2022-08-15",
+                "Refund_Reason": "value1",
+                "Total_Amount": "activity",
+                "Quantity": 78
+            },
+            {
+                "Order_Items_ID": "ORD1023",
+                "Discount_Pct": 83,
+                "Carrier_Name": "2020-11-12",
+                "Refund_Reason": "value2",
+                "Total_Amount": "anyone",
+                "Quantity": 91
+            },
+            {
+                "Order_Items_ID": "ORD1024",
+                "Discount_Pct": 75,
+                "Carrier_Name": "2023-04-14",
+                "Refund_Reason": "value1",
+                "Total_Amount": "song",
+                "Quantity": 6
+            },
+            {
+                "Order_Items_ID": "ORD1025",
+                "Discount_Pct": 84,
+                "Carrier_Name": "2022-08-15",
+                "Refund_Reason": "value1",
+                "Total_Amount": "phone",
+                "Quantity": 47
+            },
+            {
+                "Order_Items_ID": "ORD1026",
+                "Discount_Pct": 77,
+                "Carrier_Name": "2022-04-12",
+                "Refund_Reason": "value2",
+                "Total_Amount": "father",
+                "Quantity": 3
+            },
+            {
+                "Order_Items_ID": "ORD1027",
+                "Discount_Pct": 90,
+                "Carrier_Name": "2021-10-01",
+                "Refund_Reason": "value1",
+                "Total_Amount": "set",
+                "Quantity": 7
+            },
+            {
+                "Order_Items_ID": "ORD1028",
+                "Discount_Pct": 98,
+                "Carrier_Name": "2021-05-25",
+                "Refund_Reason": "value1",
+                "Total_Amount": "off",
+                "Quantity": 43
+            },
+            {
+                "Order_Items_ID": "ORD1029",
+                "Discount_Pct": 93,
+                "Carrier_Name": "2021-04-06",
+                "Refund_Reason": "value2",
+                "Total_Amount": "majority",
+                "Quantity": 8
+            },
+            {
+                "Order_Items_ID": "ORD1030",
+                "Discount_Pct": 37,
+                "Carrier_Name": "2022-01-08",
+                "Refund_Reason": "value2",
+                "Total_Amount": "worry",
+                "Quantity": 19
+            },
+            {
+                "Order_Items_ID": "ORD1031",
+                "Discount_Pct": 2,
+                "Carrier_Name": "2024-09-22",
+                "Refund_Reason": "value2",
+                "Total_Amount": "production",
+                "Quantity": 60
+            },
+            {
+                "Order_Items_ID": "ORD1032",
+                "Discount_Pct": 30,
+                "Carrier_Name": "2020-08-25",
+                "Refund_Reason": "value1",
+                "Total_Amount": "painting",
+                "Quantity": 48
+            },
+            {
+                "Order_Items_ID": "ORD1033",
+                "Discount_Pct": 60,
+                "Carrier_Name": "2024-08-25",
+                "Refund_Reason": "value2",
+                "Total_Amount": "my",
+                "Quantity": 35
+            },
+            {
+                "Order_Items_ID": "ORD1034",
+                "Discount_Pct": 60,
+                "Carrier_Name": "2025-12-11",
+                "Refund_Reason": "value1",
+                "Total_Amount": "hour",
+                "Quantity": 61
+            },
+            {
+                "Order_Items_ID": "ORD1035",
+                "Discount_Pct": 66,
+                "Carrier_Name": "2025-05-03",
+                "Refund_Reason": "value2",
+                "Total_Amount": "between",
+                "Quantity": 32
+            },
+            {
+                "Order_Items_ID": "ORD1036",
+                "Discount_Pct": 26,
+                "Carrier_Name": "2020-10-28",
+                "Refund_Reason": "value2",
+                "Total_Amount": "difficult",
+                "Quantity": 22
+            },
+            {
+                "Order_Items_ID": "ORD1037",
+                "Discount_Pct": 29,
+                "Carrier_Name": "2025-01-16",
+                "Refund_Reason": "value2",
+                "Total_Amount": "ago",
+                "Quantity": 14
+            },
+            {
+                "Order_Items_ID": "ORD1038",
+                "Discount_Pct": 34,
+                "Carrier_Name": "2020-05-14",
+                "Refund_Reason": "value1",
+                "Total_Amount": "include",
+                "Quantity": 87
+            },
+            {
+                "Order_Items_ID": "ORD1039",
+                "Discount_Pct": 73,
+                "Carrier_Name": "2021-05-02",
+                "Refund_Reason": "value1",
+                "Total_Amount": "interesting",
+                "Quantity": 93
+            },
+            {
+                "Order_Items_ID": "ORD1040",
+                "Discount_Pct": 12,
+                "Carrier_Name": "2024-12-20",
+                "Refund_Reason": "value1",
+                "Total_Amount": "see",
+                "Quantity": 82
+            },
+            {
+                "Order_Items_ID": "ORD1041",
+                "Discount_Pct": 68,
+                "Carrier_Name": "2024-08-18",
+                "Refund_Reason": "value2",
+                "Total_Amount": "cause",
+                "Quantity": 17
+            },
+            {
+                "Order_Items_ID": "ORD1042",
+                "Discount_Pct": 75,
+                "Carrier_Name": "2020-06-07",
+                "Refund_Reason": "value1",
+                "Total_Amount": "hit",
+                "Quantity": 17
+            },
+            {
+                "Order_Items_ID": "ORD1043",
+                "Discount_Pct": 98,
+                "Carrier_Name": "2021-05-18",
+                "Refund_Reason": "value1",
+                "Total_Amount": "artist",
+                "Quantity": 84
+            },
+            {
+                "Order_Items_ID": "ORD1044",
+                "Discount_Pct": 99,
+                "Carrier_Name": "2023-12-24",
+                "Refund_Reason": "value2",
+                "Total_Amount": "wall",
+                "Quantity": 22
+            },
+            {
+                "Order_Items_ID": "ORD1045",
+                "Discount_Pct": 16,
+                "Carrier_Name": "2023-04-29",
+                "Refund_Reason": "value1",
+                "Total_Amount": "time",
+                "Quantity": 55
+            },
+            {
+                "Order_Items_ID": "ORD1046",
+                "Discount_Pct": 77,
+                "Carrier_Name": "2025-03-16",
+                "Refund_Reason": "value1",
+                "Total_Amount": "professional",
+                "Quantity": 33
+            },
+            {
+                "Order_Items_ID": "ORD1047",
+                "Discount_Pct": 44,
+                "Carrier_Name": "2022-07-29",
+                "Refund_Reason": "value2",
+                "Total_Amount": "safe",
+                "Quantity": 90
+            },
+            {
+                "Order_Items_ID": "ORD1048",
+                "Discount_Pct": 95,
+                "Carrier_Name": "2021-01-06",
+                "Refund_Reason": "value1",
+                "Total_Amount": "participant",
+                "Quantity": 65
+            },
+            {
+                "Order_Items_ID": "ORD1049",
+                "Discount_Pct": 93,
+                "Carrier_Name": "2021-01-06",
+                "Refund_Reason": "value1",
+                "Total_Amount": "include",
+                "Quantity": 74
+            },
+            {
+                "Order_Items_ID": "ORD1050",
+                "Discount_Pct": 77,
+                "Carrier_Name": "2023-08-02",
+                "Refund_Reason": "value2",
+                "Total_Amount": "science",
+                "Quantity": 70
+            },
+            {
+                "Order_Items_ID": "ORD1051",
+                "Discount_Pct": 88,
+                "Carrier_Name": "2022-06-02",
+                "Refund_Reason": "value2",
+                "Total_Amount": "step",
+                "Quantity": 21
+            },
+            {
+                "Order_Items_ID": "ORD1052",
+                "Discount_Pct": 28,
+                "Carrier_Name": "2023-10-09",
+                "Refund_Reason": "value2",
+                "Total_Amount": "manager",
+                "Quantity": 93
+            },
+            {
+                "Order_Items_ID": "ORD1053",
+                "Discount_Pct": 46,
+                "Carrier_Name": "2022-11-06",
+                "Refund_Reason": "value1",
+                "Total_Amount": "save",
+                "Quantity": 47
+            },
+            {
+                "Order_Items_ID": "ORD1054",
+                "Discount_Pct": 48,
+                "Carrier_Name": "2025-08-02",
+                "Refund_Reason": "value2",
+                "Total_Amount": "raise",
+                "Quantity": 30
+            },
+            {
+                "Order_Items_ID": "ORD1055",
+                "Discount_Pct": 90,
+                "Carrier_Name": "2020-12-15",
+                "Refund_Reason": "value2",
+                "Total_Amount": "buy",
+                "Quantity": 12
+            },
+            {
+                "Order_Items_ID": "ORD1056",
+                "Discount_Pct": 45,
+                "Carrier_Name": "2020-09-21",
+                "Refund_Reason": "value2",
+                "Total_Amount": "rule",
+                "Quantity": 43
+            },
+            {
+                "Order_Items_ID": "ORD1057",
+                "Discount_Pct": 82,
+                "Carrier_Name": "2025-03-03",
+                "Refund_Reason": "value1",
+                "Total_Amount": "first",
+                "Quantity": 95
+            },
+            {
+                "Order_Items_ID": "ORD1058",
+                "Discount_Pct": 20,
+                "Carrier_Name": "2025-07-18",
+                "Refund_Reason": "value1",
+                "Total_Amount": "shoulder",
+                "Quantity": 36
+            },
+            {
+                "Order_Items_ID": "ORD1059",
+                "Discount_Pct": 10,
+                "Carrier_Name": "2024-04-13",
+                "Refund_Reason": "value1",
+                "Total_Amount": "conference",
+                "Quantity": 99
+            },
+            {
+                "Order_Items_ID": "ORD1060",
+                "Discount_Pct": 75,
+                "Carrier_Name": "2022-10-10",
+                "Refund_Reason": "value2",
+                "Total_Amount": "window",
+                "Quantity": 52
+            },
+            {
+                "Order_Items_ID": "ORD1061",
+                "Discount_Pct": 10,
+                "Carrier_Name": "2023-10-06",
+                "Refund_Reason": "value2",
+                "Total_Amount": "start",
+                "Quantity": 22
+            },
+            {
+                "Order_Items_ID": "ORD1062",
+                "Discount_Pct": 20,
+                "Carrier_Name": "2021-04-23",
+                "Refund_Reason": "value1",
+                "Total_Amount": "town",
+                "Quantity": 30
+            },
+            {
+                "Order_Items_ID": "ORD1063",
+                "Discount_Pct": 94,
+                "Carrier_Name": "2021-11-29",
+                "Refund_Reason": "value2",
+                "Total_Amount": "throw",
+                "Quantity": 4
+            },
+            {
+                "Order_Items_ID": "ORD1064",
+                "Discount_Pct": 94,
+                "Carrier_Name": "2020-04-12",
+                "Refund_Reason": "value1",
+                "Total_Amount": "strong",
+                "Quantity": 82
+            },
+            {
+                "Order_Items_ID": "ORD1065",
+                "Discount_Pct": 18,
+                "Carrier_Name": "2023-06-29",
+                "Refund_Reason": "value1",
+                "Total_Amount": "nation",
+                "Quantity": 63
+            },
+            {
+                "Order_Items_ID": "ORD1066",
+                "Discount_Pct": 41,
+                "Carrier_Name": "2020-08-07",
+                "Refund_Reason": "value2",
+                "Total_Amount": "history",
+                "Quantity": 57
+            },
+            {
+                "Order_Items_ID": "ORD1067",
+                "Discount_Pct": 90,
+                "Carrier_Name": "2025-03-25",
+                "Refund_Reason": "value1",
+                "Total_Amount": "tend",
+                "Quantity": 55
+            },
+            {
+                "Order_Items_ID": "ORD1068",
+                "Discount_Pct": 61,
+                "Carrier_Name": "2024-03-04",
+                "Refund_Reason": "value1",
+                "Total_Amount": "improve",
+                "Quantity": 85
+            },
+            {
+                "Order_Items_ID": "ORD1069",
+                "Discount_Pct": 10,
+                "Carrier_Name": "2020-03-11",
+                "Refund_Reason": "value2",
+                "Total_Amount": "during",
+                "Quantity": 51
+            },
+            {
+                "Order_Items_ID": "ORD1070",
+                "Discount_Pct": 51,
+                "Carrier_Name": "2021-08-24",
+                "Refund_Reason": "value1",
+                "Total_Amount": "institution",
+                "Quantity": 14
+            },
+            {
+                "Order_Items_ID": "ORD1071",
+                "Discount_Pct": 75,
+                "Carrier_Name": "2020-02-01",
+                "Refund_Reason": "value1",
+                "Total_Amount": "yes",
+                "Quantity": 83
+            },
+            {
+                "Order_Items_ID": "ORD1072",
+                "Discount_Pct": 89,
+                "Carrier_Name": "2022-05-20",
+                "Refund_Reason": "value1",
+                "Total_Amount": "get",
+                "Quantity": 48
+            },
+            {
+                "Order_Items_ID": "ORD1073",
+                "Discount_Pct": 26,
+                "Carrier_Name": "2022-07-17",
+                "Refund_Reason": "value1",
+                "Total_Amount": "individual",
+                "Quantity": 25
+            },
+            {
+                "Order_Items_ID": "ORD1074",
+                "Discount_Pct": 85,
+                "Carrier_Name": "2022-12-15",
+                "Refund_Reason": "value2",
+                "Total_Amount": "week",
+                "Quantity": 43
+            },
+            {
+                "Order_Items_ID": "ORD1075",
+                "Discount_Pct": 73,
+                "Carrier_Name": "2020-09-07",
+                "Refund_Reason": "value2",
+                "Total_Amount": "significant",
+                "Quantity": 7
+            },
+            {
+                "Order_Items_ID": "ORD1076",
+                "Discount_Pct": 42,
+                "Carrier_Name": "2024-07-05",
+                "Refund_Reason": "value1",
+                "Total_Amount": "police",
+                "Quantity": 53
+            },
+            {
+                "Order_Items_ID": "ORD1077",
+                "Discount_Pct": 23,
+                "Carrier_Name": "2023-05-10",
+                "Refund_Reason": "value1",
+                "Total_Amount": "know",
+                "Quantity": 86
+            },
+            {
+                "Order_Items_ID": "ORD1078",
+                "Discount_Pct": 96,
+                "Carrier_Name": "2022-09-19",
+                "Refund_Reason": "value1",
+                "Total_Amount": "partner",
+                "Quantity": 38
+            },
+            {
+                "Order_Items_ID": "ORD1079",
+                "Discount_Pct": 63,
+                "Carrier_Name": "2025-09-16",
+                "Refund_Reason": "value2",
+                "Total_Amount": "each",
+                "Quantity": 28
+            },
+            {
+                "Order_Items_ID": "ORD1080",
+                "Discount_Pct": 19,
+                "Carrier_Name": "2024-08-31",
+                "Refund_Reason": "value1",
+                "Total_Amount": "book",
+                "Quantity": 46
+            },
+            {
+                "Order_Items_ID": "ORD1081",
+                "Discount_Pct": 87,
+                "Carrier_Name": "2020-06-26",
+                "Refund_Reason": "value2",
+                "Total_Amount": "yeah",
+                "Quantity": 32
+            },
+            {
+                "Order_Items_ID": "ORD1082",
+                "Discount_Pct": 77,
+                "Carrier_Name": "2022-12-18",
+                "Refund_Reason": "value2",
+                "Total_Amount": "when",
+                "Quantity": 94
+            },
+            {
+                "Order_Items_ID": "ORD1083",
+                "Discount_Pct": 50,
+                "Carrier_Name": "2025-08-02",
+                "Refund_Reason": "value1",
+                "Total_Amount": "focus",
+                "Quantity": 49
+            },
+            {
+                "Order_Items_ID": "ORD1084",
+                "Discount_Pct": 21,
+                "Carrier_Name": "2020-01-15",
+                "Refund_Reason": "value1",
+                "Total_Amount": "environmental",
+                "Quantity": 86
+            },
+            {
+                "Order_Items_ID": "ORD1085",
+                "Discount_Pct": 59,
+                "Carrier_Name": "2023-06-03",
+                "Refund_Reason": "value1",
+                "Total_Amount": "not",
+                "Quantity": 8
+            },
+            {
+                "Order_Items_ID": "ORD1086",
+                "Discount_Pct": 84,
+                "Carrier_Name": "2024-06-26",
+                "Refund_Reason": "value1",
+                "Total_Amount": "television",
+                "Quantity": 3
+            },
+            {
+                "Order_Items_ID": "ORD1087",
+                "Discount_Pct": 60,
+                "Carrier_Name": "2023-12-07",
+                "Refund_Reason": "value1",
+                "Total_Amount": "anything",
+                "Quantity": 84
+            },
+            {
+                "Order_Items_ID": "ORD1088",
+                "Discount_Pct": 72,
+                "Carrier_Name": "2024-01-02",
+                "Refund_Reason": "value2",
+                "Total_Amount": "issue",
+                "Quantity": 91
+            },
+            {
+                "Order_Items_ID": "ORD1089",
+                "Discount_Pct": 76,
+                "Carrier_Name": "2022-07-18",
+                "Refund_Reason": "value2",
+                "Total_Amount": "go",
+                "Quantity": 51
+            },
+            {
+                "Order_Items_ID": "ORD1090",
+                "Discount_Pct": 20,
+                "Carrier_Name": "2025-11-15",
+                "Refund_Reason": "value1",
+                "Total_Amount": "simply",
+                "Quantity": 5
+            },
+            {
+                "Order_Items_ID": "ORD1091",
+                "Discount_Pct": 50,
+                "Carrier_Name": "2025-07-05",
+                "Refund_Reason": "value1",
+                "Total_Amount": "something",
+                "Quantity": 18
+            },
+            {
+                "Order_Items_ID": "ORD1092",
+                "Discount_Pct": 59,
+                "Carrier_Name": "2020-07-16",
+                "Refund_Reason": "value2",
+                "Total_Amount": "eight",
+                "Quantity": 72
+            },
+            {
+                "Order_Items_ID": "ORD1093",
+                "Discount_Pct": 79,
+                "Carrier_Name": "2021-12-08",
+                "Refund_Reason": "value2",
+                "Total_Amount": "court",
+                "Quantity": 36
+            },
+            {
+                "Order_Items_ID": "ORD1094",
+                "Discount_Pct": 59,
+                "Carrier_Name": "2024-04-09",
+                "Refund_Reason": "value1",
+                "Total_Amount": "perhaps",
+                "Quantity": 10
+            },
+            {
+                "Order_Items_ID": "ORD1095",
+                "Discount_Pct": 5,
+                "Carrier_Name": "2023-05-25",
+                "Refund_Reason": "value2",
+                "Total_Amount": "reach",
+                "Quantity": 33
+            },
+            {
+                "Order_Items_ID": "ORD1096",
+                "Discount_Pct": 31,
+                "Carrier_Name": "2020-09-04",
+                "Refund_Reason": "value1",
+                "Total_Amount": "church",
+                "Quantity": 7
+            },
+            {
+                "Order_Items_ID": "ORD1097",
+                "Discount_Pct": 18,
+                "Carrier_Name": "2022-02-26",
+                "Refund_Reason": "value1",
+                "Total_Amount": "return",
+                "Quantity": 23
+            },
+            {
+                "Order_Items_ID": "ORD1098",
+                "Discount_Pct": 78,
+                "Carrier_Name": "2020-12-11",
+                "Refund_Reason": "value1",
+                "Total_Amount": "direction",
+                "Quantity": 50
+            },
+            {
+                "Order_Items_ID": "ORD1099",
+                "Discount_Pct": 45,
+                "Carrier_Name": "2023-12-22",
+                "Refund_Reason": "value2",
+                "Total_Amount": "save",
+                "Quantity": 42
+            },
+            {
+                "Order_Items_ID": "ORD1100",
+                "Discount_Pct": 70,
+                "Carrier_Name": "2021-01-26",
+                "Refund_Reason": "value1",
+                "Total_Amount": "plan",
+                "Quantity": 97
+            }
+        ],
+        "Payments": [
+            {
+                "Payments_ID": "CUS100001",
+                "Email_Address": 95.72,
+                "Store_Region": 51,
+                "Discount_Pct": 59,
+                "Quantity": "2023-06-27",
+                "Unit_Price": 3616.93
+            },
+            {
+                "Payments_ID": "CUS100002",
+                "Email_Address": 66.67,
+                "Store_Region": 7,
+                "Discount_Pct": 81,
+                "Quantity": "2021-08-22",
+                "Unit_Price": 4752.43
+            },
+            {
+                "Payments_ID": "CUS100003",
+                "Email_Address": 4.42,
+                "Store_Region": 39,
+                "Discount_Pct": 75,
+                "Quantity": "2020-05-01",
+                "Unit_Price": 3834.36
+            },
+            {
+                "Payments_ID": "CUS100004",
+                "Email_Address": 49.47,
+                "Store_Region": 61,
+                "Discount_Pct": 60,
+                "Quantity": "2025-03-23",
+                "Unit_Price": 562.59
+            },
+            {
+                "Payments_ID": "CUS100005",
+                "Email_Address": 89.1,
+                "Store_Region": 65,
+                "Discount_Pct": 59,
+                "Quantity": "2024-02-14",
+                "Unit_Price": 479.07
+            },
+            {
+                "Payments_ID": "CUS100006",
+                "Email_Address": 63.85,
+                "Store_Region": 41,
+                "Discount_Pct": 9,
+                "Quantity": "2024-10-22",
+                "Unit_Price": 2620.74
+            },
+            {
+                "Payments_ID": "CUS100007",
+                "Email_Address": 9.16,
+                "Store_Region": 2,
+                "Discount_Pct": 97,
+                "Quantity": "2020-09-15",
+                "Unit_Price": 689.79
+            },
+            {
+                "Payments_ID": "CUS100008",
+                "Email_Address": 97.36,
+                "Store_Region": 53,
+                "Discount_Pct": 41,
+                "Quantity": "2023-01-14",
+                "Unit_Price": 2838.98
+            },
+            {
+                "Payments_ID": "CUS100009",
+                "Email_Address": 52.97,
+                "Store_Region": 95,
+                "Discount_Pct": 68,
+                "Quantity": "2023-06-04",
+                "Unit_Price": 638.69
+            },
+            {
+                "Payments_ID": "CUS100010",
+                "Email_Address": 53.92,
+                "Store_Region": 19,
+                "Discount_Pct": 92,
+                "Quantity": "2021-04-17",
+                "Unit_Price": 391.65
+            },
+            {
+                "Payments_ID": "CUS100011",
+                "Email_Address": 72.46,
+                "Store_Region": 84,
+                "Discount_Pct": 79,
+                "Quantity": "2023-06-02",
+                "Unit_Price": 240.76
+            },
+            {
+                "Payments_ID": "CUS100012",
+                "Email_Address": 2.29,
+                "Store_Region": 95,
+                "Discount_Pct": 68,
+                "Quantity": "2021-09-20",
+                "Unit_Price": 3374.39
+            },
+            {
+                "Payments_ID": "CUS100013",
+                "Email_Address": 64.06,
+                "Store_Region": 86,
+                "Discount_Pct": 23,
+                "Quantity": "2020-03-14",
+                "Unit_Price": 3512.22
+            },
+            {
+                "Payments_ID": "CUS100014",
+                "Email_Address": 7.41,
+                "Store_Region": 4,
+                "Discount_Pct": 44,
+                "Quantity": "2025-10-11",
+                "Unit_Price": 4508.96
+            },
+            {
+                "Payments_ID": "CUS100015",
+                "Email_Address": 39.91,
+                "Store_Region": 45,
+                "Discount_Pct": 83,
+                "Quantity": "2023-07-27",
+                "Unit_Price": 3664.29
+            },
+            {
+                "Payments_ID": "CUS100016",
+                "Email_Address": 25.84,
+                "Store_Region": 43,
+                "Discount_Pct": 1,
+                "Quantity": "2025-10-31",
+                "Unit_Price": 4854.14
+            },
+            {
+                "Payments_ID": "CUS100017",
+                "Email_Address": 31.67,
+                "Store_Region": 67,
+                "Discount_Pct": 45,
+                "Quantity": "2023-03-16",
+                "Unit_Price": 3186.5
+            },
+            {
+                "Payments_ID": "CUS100018",
+                "Email_Address": 86.18,
+                "Store_Region": 97,
+                "Discount_Pct": 93,
+                "Quantity": "2025-07-04",
+                "Unit_Price": 559.09
+            },
+            {
+                "Payments_ID": "CUS100019",
+                "Email_Address": 62.93,
+                "Store_Region": 59,
+                "Discount_Pct": 39,
+                "Quantity": "2022-02-09",
+                "Unit_Price": 831.29
+            },
+            {
+                "Payments_ID": "CUS100020",
+                "Email_Address": 40.08,
+                "Store_Region": 19,
+                "Discount_Pct": 28,
+                "Quantity": "2020-12-08",
+                "Unit_Price": 3876.01
+            },
+            {
+                "Payments_ID": "CUS100021",
+                "Email_Address": 78.45,
+                "Store_Region": 1,
+                "Discount_Pct": 17,
+                "Quantity": "2020-03-18",
+                "Unit_Price": 4659.08
+            },
+            {
+                "Payments_ID": "CUS100022",
+                "Email_Address": 88.66,
+                "Store_Region": 27,
+                "Discount_Pct": 49,
+                "Quantity": "2025-12-18",
+                "Unit_Price": 2158.36
+            },
+            {
+                "Payments_ID": "CUS100023",
+                "Email_Address": 91.59,
+                "Store_Region": 65,
+                "Discount_Pct": 31,
+                "Quantity": "2024-09-28",
+                "Unit_Price": 2314.68
+            },
+            {
+                "Payments_ID": "CUS100024",
+                "Email_Address": 17.24,
+                "Store_Region": 83,
+                "Discount_Pct": 90,
+                "Quantity": "2020-09-23",
+                "Unit_Price": 774.46
+            },
+            {
+                "Payments_ID": "CUS100025",
+                "Email_Address": 81.14,
+                "Store_Region": 34,
+                "Discount_Pct": 26,
+                "Quantity": "2025-03-08",
+                "Unit_Price": 1765.06
+            },
+            {
+                "Payments_ID": "CUS100026",
+                "Email_Address": 49.51,
+                "Store_Region": 42,
+                "Discount_Pct": 46,
+                "Quantity": "2020-06-18",
+                "Unit_Price": 2710.66
+            },
+            {
+                "Payments_ID": "CUS100027",
+                "Email_Address": 71.66,
+                "Store_Region": 18,
+                "Discount_Pct": 96,
+                "Quantity": "2024-04-23",
+                "Unit_Price": 4968.86
+            },
+            {
+                "Payments_ID": "CUS100028",
+                "Email_Address": 97.63,
+                "Store_Region": 15,
+                "Discount_Pct": 4,
+                "Quantity": "2025-01-05",
+                "Unit_Price": 2009.13
+            },
+            {
+                "Payments_ID": "CUS100029",
+                "Email_Address": 61.65,
+                "Store_Region": 64,
+                "Discount_Pct": 35,
+                "Quantity": "2025-09-30",
+                "Unit_Price": 43.35
+            },
+            {
+                "Payments_ID": "CUS100030",
+                "Email_Address": 29.07,
+                "Store_Region": 77,
+                "Discount_Pct": 100,
+                "Quantity": "2021-04-23",
+                "Unit_Price": 2951.09
+            },
+            {
+                "Payments_ID": "CUS100031",
+                "Email_Address": 60.94,
+                "Store_Region": 44,
+                "Discount_Pct": 50,
+                "Quantity": "2022-06-04",
+                "Unit_Price": 4400.55
+            },
+            {
+                "Payments_ID": "CUS100032",
+                "Email_Address": 76.06,
+                "Store_Region": 26,
+                "Discount_Pct": 57,
+                "Quantity": "2023-11-13",
+                "Unit_Price": 3242.48
+            },
+            {
+                "Payments_ID": "CUS100033",
+                "Email_Address": 18.63,
+                "Store_Region": 11,
+                "Discount_Pct": 4,
+                "Quantity": "2024-02-29",
+                "Unit_Price": 3980.95
+            },
+            {
+                "Payments_ID": "CUS100034",
+                "Email_Address": 49.65,
+                "Store_Region": 22,
+                "Discount_Pct": 55,
+                "Quantity": "2023-10-19",
+                "Unit_Price": 991.57
+            },
+            {
+                "Payments_ID": "CUS100035",
+                "Email_Address": 25.53,
+                "Store_Region": 39,
+                "Discount_Pct": 59,
+                "Quantity": "2020-10-08",
+                "Unit_Price": 3246.64
+            },
+            {
+                "Payments_ID": "CUS100036",
+                "Email_Address": 90.31,
+                "Store_Region": 85,
+                "Discount_Pct": 26,
+                "Quantity": "2020-02-06",
+                "Unit_Price": 4506.01
+            },
+            {
+                "Payments_ID": "CUS100037",
+                "Email_Address": 5.91,
+                "Store_Region": 51,
+                "Discount_Pct": 69,
+                "Quantity": "2023-10-22",
+                "Unit_Price": 1065.16
+            },
+            {
+                "Payments_ID": "CUS100038",
+                "Email_Address": 91.78,
+                "Store_Region": 44,
+                "Discount_Pct": 93,
+                "Quantity": "2022-05-03",
+                "Unit_Price": 3983.92
+            },
+            {
+                "Payments_ID": "CUS100039",
+                "Email_Address": 92.81,
+                "Store_Region": 38,
+                "Discount_Pct": 7,
+                "Quantity": "2025-10-12",
+                "Unit_Price": 2501.79
+            },
+            {
+                "Payments_ID": "CUS100040",
+                "Email_Address": 98.38,
+                "Store_Region": 73,
+                "Discount_Pct": 75,
+                "Quantity": "2025-04-30",
+                "Unit_Price": 3810.51
+            },
+            {
+                "Payments_ID": "CUS100041",
+                "Email_Address": 21.22,
+                "Store_Region": 74,
+                "Discount_Pct": 52,
+                "Quantity": "2024-10-22",
+                "Unit_Price": 44.12
+            },
+            {
+                "Payments_ID": "CUS100042",
+                "Email_Address": 14.11,
+                "Store_Region": 7,
+                "Discount_Pct": 38,
+                "Quantity": "2023-09-21",
+                "Unit_Price": 1690.08
+            },
+            {
+                "Payments_ID": "CUS100043",
+                "Email_Address": 35.49,
+                "Store_Region": 37,
+                "Discount_Pct": 58,
+                "Quantity": "2021-10-27",
+                "Unit_Price": 1153.43
+            },
+            {
+                "Payments_ID": "CUS100044",
+                "Email_Address": 62.06,
+                "Store_Region": 84,
+                "Discount_Pct": 30,
+                "Quantity": "2023-08-12",
+                "Unit_Price": 214.66
+            },
+            {
+                "Payments_ID": "CUS100045",
+                "Email_Address": 89.32,
+                "Store_Region": 60,
+                "Discount_Pct": 56,
+                "Quantity": "2023-02-17",
+                "Unit_Price": 2212.65
+            },
+            {
+                "Payments_ID": "CUS100046",
+                "Email_Address": 61.91,
+                "Store_Region": 35,
+                "Discount_Pct": 53,
+                "Quantity": "2021-06-25",
+                "Unit_Price": 4748.8
+            },
+            {
+                "Payments_ID": "CUS100047",
+                "Email_Address": 49.94,
+                "Store_Region": 81,
+                "Discount_Pct": 93,
+                "Quantity": "2022-04-06",
+                "Unit_Price": 4729.23
+            },
+            {
+                "Payments_ID": "CUS100048",
+                "Email_Address": 58.79,
+                "Store_Region": 20,
+                "Discount_Pct": 47,
+                "Quantity": "2021-06-15",
+                "Unit_Price": 1478.94
+            },
+            {
+                "Payments_ID": "CUS100049",
+                "Email_Address": 62.32,
+                "Store_Region": 36,
+                "Discount_Pct": 48,
+                "Quantity": "2020-03-29",
+                "Unit_Price": 3927.54
+            },
+            {
+                "Payments_ID": "CUS100050",
+                "Email_Address": 99.6,
+                "Store_Region": 43,
+                "Discount_Pct": 28,
+                "Quantity": "2021-09-24",
+                "Unit_Price": 3170.65
+            },
+            {
+                "Payments_ID": "CUS100051",
+                "Email_Address": 16.34,
+                "Store_Region": 77,
+                "Discount_Pct": 21,
+                "Quantity": "2022-02-19",
+                "Unit_Price": 1375.81
+            },
+            {
+                "Payments_ID": "CUS100052",
+                "Email_Address": 36.06,
+                "Store_Region": 13,
+                "Discount_Pct": 1,
+                "Quantity": "2023-09-23",
+                "Unit_Price": 1675.72
+            },
+            {
+                "Payments_ID": "CUS100053",
+                "Email_Address": 35.52,
+                "Store_Region": 28,
+                "Discount_Pct": 100,
+                "Quantity": "2021-07-12",
+                "Unit_Price": 4460.29
+            },
+            {
+                "Payments_ID": "CUS100054",
+                "Email_Address": 84.54,
+                "Store_Region": 38,
+                "Discount_Pct": 79,
+                "Quantity": "2024-04-27",
+                "Unit_Price": 4917.76
+            },
+            {
+                "Payments_ID": "CUS100055",
+                "Email_Address": 36.63,
+                "Store_Region": 5,
+                "Discount_Pct": 11,
+                "Quantity": "2021-08-31",
+                "Unit_Price": 81.34
+            },
+            {
+                "Payments_ID": "CUS100056",
+                "Email_Address": 68.35,
+                "Store_Region": 68,
+                "Discount_Pct": 3,
+                "Quantity": "2024-05-15",
+                "Unit_Price": 4765.72
+            },
+            {
+                "Payments_ID": "CUS100057",
+                "Email_Address": 74.79,
+                "Store_Region": 41,
+                "Discount_Pct": 98,
+                "Quantity": "2021-03-24",
+                "Unit_Price": 2773.21
+            },
+            {
+                "Payments_ID": "CUS100058",
+                "Email_Address": 35.12,
+                "Store_Region": 25,
+                "Discount_Pct": 3,
+                "Quantity": "2020-07-14",
+                "Unit_Price": 360.52
+            },
+            {
+                "Payments_ID": "CUS100059",
+                "Email_Address": 50.9,
+                "Store_Region": 10,
+                "Discount_Pct": 85,
+                "Quantity": "2023-10-06",
+                "Unit_Price": 1480.46
+            },
+            {
+                "Payments_ID": "CUS100060",
+                "Email_Address": 46.47,
+                "Store_Region": 23,
+                "Discount_Pct": 9,
+                "Quantity": "2024-05-15",
+                "Unit_Price": 4897.59
+            },
+            {
+                "Payments_ID": "CUS100061",
+                "Email_Address": 0.86,
+                "Store_Region": 99,
+                "Discount_Pct": 43,
+                "Quantity": "2024-06-04",
+                "Unit_Price": 4976.1
+            },
+            {
+                "Payments_ID": "CUS100062",
+                "Email_Address": 40.0,
+                "Store_Region": 41,
+                "Discount_Pct": 20,
+                "Quantity": "2021-04-17",
+                "Unit_Price": 879.75
+            },
+            {
+                "Payments_ID": "CUS100063",
+                "Email_Address": 48.2,
+                "Store_Region": 43,
+                "Discount_Pct": 39,
+                "Quantity": "2021-12-08",
+                "Unit_Price": 528.08
+            },
+            {
+                "Payments_ID": "CUS100064",
+                "Email_Address": 70.56,
+                "Store_Region": 29,
+                "Discount_Pct": 69,
+                "Quantity": "2021-07-23",
+                "Unit_Price": 186.4
+            },
+            {
+                "Payments_ID": "CUS100065",
+                "Email_Address": 78.62,
+                "Store_Region": 96,
+                "Discount_Pct": 47,
+                "Quantity": "2022-01-22",
+                "Unit_Price": 1065.89
+            },
+            {
+                "Payments_ID": "CUS100066",
+                "Email_Address": 59.66,
+                "Store_Region": 51,
+                "Discount_Pct": 69,
+                "Quantity": "2021-10-15",
+                "Unit_Price": 1683.08
+            },
+            {
+                "Payments_ID": "CUS100067",
+                "Email_Address": 33.5,
+                "Store_Region": 70,
+                "Discount_Pct": 84,
+                "Quantity": "2024-12-05",
+                "Unit_Price": 3640.09
+            },
+            {
+                "Payments_ID": "CUS100068",
+                "Email_Address": 35.93,
+                "Store_Region": 99,
+                "Discount_Pct": 3,
+                "Quantity": "2025-12-14",
+                "Unit_Price": 3958.19
+            },
+            {
+                "Payments_ID": "CUS100069",
+                "Email_Address": 38.48,
+                "Store_Region": 40,
+                "Discount_Pct": 98,
+                "Quantity": "2021-06-21",
+                "Unit_Price": 3670.39
+            },
+            {
+                "Payments_ID": "CUS100070",
+                "Email_Address": 80.42,
+                "Store_Region": 4,
+                "Discount_Pct": 76,
+                "Quantity": "2022-09-21",
+                "Unit_Price": 276.52
+            },
+            {
+                "Payments_ID": "CUS100071",
+                "Email_Address": 64.49,
+                "Store_Region": 30,
+                "Discount_Pct": 2,
+                "Quantity": "2025-03-27",
+                "Unit_Price": 802.13
+            },
+            {
+                "Payments_ID": "CUS100072",
+                "Email_Address": 56.98,
+                "Store_Region": 50,
+                "Discount_Pct": 49,
+                "Quantity": "2023-09-17",
+                "Unit_Price": 1213.96
+            },
+            {
+                "Payments_ID": "CUS100073",
+                "Email_Address": 42.96,
+                "Store_Region": 25,
+                "Discount_Pct": 64,
+                "Quantity": "2021-08-20",
+                "Unit_Price": 4688.62
+            },
+            {
+                "Payments_ID": "CUS100074",
+                "Email_Address": 59.62,
+                "Store_Region": 56,
+                "Discount_Pct": 24,
+                "Quantity": "2021-07-01",
+                "Unit_Price": 3456.8
+            },
+            {
+                "Payments_ID": "CUS100075",
+                "Email_Address": 59.09,
+                "Store_Region": 36,
+                "Discount_Pct": 57,
+                "Quantity": "2023-06-29",
+                "Unit_Price": 1149.83
+            },
+            {
+                "Payments_ID": "CUS100076",
+                "Email_Address": 50.89,
+                "Store_Region": 12,
+                "Discount_Pct": 76,
+                "Quantity": "2024-07-18",
+                "Unit_Price": 3947.63
+            },
+            {
+                "Payments_ID": "CUS100077",
+                "Email_Address": 52.77,
+                "Store_Region": 6,
+                "Discount_Pct": 20,
+                "Quantity": "2023-05-04",
+                "Unit_Price": 1376.4
+            },
+            {
+                "Payments_ID": "CUS100078",
+                "Email_Address": 30.36,
+                "Store_Region": 95,
+                "Discount_Pct": 74,
+                "Quantity": "2021-05-07",
+                "Unit_Price": 3840.15
+            },
+            {
+                "Payments_ID": "CUS100079",
+                "Email_Address": 51.5,
+                "Store_Region": 6,
+                "Discount_Pct": 22,
+                "Quantity": "2025-01-15",
+                "Unit_Price": 2558.51
+            },
+            {
+                "Payments_ID": "CUS100080",
+                "Email_Address": 65.98,
+                "Store_Region": 36,
+                "Discount_Pct": 18,
+                "Quantity": "2020-03-15",
+                "Unit_Price": 1410.69
+            },
+            {
+                "Payments_ID": "CUS100081",
+                "Email_Address": 71.99,
+                "Store_Region": 17,
+                "Discount_Pct": 69,
+                "Quantity": "2023-01-15",
+                "Unit_Price": 3714.17
+            },
+            {
+                "Payments_ID": "CUS100082",
+                "Email_Address": 66.25,
+                "Store_Region": 91,
+                "Discount_Pct": 17,
+                "Quantity": "2021-12-12",
+                "Unit_Price": 2013.0
+            },
+            {
+                "Payments_ID": "CUS100083",
+                "Email_Address": 80.84,
+                "Store_Region": 60,
+                "Discount_Pct": 22,
+                "Quantity": "2022-05-05",
+                "Unit_Price": 2198.69
+            },
+            {
+                "Payments_ID": "CUS100084",
+                "Email_Address": 64.29,
+                "Store_Region": 48,
+                "Discount_Pct": 12,
+                "Quantity": "2020-06-05",
+                "Unit_Price": 4978.22
+            },
+            {
+                "Payments_ID": "CUS100085",
+                "Email_Address": 65.63,
+                "Store_Region": 83,
+                "Discount_Pct": 44,
+                "Quantity": "2020-03-17",
+                "Unit_Price": 3916.75
+            },
+            {
+                "Payments_ID": "CUS100086",
+                "Email_Address": 66.35,
+                "Store_Region": 27,
+                "Discount_Pct": 1,
+                "Quantity": "2023-07-11",
+                "Unit_Price": 3755.39
+            },
+            {
+                "Payments_ID": "CUS100087",
+                "Email_Address": 94.8,
+                "Store_Region": 95,
+                "Discount_Pct": 27,
+                "Quantity": "2020-04-13",
+                "Unit_Price": 4158.16
+            },
+            {
+                "Payments_ID": "CUS100088",
+                "Email_Address": 62.51,
+                "Store_Region": 61,
+                "Discount_Pct": 64,
+                "Quantity": "2025-06-11",
+                "Unit_Price": 1681.69
+            },
+            {
+                "Payments_ID": "CUS100089",
+                "Email_Address": 50.18,
+                "Store_Region": 39,
+                "Discount_Pct": 50,
+                "Quantity": "2024-07-13",
+                "Unit_Price": 4275.25
+            },
+            {
+                "Payments_ID": "CUS100090",
+                "Email_Address": 74.34,
+                "Store_Region": 88,
+                "Discount_Pct": 8,
+                "Quantity": "2022-11-28",
+                "Unit_Price": 2874.33
+            },
+            {
+                "Payments_ID": "CUS100091",
+                "Email_Address": 42.27,
+                "Store_Region": 13,
+                "Discount_Pct": 46,
+                "Quantity": "2023-01-28",
+                "Unit_Price": 191.39
+            },
+            {
+                "Payments_ID": "CUS100092",
+                "Email_Address": 40.18,
+                "Store_Region": 76,
+                "Discount_Pct": 39,
+                "Quantity": "2021-04-21",
+                "Unit_Price": 3908.88
+            },
+            {
+                "Payments_ID": "CUS100093",
+                "Email_Address": 96.33,
+                "Store_Region": 59,
+                "Discount_Pct": 70,
+                "Quantity": "2023-07-16",
+                "Unit_Price": 2314.2
+            },
+            {
+                "Payments_ID": "CUS100094",
+                "Email_Address": 55.38,
+                "Store_Region": 65,
+                "Discount_Pct": 13,
+                "Quantity": "2021-04-23",
+                "Unit_Price": 2827.56
+            },
+            {
+                "Payments_ID": "CUS100095",
+                "Email_Address": 58.75,
+                "Store_Region": 31,
+                "Discount_Pct": 56,
+                "Quantity": "2021-05-21",
+                "Unit_Price": 3431.82
+            },
+            {
+                "Payments_ID": "CUS100096",
+                "Email_Address": 94.43,
+                "Store_Region": 99,
+                "Discount_Pct": 97,
+                "Quantity": "2025-01-08",
+                "Unit_Price": 3266.32
+            },
+            {
+                "Payments_ID": "CUS100097",
+                "Email_Address": 64.45,
+                "Store_Region": 96,
+                "Discount_Pct": 32,
+                "Quantity": "2025-04-07",
+                "Unit_Price": 4551.51
+            },
+            {
+                "Payments_ID": "CUS100098",
+                "Email_Address": 89.6,
+                "Store_Region": 60,
+                "Discount_Pct": 74,
+                "Quantity": "2023-05-02",
+                "Unit_Price": 4715.94
+            },
+            {
+                "Payments_ID": "CUS100099",
+                "Email_Address": 59.12,
+                "Store_Region": 54,
+                "Discount_Pct": 92,
+                "Quantity": "2023-02-13",
+                "Unit_Price": 4536.27
+            },
+            {
+                "Payments_ID": "CUS100100",
+                "Email_Address": 82.72,
+                "Store_Region": 75,
+                "Discount_Pct": 4,
+                "Quantity": "2024-01-31",
+                "Unit_Price": 4155.5
+            }
+        ],
+        "Stores": [
+            {
+                "Stores_ID": "CUS100001",
+                "Refund_Reason": "value2",
+                "Shipping_Address": "821 Mccarthy Parkways Suite 914, Port Shawn, IN 72131",
+                "Product_Category": "value1",
+                "Customer_Name": "2025-11-23",
+                "Warehouse_Code": "CODE-680",
+                "Loyalty_Tier": "community",
+                "Payment_Method": 21.23,
+                "Currency_Code": "CODE-151"
+            },
+            {
+                "Stores_ID": "CUS100002",
+                "Refund_Reason": "value1",
+                "Shipping_Address": "13230 Karen Courts, South Jasonberg, NY 05099",
+                "Product_Category": "value2",
+                "Customer_Name": "2022-06-21",
+                "Warehouse_Code": "CODE-112",
+                "Loyalty_Tier": "yes",
+                "Payment_Method": 57.82,
+                "Currency_Code": "CODE-290"
+            },
+            {
+                "Stores_ID": "CUS100003",
+                "Refund_Reason": "value2",
+                "Shipping_Address": "625 Michael Lodge Suite 783, Tiffanyborough, WA 07088",
+                "Product_Category": "value1",
+                "Customer_Name": "2022-03-14",
+                "Warehouse_Code": "CODE-992",
+                "Loyalty_Tier": "character",
+                "Payment_Method": 91.56,
+                "Currency_Code": "CODE-612"
+            },
+            {
+                "Stores_ID": "CUS100004",
+                "Refund_Reason": "value1",
+                "Shipping_Address": "24629 Rebecca Tunnel, Daltonberg, WV 58312",
+                "Product_Category": "value1",
+                "Customer_Name": "2024-08-27",
+                "Warehouse_Code": "CODE-177",
+                "Loyalty_Tier": "protect",
+                "Payment_Method": 11.27,
+                "Currency_Code": "CODE-149"
+            },
+            {
+                "Stores_ID": "CUS100005",
+                "Refund_Reason": "value1",
+                "Shipping_Address": "1832 Gonzales Hills Apt. 761, Rowefurt, PW 91025",
+                "Product_Category": "value2",
+                "Customer_Name": "2024-01-08",
+                "Warehouse_Code": "CODE-436",
+                "Loyalty_Tier": "nice",
+                "Payment_Method": 18.29,
+                "Currency_Code": "CODE-185"
+            },
+            {
+                "Stores_ID": "CUS100006",
+                "Refund_Reason": "value2",
+                "Shipping_Address": "5779 Mitchell Path, North James, GA 14105",
+                "Product_Category": "value2",
+                "Customer_Name": "2024-10-11",
+                "Warehouse_Code": "CODE-146",
+                "Loyalty_Tier": "situation",
+                "Payment_Method": 82.13,
+                "Currency_Code": "CODE-321"
+            },
+            {
+                "Stores_ID": "CUS100007",
+                "Refund_Reason": "value1",
+                "Shipping_Address": "1122 Sonia Roads, West Francis, PR 68408",
+                "Product_Category": "value1",
+                "Customer_Name": "2025-06-28",
+                "Warehouse_Code": "CODE-789",
+                "Loyalty_Tier": "piece",
+                "Payment_Method": 13.22,
+                "Currency_Code": "CODE-647"
+            },
+            {
+                "Stores_ID": "CUS100008",
+                "Refund_Reason": "value1",
+                "Shipping_Address": "01739 Miller Shoal Suite 533, Lake Jeremyshire, WA 67915",
+                "Product_Category": "value2",
+                "Customer_Name": "2021-11-23",
+                "Warehouse_Code": "CODE-114",
+                "Loyalty_Tier": "her",
+                "Payment_Method": 1.75,
+                "Currency_Code": "CODE-511"
+            },
+            {
+                "Stores_ID": "CUS100009",
+                "Refund_Reason": "value1",
+                "Shipping_Address": "66644 Davis Tunnel Suite 702, Hallbury, HI 72415",
+                "Product_Category": "value1",
+                "Customer_Name": "2021-11-19",
+                "Warehouse_Code": "CODE-780",
+                "Loyalty_Tier": "positive",
+                "Payment_Method": 18.1,
+                "Currency_Code": "CODE-502"
+            },
+            {
+                "Stores_ID": "CUS100010",
+                "Refund_Reason": "value1",
+                "Shipping_Address": "4512 Melissa Center Apt. 216, Lake Kerryshire, FM 70364",
+                "Product_Category": "value1",
+                "Customer_Name": "2023-06-27",
+                "Warehouse_Code": "CODE-387",
+                "Loyalty_Tier": "usually",
+                "Payment_Method": 47.34,
+                "Currency_Code": "CODE-322"
+            },
+            {
+                "Stores_ID": "CUS100011",
+                "Refund_Reason": "value1",
+                "Shipping_Address": "5346 Mary Orchard, Danielleshire, CA 59622",
+                "Product_Category": "value1",
+                "Customer_Name": "2020-12-19",
+                "Warehouse_Code": "CODE-431",
+                "Loyalty_Tier": "north",
+                "Payment_Method": 81.01,
+                "Currency_Code": "CODE-861"
+            },
+            {
+                "Stores_ID": "CUS100012",
+                "Refund_Reason": "value2",
+                "Shipping_Address": "6401 Torres Stream Suite 972, Drakeshire, MS 17648",
+                "Product_Category": "value1",
+                "Customer_Name": "2020-03-15",
+                "Warehouse_Code": "CODE-444",
+                "Loyalty_Tier": "community",
+                "Payment_Method": 97.98,
+                "Currency_Code": "CODE-419"
+            },
+            {
+                "Stores_ID": "CUS100013",
+                "Refund_Reason": "value2",
+                "Shipping_Address": "2370 Boyer Village, New Jennifer, PW 22535",
+                "Product_Category": "value2",
+                "Customer_Name": "2022-01-18",
+                "Warehouse_Code": "CODE-787",
+                "Loyalty_Tier": "region",
+                "Payment_Method": 5.3,
+                "Currency_Code": "CODE-555"
+            },
+            {
+                "Stores_ID": "CUS100014",
+                "Refund_Reason": "value2",
+                "Shipping_Address": "34306 Brenda Stravenue, Jonathanville, MP 61643",
+                "Product_Category": "value1",
+                "Customer_Name": "2020-11-09",
+                "Warehouse_Code": "CODE-199",
+                "Loyalty_Tier": "while",
+                "Payment_Method": 58.26,
+                "Currency_Code": "CODE-486"
+            },
+            {
+                "Stores_ID": "CUS100015",
+                "Refund_Reason": "value1",
+                "Shipping_Address": "1137 Jonathan Common Apt. 350, East Karenton, NE 09294",
+                "Product_Category": "value1",
+                "Customer_Name": "2022-07-21",
+                "Warehouse_Code": "CODE-710",
+                "Loyalty_Tier": "deal",
+                "Payment_Method": 75.16,
+                "Currency_Code": "CODE-350"
+            },
+            {
+                "Stores_ID": "CUS100016",
+                "Refund_Reason": "value2",
+                "Shipping_Address": "2683 Sherry Lakes, North David, PR 61626",
+                "Product_Category": "value1",
+                "Customer_Name": "2022-10-09",
+                "Warehouse_Code": "CODE-810",
+                "Loyalty_Tier": "art",
+                "Payment_Method": 73.15,
+                "Currency_Code": "CODE-346"
+            },
+            {
+                "Stores_ID": "CUS100017",
+                "Refund_Reason": "value2",
+                "Shipping_Address": "1895 Vega Loop, East Josephview, GU 17153",
+                "Product_Category": "value2",
+                "Customer_Name": "2022-04-23",
+                "Warehouse_Code": "CODE-592",
+                "Loyalty_Tier": "price",
+                "Payment_Method": 72.82,
+                "Currency_Code": "CODE-149"
+            },
+            {
+                "Stores_ID": "CUS100018",
+                "Refund_Reason": "value2",
+                "Shipping_Address": "68039 Howard Springs Suite 762, New Jeffrey, MO 73213",
+                "Product_Category": "value2",
+                "Customer_Name": "2020-08-24",
+                "Warehouse_Code": "CODE-930",
+                "Loyalty_Tier": "skill",
+                "Payment_Method": 14.03,
+                "Currency_Code": "CODE-359"
+            },
+            {
+                "Stores_ID": "CUS100019",
+                "Refund_Reason": "value1",
+                "Shipping_Address": "290 Bishop Lights Suite 148, Jonesstad, WI 23287",
+                "Product_Category": "value2",
+                "Customer_Name": "2020-10-16",
+                "Warehouse_Code": "CODE-178",
+                "Loyalty_Tier": "woman",
+                "Payment_Method": 80.15,
+                "Currency_Code": "CODE-326"
+            },
+            {
+                "Stores_ID": "CUS100020",
+                "Refund_Reason": "value2",
+                "Shipping_Address": "882 Megan Manor Apt. 120, South Danielleshire, AZ 00748",
+                "Product_Category": "value2",
+                "Customer_Name": "2020-08-08",
+                "Warehouse_Code": "CODE-353",
+                "Loyalty_Tier": "my",
+                "Payment_Method": 60.33,
+                "Currency_Code": "CODE-594"
+            },
+            {
+                "Stores_ID": "CUS100021",
+                "Refund_Reason": "value1",
+                "Shipping_Address": "42104 Jacqueline Tunnel, East Richard, ME 86863",
+                "Product_Category": "value1",
+                "Customer_Name": "2021-05-24",
+                "Warehouse_Code": "CODE-540",
+                "Loyalty_Tier": "relationship",
+                "Payment_Method": 48.41,
+                "Currency_Code": "CODE-167"
+            },
+            {
+                "Stores_ID": "CUS100022",
+                "Refund_Reason": "value1",
+                "Shipping_Address": "26759 Mcdaniel Glen Suite 270, North Melissa, DE 43584",
+                "Product_Category": "value2",
+                "Customer_Name": "2022-03-20",
+                "Warehouse_Code": "CODE-935",
+                "Loyalty_Tier": "choice",
+                "Payment_Method": 14.94,
+                "Currency_Code": "CODE-600"
+            },
+            {
+                "Stores_ID": "CUS100023",
+                "Refund_Reason": "value2",
+                "Shipping_Address": "2814 Williams Bypass, Susanview, CT 84996",
+                "Product_Category": "value1",
+                "Customer_Name": "2025-06-27",
+                "Warehouse_Code": "CODE-678",
+                "Loyalty_Tier": "painting",
+                "Payment_Method": 39.85,
+                "Currency_Code": "CODE-651"
+            },
+            {
+                "Stores_ID": "CUS100024",
+                "Refund_Reason": "value1",
+                "Shipping_Address": "USS Parker, FPO AE 95232",
+                "Product_Category": "value1",
+                "Customer_Name": "2022-07-08",
+                "Warehouse_Code": "CODE-162",
+                "Loyalty_Tier": "someone",
+                "Payment_Method": 55.88,
+                "Currency_Code": "CODE-601"
+            },
+            {
+                "Stores_ID": "CUS100025",
+                "Refund_Reason": "value1",
+                "Shipping_Address": "377 Keith Mews Apt. 343, Jonesfort, HI 92683",
+                "Product_Category": "value2",
+                "Customer_Name": "2021-10-06",
+                "Warehouse_Code": "CODE-510",
+                "Loyalty_Tier": "believe",
+                "Payment_Method": 20.4,
+                "Currency_Code": "CODE-550"
+            },
+            {
+                "Stores_ID": "CUS100026",
+                "Refund_Reason": "value2",
+                "Shipping_Address": "341 Carlos Route Apt. 994, West Jesse, OR 73423",
+                "Product_Category": "value2",
+                "Customer_Name": "2020-04-30",
+                "Warehouse_Code": "CODE-169",
+                "Loyalty_Tier": "stand",
+                "Payment_Method": 31.74,
+                "Currency_Code": "CODE-570"
+            },
+            {
+                "Stores_ID": "CUS100027",
+                "Refund_Reason": "value2",
+                "Shipping_Address": "6300 Matthew Bridge, East Brianberg, VA 95592",
+                "Product_Category": "value2",
+                "Customer_Name": "2025-08-17",
+                "Warehouse_Code": "CODE-841",
+                "Loyalty_Tier": "picture",
+                "Payment_Method": 23.09,
+                "Currency_Code": "CODE-963"
+            },
+            {
+                "Stores_ID": "CUS100028",
+                "Refund_Reason": "value2",
+                "Shipping_Address": "359 Tanner Key Apt. 360, North Cesarfort, MD 75829",
+                "Product_Category": "value1",
+                "Customer_Name": "2024-01-14",
+                "Warehouse_Code": "CODE-266",
+                "Loyalty_Tier": "magazine",
+                "Payment_Method": 30.91,
+                "Currency_Code": "CODE-777"
+            },
+            {
+                "Stores_ID": "CUS100029",
+                "Refund_Reason": "value2",
+                "Shipping_Address": "027 Howard Throughway Suite 112, Brownfort, MA 08155",
+                "Product_Category": "value1",
+                "Customer_Name": "2025-12-23",
+                "Warehouse_Code": "CODE-404",
+                "Loyalty_Tier": "say",
+                "Payment_Method": 34.82,
+                "Currency_Code": "CODE-298"
+            },
+            {
+                "Stores_ID": "CUS100030",
+                "Refund_Reason": "value2",
+                "Shipping_Address": "72108 Ross Road, Jeffreyhaven, AL 13466",
+                "Product_Category": "value2",
+                "Customer_Name": "2025-05-10",
+                "Warehouse_Code": "CODE-299",
+                "Loyalty_Tier": "especially",
+                "Payment_Method": 72.2,
+                "Currency_Code": "CODE-782"
+            },
+            {
+                "Stores_ID": "CUS100031",
+                "Refund_Reason": "value1",
+                "Shipping_Address": "27539 Debra Cliff, South Kentburgh, NJ 84035",
+                "Product_Category": "value2",
+                "Customer_Name": "2022-03-10",
+                "Warehouse_Code": "CODE-300",
+                "Loyalty_Tier": "hit",
+                "Payment_Method": 65.3,
+                "Currency_Code": "CODE-898"
+            },
+            {
+                "Stores_ID": "CUS100032",
+                "Refund_Reason": "value2",
+                "Shipping_Address": "5586 Shirley Meadows Suite 185, New Danielton, MD 37774",
+                "Product_Category": "value1",
+                "Customer_Name": "2025-11-04",
+                "Warehouse_Code": "CODE-150",
+                "Loyalty_Tier": "leg",
+                "Payment_Method": 65.48,
+                "Currency_Code": "CODE-977"
+            },
+            {
+                "Stores_ID": "CUS100033",
+                "Refund_Reason": "value1",
+                "Shipping_Address": "45322 Meredith Center, Smithchester, OH 57345",
+                "Product_Category": "value1",
+                "Customer_Name": "2022-02-22",
+                "Warehouse_Code": "CODE-853",
+                "Loyalty_Tier": "never",
+                "Payment_Method": 54.35,
+                "Currency_Code": "CODE-565"
+            },
+            {
+                "Stores_ID": "CUS100034",
+                "Refund_Reason": "value2",
+                "Shipping_Address": "596 Howard Parkways, Owenshire, NC 62084",
+                "Product_Category": "value2",
+                "Customer_Name": "2024-01-05",
+                "Warehouse_Code": "CODE-487",
+                "Loyalty_Tier": "suggest",
+                "Payment_Method": 15.28,
+                "Currency_Code": "CODE-139"
+            },
+            {
+                "Stores_ID": "CUS100035",
+                "Refund_Reason": "value2",
+                "Shipping_Address": "318 Hall Plain, West Phillip, MP 86319",
+                "Product_Category": "value1",
+                "Customer_Name": "2022-05-19",
+                "Warehouse_Code": "CODE-574",
+                "Loyalty_Tier": "town",
+                "Payment_Method": 49.84,
+                "Currency_Code": "CODE-372"
+            },
+            {
+                "Stores_ID": "CUS100036",
+                "Refund_Reason": "value2",
+                "Shipping_Address": "4513 Chavez Run Apt. 959, Saundersmouth, NM 53440",
+                "Product_Category": "value2",
+                "Customer_Name": "2024-03-17",
+                "Warehouse_Code": "CODE-659",
+                "Loyalty_Tier": "service",
+                "Payment_Method": 20.94,
+                "Currency_Code": "CODE-379"
+            },
+            {
+                "Stores_ID": "CUS100037",
+                "Refund_Reason": "value2",
+                "Shipping_Address": "971 Wendy Island, Rittershire, DE 68766",
+                "Product_Category": "value1",
+                "Customer_Name": "2021-10-27",
+                "Warehouse_Code": "CODE-750",
+                "Loyalty_Tier": "race",
+                "Payment_Method": 85.81,
+                "Currency_Code": "CODE-849"
+            },
+            {
+                "Stores_ID": "CUS100038",
+                "Refund_Reason": "value1",
+                "Shipping_Address": "2543 Frye Crest Suite 328, Tuckermouth, PW 76077",
+                "Product_Category": "value2",
+                "Customer_Name": "2021-06-07",
+                "Warehouse_Code": "CODE-298",
+                "Loyalty_Tier": "article",
+                "Payment_Method": 17.29,
+                "Currency_Code": "CODE-826"
+            },
+            {
+                "Stores_ID": "CUS100039",
+                "Refund_Reason": "value2",
+                "Shipping_Address": "40963 Alexandra Junctions, Williamside, CT 04935",
+                "Product_Category": "value1",
+                "Customer_Name": "2021-09-04",
+                "Warehouse_Code": "CODE-859",
+                "Loyalty_Tier": "strategy",
+                "Payment_Method": 62.91,
+                "Currency_Code": "CODE-917"
+            },
+            {
+                "Stores_ID": "CUS100040",
+                "Refund_Reason": "value2",
+                "Shipping_Address": "942 Emily Street, Lake Markburgh, PR 57501",
+                "Product_Category": "value1",
+                "Customer_Name": "2020-05-02",
+                "Warehouse_Code": "CODE-101",
+                "Loyalty_Tier": "expert",
+                "Payment_Method": 48.91,
+                "Currency_Code": "CODE-229"
+            },
+            {
+                "Stores_ID": "CUS100041",
+                "Refund_Reason": "value1",
+                "Shipping_Address": "0366 Noah Gateway Suite 125, Gregborough, KS 40346",
+                "Product_Category": "value1",
+                "Customer_Name": "2023-01-15",
+                "Warehouse_Code": "CODE-206",
+                "Loyalty_Tier": "foot",
+                "Payment_Method": 24.74,
+                "Currency_Code": "CODE-743"
+            },
+            {
+                "Stores_ID": "CUS100042",
+                "Refund_Reason": "value1",
+                "Shipping_Address": "61973 Cook Port, New Natalie, NV 00696",
+                "Product_Category": "value1",
+                "Customer_Name": "2023-09-29",
+                "Warehouse_Code": "CODE-236",
+                "Loyalty_Tier": "consider",
+                "Payment_Method": 71.38,
+                "Currency_Code": "CODE-561"
+            },
+            {
+                "Stores_ID": "CUS100043",
+                "Refund_Reason": "value2",
+                "Shipping_Address": "78067 Farmer Island, Marshfurt, RI 25121",
+                "Product_Category": "value2",
+                "Customer_Name": "2021-05-22",
+                "Warehouse_Code": "CODE-497",
+                "Loyalty_Tier": "country",
+                "Payment_Method": 59.67,
+                "Currency_Code": "CODE-764"
+            },
+            {
+                "Stores_ID": "CUS100044",
+                "Refund_Reason": "value2",
+                "Shipping_Address": "3106 Daniel Causeway, Morganborough, AR 97698",
+                "Product_Category": "value1",
+                "Customer_Name": "2020-08-07",
+                "Warehouse_Code": "CODE-552",
+                "Loyalty_Tier": "organization",
+                "Payment_Method": 56.35,
+                "Currency_Code": "CODE-292"
+            },
+            {
+                "Stores_ID": "CUS100045",
+                "Refund_Reason": "value2",
+                "Shipping_Address": "89627 Nelson Lane Suite 653, Douglasside, NM 49198",
+                "Product_Category": "value1",
+                "Customer_Name": "2024-09-01",
+                "Warehouse_Code": "CODE-346",
+                "Loyalty_Tier": "allow",
+                "Payment_Method": 92.55,
+                "Currency_Code": "CODE-118"
+            },
+            {
+                "Stores_ID": "CUS100046",
+                "Refund_Reason": "value1",
+                "Shipping_Address": "548 Burton Plaza Suite 763, West Charles, AZ 83634",
+                "Product_Category": "value1",
+                "Customer_Name": "2020-10-30",
+                "Warehouse_Code": "CODE-591",
+                "Loyalty_Tier": "half",
+                "Payment_Method": 94.83,
+                "Currency_Code": "CODE-276"
+            },
+            {
+                "Stores_ID": "CUS100047",
+                "Refund_Reason": "value2",
+                "Shipping_Address": "335 Chen Views, Marquezfort, OH 83415",
+                "Product_Category": "value2",
+                "Customer_Name": "2024-03-07",
+                "Warehouse_Code": "CODE-878",
+                "Loyalty_Tier": "letter",
+                "Payment_Method": 13.64,
+                "Currency_Code": "CODE-130"
+            },
+            {
+                "Stores_ID": "CUS100048",
+                "Refund_Reason": "value2",
+                "Shipping_Address": "82346 Carter Stravenue Suite 555, Port Charleschester, MT 83675",
+                "Product_Category": "value1",
+                "Customer_Name": "2020-11-10",
+                "Warehouse_Code": "CODE-227",
+                "Loyalty_Tier": "woman",
+                "Payment_Method": 71.27,
+                "Currency_Code": "CODE-437"
+            },
+            {
+                "Stores_ID": "CUS100049",
+                "Refund_Reason": "value2",
+                "Shipping_Address": "4226 Stephenson Prairie, Chapmanshire, WA 94373",
+                "Product_Category": "value1",
+                "Customer_Name": "2021-07-24",
+                "Warehouse_Code": "CODE-935",
+                "Loyalty_Tier": "many",
+                "Payment_Method": 77.67,
+                "Currency_Code": "CODE-354"
+            },
+            {
+                "Stores_ID": "CUS100050",
+                "Refund_Reason": "value1",
+                "Shipping_Address": "Unit 0381 Box 4625, DPO AE 69369",
+                "Product_Category": "value1",
+                "Customer_Name": "2023-01-16",
+                "Warehouse_Code": "CODE-617",
+                "Loyalty_Tier": "reach",
+                "Payment_Method": 17.43,
+                "Currency_Code": "CODE-875"
+            },
+            {
+                "Stores_ID": "CUS100051",
+                "Refund_Reason": "value2",
+                "Shipping_Address": "154 Heather Plains Suite 483, East Karen, PA 72178",
+                "Product_Category": "value1",
+                "Customer_Name": "2024-06-01",
+                "Warehouse_Code": "CODE-697",
+                "Loyalty_Tier": "similar",
+                "Payment_Method": 33.91,
+                "Currency_Code": "CODE-261"
+            },
+            {
+                "Stores_ID": "CUS100052",
+                "Refund_Reason": "value1",
+                "Shipping_Address": "9396 Underwood Row Apt. 503, Weberfort, MS 52614",
+                "Product_Category": "value2",
+                "Customer_Name": "2021-01-15",
+                "Warehouse_Code": "CODE-211",
+                "Loyalty_Tier": "and",
+                "Payment_Method": 10.09,
+                "Currency_Code": "CODE-323"
+            },
+            {
+                "Stores_ID": "CUS100053",
+                "Refund_Reason": "value2",
+                "Shipping_Address": "176 Lawson Burgs Suite 274, Timothyside, NV 16997",
+                "Product_Category": "value2",
+                "Customer_Name": "2024-03-07",
+                "Warehouse_Code": "CODE-780",
+                "Loyalty_Tier": "water",
+                "Payment_Method": 81.02,
+                "Currency_Code": "CODE-114"
+            },
+            {
+                "Stores_ID": "CUS100054",
+                "Refund_Reason": "value2",
+                "Shipping_Address": "7385 Jones Common Apt. 361, South Jesus, LA 45825",
+                "Product_Category": "value1",
+                "Customer_Name": "2022-10-09",
+                "Warehouse_Code": "CODE-237",
+                "Loyalty_Tier": "ten",
+                "Payment_Method": 49.78,
+                "Currency_Code": "CODE-935"
+            },
+            {
+                "Stores_ID": "CUS100055",
+                "Refund_Reason": "value1",
+                "Shipping_Address": "224 Hale Estates Suite 513, Josephchester, FM 59671",
+                "Product_Category": "value1",
+                "Customer_Name": "2024-10-29",
+                "Warehouse_Code": "CODE-414",
+                "Loyalty_Tier": "yeah",
+                "Payment_Method": 39.57,
+                "Currency_Code": "CODE-546"
+            },
+            {
+                "Stores_ID": "CUS100056",
+                "Refund_Reason": "value1",
+                "Shipping_Address": "Unit 2135 Box 4291, DPO AE 36261",
+                "Product_Category": "value1",
+                "Customer_Name": "2021-12-27",
+                "Warehouse_Code": "CODE-801",
+                "Loyalty_Tier": "happy",
+                "Payment_Method": 20.54,
+                "Currency_Code": "CODE-797"
+            },
+            {
+                "Stores_ID": "CUS100057",
+                "Refund_Reason": "value2",
+                "Shipping_Address": "3694 Ross Mountain Suite 512, South Rickyfort, ME 10860",
+                "Product_Category": "value2",
+                "Customer_Name": "2023-06-10",
+                "Warehouse_Code": "CODE-897",
+                "Loyalty_Tier": "cell",
+                "Payment_Method": 77.25,
+                "Currency_Code": "CODE-539"
+            },
+            {
+                "Stores_ID": "CUS100058",
+                "Refund_Reason": "value1",
+                "Shipping_Address": "23915 Brooks Lodge, Port Robert, NY 61889",
+                "Product_Category": "value2",
+                "Customer_Name": "2020-08-27",
+                "Warehouse_Code": "CODE-418",
+                "Loyalty_Tier": "opportunity",
+                "Payment_Method": 81.75,
+                "Currency_Code": "CODE-213"
+            },
+            {
+                "Stores_ID": "CUS100059",
+                "Refund_Reason": "value1",
+                "Shipping_Address": "7972 Kyle Avenue Apt. 991, Walshtown, NC 16699",
+                "Product_Category": "value2",
+                "Customer_Name": "2025-12-01",
+                "Warehouse_Code": "CODE-143",
+                "Loyalty_Tier": "bag",
+                "Payment_Method": 39.45,
+                "Currency_Code": "CODE-522"
+            },
+            {
+                "Stores_ID": "CUS100060",
+                "Refund_Reason": "value1",
+                "Shipping_Address": "PSC 2875, Box 0537, APO AA 44530",
+                "Product_Category": "value1",
+                "Customer_Name": "2023-02-09",
+                "Warehouse_Code": "CODE-137",
+                "Loyalty_Tier": "security",
+                "Payment_Method": 1.29,
+                "Currency_Code": "CODE-500"
+            },
+            {
+                "Stores_ID": "CUS100061",
+                "Refund_Reason": "value1",
+                "Shipping_Address": "5069 Graham Roads Apt. 854, Rebeccaberg, AL 80217",
+                "Product_Category": "value2",
+                "Customer_Name": "2024-08-28",
+                "Warehouse_Code": "CODE-179",
+                "Loyalty_Tier": "traditional",
+                "Payment_Method": 14.99,
+                "Currency_Code": "CODE-499"
+            },
+            {
+                "Stores_ID": "CUS100062",
+                "Refund_Reason": "value2",
+                "Shipping_Address": "0702 Casey Cape, Hillstad, FM 44929",
+                "Product_Category": "value1",
+                "Customer_Name": "2020-07-13",
+                "Warehouse_Code": "CODE-259",
+                "Loyalty_Tier": "protect",
+                "Payment_Method": 74.36,
+                "Currency_Code": "CODE-593"
+            },
+            {
+                "Stores_ID": "CUS100063",
+                "Refund_Reason": "value2",
+                "Shipping_Address": "750 Elizabeth Pass, West Ericfurt, PW 10013",
+                "Product_Category": "value2",
+                "Customer_Name": "2021-08-03",
+                "Warehouse_Code": "CODE-256",
+                "Loyalty_Tier": "traditional",
+                "Payment_Method": 6.61,
+                "Currency_Code": "CODE-943"
+            },
+            {
+                "Stores_ID": "CUS100064",
+                "Refund_Reason": "value2",
+                "Shipping_Address": "5062 Rowe Passage Suite 948, Petersport, CT 78864",
+                "Product_Category": "value1",
+                "Customer_Name": "2022-07-26",
+                "Warehouse_Code": "CODE-999",
+                "Loyalty_Tier": "public",
+                "Payment_Method": 84.68,
+                "Currency_Code": "CODE-270"
+            },
+            {
+                "Stores_ID": "CUS100065",
+                "Refund_Reason": "value2",
+                "Shipping_Address": "7725 Wilson Keys, Amandastad, PA 39389",
+                "Product_Category": "value2",
+                "Customer_Name": "2020-08-24",
+                "Warehouse_Code": "CODE-171",
+                "Loyalty_Tier": "stage",
+                "Payment_Method": 89.24,
+                "Currency_Code": "CODE-284"
+            },
+            {
+                "Stores_ID": "CUS100066",
+                "Refund_Reason": "value1",
+                "Shipping_Address": "59828 Gerald Summit, Lake Amyport, TX 06555",
+                "Product_Category": "value1",
+                "Customer_Name": "2025-08-17",
+                "Warehouse_Code": "CODE-899",
+                "Loyalty_Tier": "bar",
+                "Payment_Method": 63.47,
+                "Currency_Code": "CODE-451"
+            },
+            {
+                "Stores_ID": "CUS100067",
+                "Refund_Reason": "value2",
+                "Shipping_Address": "Unit 8766 Box 7605, DPO AE 84014",
+                "Product_Category": "value1",
+                "Customer_Name": "2023-07-14",
+                "Warehouse_Code": "CODE-860",
+                "Loyalty_Tier": "listen",
+                "Payment_Method": 86.64,
+                "Currency_Code": "CODE-703"
+            },
+            {
+                "Stores_ID": "CUS100068",
+                "Refund_Reason": "value2",
+                "Shipping_Address": "12075 Sandra Route Suite 582, Lake Angela, AR 21788",
+                "Product_Category": "value2",
+                "Customer_Name": "2024-04-04",
+                "Warehouse_Code": "CODE-750",
+                "Loyalty_Tier": "fine",
+                "Payment_Method": 52.22,
+                "Currency_Code": "CODE-239"
+            },
+            {
+                "Stores_ID": "CUS100069",
+                "Refund_Reason": "value2",
+                "Shipping_Address": "98168 Steven Park Suite 001, Port Juliamouth, NC 79285",
+                "Product_Category": "value2",
+                "Customer_Name": "2021-05-20",
+                "Warehouse_Code": "CODE-820",
+                "Loyalty_Tier": "summer",
+                "Payment_Method": 70.18,
+                "Currency_Code": "CODE-163"
+            },
+            {
+                "Stores_ID": "CUS100070",
+                "Refund_Reason": "value2",
+                "Shipping_Address": "54612 Jennifer Mountains, Jayview, AR 02544",
+                "Product_Category": "value1",
+                "Customer_Name": "2024-01-12",
+                "Warehouse_Code": "CODE-910",
+                "Loyalty_Tier": "offer",
+                "Payment_Method": 18.93,
+                "Currency_Code": "CODE-222"
+            },
+            {
+                "Stores_ID": "CUS100071",
+                "Refund_Reason": "value2",
+                "Shipping_Address": "58359 Brown Flat Apt. 291, Lake Caroline, PR 23151",
+                "Product_Category": "value1",
+                "Customer_Name": "2022-02-20",
+                "Warehouse_Code": "CODE-631",
+                "Loyalty_Tier": "fact",
+                "Payment_Method": 7.7,
+                "Currency_Code": "CODE-552"
+            },
+            {
+                "Stores_ID": "CUS100072",
+                "Refund_Reason": "value2",
+                "Shipping_Address": "32092 Doyle Mountains Suite 619, West Diana, NV 14981",
+                "Product_Category": "value2",
+                "Customer_Name": "2023-12-14",
+                "Warehouse_Code": "CODE-403",
+                "Loyalty_Tier": "responsibility",
+                "Payment_Method": 51.69,
+                "Currency_Code": "CODE-897"
+            },
+            {
+                "Stores_ID": "CUS100073",
+                "Refund_Reason": "value2",
+                "Shipping_Address": "08129 Jerry Hill, East Meaganview, GA 91643",
+                "Product_Category": "value2",
+                "Customer_Name": "2021-04-21",
+                "Warehouse_Code": "CODE-191",
+                "Loyalty_Tier": "remember",
+                "Payment_Method": 20.32,
+                "Currency_Code": "CODE-293"
+            },
+            {
+                "Stores_ID": "CUS100074",
+                "Refund_Reason": "value2",
+                "Shipping_Address": "66447 Maynard Junction, Port Larryland, MT 75716",
+                "Product_Category": "value1",
+                "Customer_Name": "2021-10-03",
+                "Warehouse_Code": "CODE-693",
+                "Loyalty_Tier": "indeed",
+                "Payment_Method": 80.54,
+                "Currency_Code": "CODE-289"
+            },
+            {
+                "Stores_ID": "CUS100075",
+                "Refund_Reason": "value1",
+                "Shipping_Address": "213 Li Parks Apt. 523, East Nicholashaven, PA 82632",
+                "Product_Category": "value1",
+                "Customer_Name": "2022-03-02",
+                "Warehouse_Code": "CODE-380",
+                "Loyalty_Tier": "north",
+                "Payment_Method": 92.86,
+                "Currency_Code": "CODE-977"
+            },
+            {
+                "Stores_ID": "CUS100076",
+                "Refund_Reason": "value1",
+                "Shipping_Address": "6063 Lewis Junctions, Austinland, MI 98468",
+                "Product_Category": "value1",
+                "Customer_Name": "2022-09-16",
+                "Warehouse_Code": "CODE-198",
+                "Loyalty_Tier": "level",
+                "Payment_Method": 72.69,
+                "Currency_Code": "CODE-791"
+            },
+            {
+                "Stores_ID": "CUS100077",
+                "Refund_Reason": "value2",
+                "Shipping_Address": "734 Morse Roads, Rayville, PA 26710",
+                "Product_Category": "value1",
+                "Customer_Name": "2024-07-05",
+                "Warehouse_Code": "CODE-203",
+                "Loyalty_Tier": "exactly",
+                "Payment_Method": 44.53,
+                "Currency_Code": "CODE-719"
+            },
+            {
+                "Stores_ID": "CUS100078",
+                "Refund_Reason": "value2",
+                "Shipping_Address": "Unit 2044 Box 4351, DPO AP 38674",
+                "Product_Category": "value2",
+                "Customer_Name": "2023-04-22",
+                "Warehouse_Code": "CODE-337",
+                "Loyalty_Tier": "stuff",
+                "Payment_Method": 66.84,
+                "Currency_Code": "CODE-339"
+            },
+            {
+                "Stores_ID": "CUS100079",
+                "Refund_Reason": "value2",
+                "Shipping_Address": "4365 Julie Center Suite 295, West Ronnieside, MI 88578",
+                "Product_Category": "value2",
+                "Customer_Name": "2022-09-14",
+                "Warehouse_Code": "CODE-137",
+                "Loyalty_Tier": "walk",
+                "Payment_Method": 88.03,
+                "Currency_Code": "CODE-953"
+            },
+            {
+                "Stores_ID": "CUS100080",
+                "Refund_Reason": "value2",
+                "Shipping_Address": "19926 Christensen Shores, Jonesview, LA 78722",
+                "Product_Category": "value2",
+                "Customer_Name": "2025-01-22",
+                "Warehouse_Code": "CODE-988",
+                "Loyalty_Tier": "knowledge",
+                "Payment_Method": 41.24,
+                "Currency_Code": "CODE-351"
+            },
+            {
+                "Stores_ID": "CUS100081",
+                "Refund_Reason": "value2",
+                "Shipping_Address": "298 Warner Walk, Paulaville, DC 82794",
+                "Product_Category": "value1",
+                "Customer_Name": "2025-08-05",
+                "Warehouse_Code": "CODE-319",
+                "Loyalty_Tier": "else",
+                "Payment_Method": 70.81,
+                "Currency_Code": "CODE-872"
+            },
+            {
+                "Stores_ID": "CUS100082",
+                "Refund_Reason": "value1",
+                "Shipping_Address": "7502 Timothy Branch Apt. 768, West Carlos, OH 45271",
+                "Product_Category": "value2",
+                "Customer_Name": "2021-06-11",
+                "Warehouse_Code": "CODE-387",
+                "Loyalty_Tier": "trip",
+                "Payment_Method": 69.05,
+                "Currency_Code": "CODE-476"
+            },
+            {
+                "Stores_ID": "CUS100083",
+                "Refund_Reason": "value1",
+                "Shipping_Address": "PSC 7329, Box 8699, APO AP 21024",
+                "Product_Category": "value2",
+                "Customer_Name": "2024-12-23",
+                "Warehouse_Code": "CODE-200",
+                "Loyalty_Tier": "finish",
+                "Payment_Method": 73.87,
+                "Currency_Code": "CODE-839"
+            },
+            {
+                "Stores_ID": "CUS100084",
+                "Refund_Reason": "value2",
+                "Shipping_Address": "80347 Gary Shoals Suite 485, South Michaelshire, TN 23438",
+                "Product_Category": "value2",
+                "Customer_Name": "2020-11-03",
+                "Warehouse_Code": "CODE-106",
+                "Loyalty_Tier": "avoid",
+                "Payment_Method": 37.41,
+                "Currency_Code": "CODE-618"
+            },
+            {
+                "Stores_ID": "CUS100085",
+                "Refund_Reason": "value1",
+                "Shipping_Address": "5801 Jessica Point, Lake Bobby, OR 96060",
+                "Product_Category": "value1",
+                "Customer_Name": "2021-02-27",
+                "Warehouse_Code": "CODE-718",
+                "Loyalty_Tier": "put",
+                "Payment_Method": 48.08,
+                "Currency_Code": "CODE-827"
+            },
+            {
+                "Stores_ID": "CUS100086",
+                "Refund_Reason": "value1",
+                "Shipping_Address": "6117 Ramsey Rest, Newmanstad, SC 56543",
+                "Product_Category": "value2",
+                "Customer_Name": "2025-07-14",
+                "Warehouse_Code": "CODE-642",
+                "Loyalty_Tier": "change",
+                "Payment_Method": 4.82,
+                "Currency_Code": "CODE-552"
+            },
+            {
+                "Stores_ID": "CUS100087",
+                "Refund_Reason": "value2",
+                "Shipping_Address": "7887 Karen Drive Suite 183, Port Williamfurt, KS 47570",
+                "Product_Category": "value2",
+                "Customer_Name": "2025-03-01",
+                "Warehouse_Code": "CODE-455",
+                "Loyalty_Tier": "avoid",
+                "Payment_Method": 73.26,
+                "Currency_Code": "CODE-780"
+            },
+            {
+                "Stores_ID": "CUS100088",
+                "Refund_Reason": "value1",
+                "Shipping_Address": "0969 Andrea Pass Apt. 180, Contreraston, PW 92167",
+                "Product_Category": "value2",
+                "Customer_Name": "2021-01-23",
+                "Warehouse_Code": "CODE-270",
+                "Loyalty_Tier": "behavior",
+                "Payment_Method": 93.69,
+                "Currency_Code": "CODE-315"
+            },
+            {
+                "Stores_ID": "CUS100089",
+                "Refund_Reason": "value1",
+                "Shipping_Address": "3160 Scott Summit, Gonzalezmouth, KS 53873",
+                "Product_Category": "value1",
+                "Customer_Name": "2025-11-11",
+                "Warehouse_Code": "CODE-361",
+                "Loyalty_Tier": "authority",
+                "Payment_Method": 98.02,
+                "Currency_Code": "CODE-755"
+            },
+            {
+                "Stores_ID": "CUS100090",
+                "Refund_Reason": "value2",
+                "Shipping_Address": "USS Oneal, FPO AP 29532",
+                "Product_Category": "value1",
+                "Customer_Name": "2022-12-10",
+                "Warehouse_Code": "CODE-318",
+                "Loyalty_Tier": "Mrs",
+                "Payment_Method": 92.74,
+                "Currency_Code": "CODE-808"
+            },
+            {
+                "Stores_ID": "CUS100091",
+                "Refund_Reason": "value1",
+                "Shipping_Address": "688 Mercado Heights, South Kayleeberg, AL 87106",
+                "Product_Category": "value1",
+                "Customer_Name": "2020-12-30",
+                "Warehouse_Code": "CODE-779",
+                "Loyalty_Tier": "face",
+                "Payment_Method": 50.19,
+                "Currency_Code": "CODE-768"
+            },
+            {
+                "Stores_ID": "CUS100092",
+                "Refund_Reason": "value1",
+                "Shipping_Address": "9996 Shawn Port, East Michaelmouth, IL 95136",
+                "Product_Category": "value1",
+                "Customer_Name": "2021-11-07",
+                "Warehouse_Code": "CODE-651",
+                "Loyalty_Tier": "dream",
+                "Payment_Method": 95.17,
+                "Currency_Code": "CODE-406"
+            },
+            {
+                "Stores_ID": "CUS100093",
+                "Refund_Reason": "value2",
+                "Shipping_Address": "143 Joshua Mountains Apt. 887, Davidtown, GU 12537",
+                "Product_Category": "value1",
+                "Customer_Name": "2025-01-18",
+                "Warehouse_Code": "CODE-935",
+                "Loyalty_Tier": "father",
+                "Payment_Method": 40.91,
+                "Currency_Code": "CODE-920"
+            },
+            {
+                "Stores_ID": "CUS100094",
+                "Refund_Reason": "value1",
+                "Shipping_Address": "4074 Anderson Mall Suite 381, Thorntonville, AK 30847",
+                "Product_Category": "value1",
+                "Customer_Name": "2023-08-15",
+                "Warehouse_Code": "CODE-784",
+                "Loyalty_Tier": "sound",
+                "Payment_Method": 86.94,
+                "Currency_Code": "CODE-172"
+            },
+            {
+                "Stores_ID": "CUS100095",
+                "Refund_Reason": "value2",
+                "Shipping_Address": "119 Acosta Mountain Suite 317, South Jeremytown, MH 43165",
+                "Product_Category": "value1",
+                "Customer_Name": "2025-11-22",
+                "Warehouse_Code": "CODE-957",
+                "Loyalty_Tier": "pay",
+                "Payment_Method": 52.56,
+                "Currency_Code": "CODE-643"
+            },
+            {
+                "Stores_ID": "CUS100096",
+                "Refund_Reason": "value1",
+                "Shipping_Address": "7069 Jackson Village, Barrettmouth, KY 83603",
+                "Product_Category": "value1",
+                "Customer_Name": "2020-07-09",
+                "Warehouse_Code": "CODE-700",
+                "Loyalty_Tier": "anything",
+                "Payment_Method": 73.17,
+                "Currency_Code": "CODE-858"
+            },
+            {
+                "Stores_ID": "CUS100097",
+                "Refund_Reason": "value2",
+                "Shipping_Address": "200 Johnson Highway Suite 818, South Heather, ME 26377",
+                "Product_Category": "value1",
+                "Customer_Name": "2021-02-28",
+                "Warehouse_Code": "CODE-780",
+                "Loyalty_Tier": "watch",
+                "Payment_Method": 69.19,
+                "Currency_Code": "CODE-518"
+            },
+            {
+                "Stores_ID": "CUS100098",
+                "Refund_Reason": "value2",
+                "Shipping_Address": "PSC 6165, Box 9291, APO AA 51442",
+                "Product_Category": "value2",
+                "Customer_Name": "2021-07-10",
+                "Warehouse_Code": "CODE-541",
+                "Loyalty_Tier": "wish",
+                "Payment_Method": 34.43,
+                "Currency_Code": "CODE-638"
+            },
+            {
+                "Stores_ID": "CUS100099",
+                "Refund_Reason": "value1",
+                "Shipping_Address": "7580 Copeland Ways, North Katrina, NJ 42287",
+                "Product_Category": "value1",
+                "Customer_Name": "2024-12-04",
+                "Warehouse_Code": "CODE-852",
+                "Loyalty_Tier": "dog",
+                "Payment_Method": 44.1,
+                "Currency_Code": "CODE-511"
+            },
+            {
+                "Stores_ID": "CUS100100",
+                "Refund_Reason": "value1",
+                "Shipping_Address": "080 Peter Unions, Port Patricia, AZ 36473",
+                "Product_Category": "value1",
+                "Customer_Name": "2025-06-22",
+                "Warehouse_Code": "CODE-579",
+                "Loyalty_Tier": "region",
+                "Payment_Method": 56.27,
+                "Currency_Code": "CODE-973"
+            }
+        ],
+        "Table-Relationship": [
+            {
+                "file": "order_items",
+                "category": "Retail / E-commerce Data Table",
+                "primarykey": "Order_Items_ID",
+                "relationship": "one-one",
+                "description": "The Order Items table contains records for order items."
+            },
+            {
+                "file": "stores",
+                "category": "Retail / E-commerce Data Table",
+                "primarykey": "Stores_ID",
+                "relationship": "1-M",
+                "description": "The Stores table contains records for stores."
+            },
+            {
+                "file": "payments",
+                "category": "Retail / E-commerce Data Table",
+                "primarykey": "Payments_ID",
+                "relationship": "one-one",
+                "description": "The Payments table contains records for payments."
+            }
+        ]
+    },
+    "metadata": {
+        "execution_time_seconds": 0.027,
+        "total_rows": 303,
+        "tables": {
+            "Order_Items": {
+                "rows": 100,
+                "columns": 6,
+                "column_names": [
+                    "Order_Items_ID",
+                    "Discount_Pct",
+                    "Carrier_Name",
+                    "Refund_Reason",
+                    "Total_Amount",
+                    "Quantity"
+                ]
+            },
+            "Payments": {
+                "rows": 100,
+                "columns": 6,
+                "column_names": [
+                    "Payments_ID",
+                    "Email_Address",
+                    "Store_Region",
+                    "Discount_Pct",
+                    "Quantity",
+                    "Unit_Price"
+                ]
+            },
+            "Stores": {
+                "rows": 100,
+                "columns": 9,
+                "column_names": [
+                    "Stores_ID",
+                    "Refund_Reason",
+                    "Shipping_Address",
+                    "Product_Category",
+                    "Customer_Name",
+                    "Warehouse_Code",
+                    "Loyalty_Tier",
+                    "Payment_Method",
+                    "Currency_Code"
+                ]
+            },
+            "Table-Relationship": {
+                "rows": 3,
+                "columns": 5,
+                "column_names": [
+                    "file",
+                    "category",
+                    "primarykey",
+                    "relationship",
+                    "description"
+                ]
+            }
+        },
+        "relationships_resolved": 100
+    },
+    "dataset_id": "98d3ceb7-4dbb-4911-8858-3afd80efad45"
+}

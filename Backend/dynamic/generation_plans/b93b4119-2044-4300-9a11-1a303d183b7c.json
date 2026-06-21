@@ -1,0 +1,579 @@
+{
+    "source_blueprint_id": "d0270231-b471-46f0-9e5b-ab42f5ffc722",
+    "filename": "Retail_Ecommerce_DD (1).xlsx",
+    "file_type": "excel_specification",
+    "sheets": [
+        {
+            "sheet_name": "Customers",
+            "is_empty": false,
+            "plan": [
+                {
+                    "column": "Billing_Address",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "address_generator"
+                },
+                {
+                    "column": "Customer_ID",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "pattern_generator"
+                },
+                {
+                    "column": "Customer_Name",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "string_generator"
+                },
+                {
+                    "column": "Email_Address",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "email_generator"
+                },
+                {
+                    "column": "Loyalty_Tier",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "string_generator"
+                },
+                {
+                    "column": "Phone_Number",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "phone_generator"
+                },
+                {
+                    "column": "Registration_Date",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "date_generator"
+                },
+                {
+                    "column": "Shipping_Address",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "address_generator"
+                }
+            ]
+        },
+        {
+            "sheet_name": "Orders",
+            "is_empty": false,
+            "plan": [
+                {
+                    "column": "Currency_Code",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "string_generator"
+                },
+                {
+                    "column": "Customer_ID",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "pattern_generator"
+                },
+                {
+                    "column": "Discount_Code",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "pattern_generator"
+                },
+                {
+                    "column": "Order_Date",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "date_generator"
+                },
+                {
+                    "column": "Order_ID",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "pattern_generator"
+                },
+                {
+                    "column": "Order_Status",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "enum_generator"
+                },
+                {
+                    "column": "Payment_Method",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "numeric_generator"
+                },
+                {
+                    "column": "Tax_Amount",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "numeric_generator"
+                },
+                {
+                    "column": "Total_Amount",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "numeric_generator"
+                }
+            ]
+        },
+        {
+            "sheet_name": "Order_Items",
+            "is_empty": false,
+            "plan": [
+                {
+                    "column": "Discount_Pct",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "numeric_generator"
+                },
+                {
+                    "column": "Line_Total",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "string_generator"
+                },
+                {
+                    "column": "Order_ID",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "pattern_generator"
+                },
+                {
+                    "column": "Order_Item_ID",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "pattern_generator"
+                },
+                {
+                    "column": "Product_ID",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "pattern_generator"
+                },
+                {
+                    "column": "Unit_Price",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "numeric_generator"
+                },
+                {
+                    "column": "Quantity",
+                    "step": 2,
+                    "priority": 2,
+                    "dependencies": [
+                        "Line_Total"
+                    ],
+                    "generator": "string_generator"
+                }
+            ]
+        },
+        {
+            "sheet_name": "Products",
+            "is_empty": false,
+            "plan": [
+                {
+                    "column": "Product_Category",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "string_generator"
+                },
+                {
+                    "column": "Product_ID",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "pattern_generator"
+                },
+                {
+                    "column": "Product_Name",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "string_generator"
+                },
+                {
+                    "column": "Product_SKU",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "string_generator"
+                },
+                {
+                    "column": "Supplier_ID",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "supplier_id_generator"
+                },
+                {
+                    "column": "Unit_Price",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "numeric_generator"
+                }
+            ]
+        },
+        {
+            "sheet_name": "Inventory",
+            "is_empty": false,
+            "plan": [
+                {
+                    "column": "Inventory_ID",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "pattern_generator"
+                },
+                {
+                    "column": "Product_ID",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "pattern_generator"
+                },
+                {
+                    "column": "Quantity_On_Hand",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "numeric_generator"
+                },
+                {
+                    "column": "Reorder_Level",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "numeric_generator"
+                },
+                {
+                    "column": "Warehouse_Code",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "pattern_generator"
+                }
+            ]
+        },
+        {
+            "sheet_name": "Payments",
+            "is_empty": false,
+            "plan": [
+                {
+                    "column": "Amount_Paid",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "numeric_generator"
+                },
+                {
+                    "column": "Order_ID",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "pattern_generator"
+                },
+                {
+                    "column": "Payment_Date",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "numeric_generator"
+                },
+                {
+                    "column": "Payment_ID",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "numeric_generator"
+                },
+                {
+                    "column": "Payment_Method",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "numeric_generator"
+                },
+                {
+                    "column": "Payment_Status",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "numeric_generator"
+                }
+            ]
+        },
+        {
+            "sheet_name": "Shipping",
+            "is_empty": false,
+            "plan": [
+                {
+                    "column": "Carrier_Name",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "string_generator"
+                },
+                {
+                    "column": "Delivered_Date",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "date_generator"
+                },
+                {
+                    "column": "Delivery_Status",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "string_generator"
+                },
+                {
+                    "column": "Order_ID",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "pattern_generator"
+                },
+                {
+                    "column": "Shipped_Date",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "date_generator"
+                },
+                {
+                    "column": "Shipping_ID",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "pattern_generator"
+                },
+                {
+                    "column": "Tracking_Number",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "string_generator"
+                }
+            ]
+        },
+        {
+            "sheet_name": "Returns",
+            "is_empty": false,
+            "plan": [
+                {
+                    "column": "Order_Item_ID",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "pattern_generator"
+                },
+                {
+                    "column": "Refund_Amount",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "numeric_generator"
+                },
+                {
+                    "column": "Refund_Reason",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "string_generator"
+                },
+                {
+                    "column": "Return_Date",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "date_generator"
+                },
+                {
+                    "column": "Return_ID",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "pattern_generator"
+                }
+            ]
+        },
+        {
+            "sheet_name": "Reviews",
+            "is_empty": false,
+            "plan": [
+                {
+                    "column": "Customer_ID",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "pattern_generator"
+                },
+                {
+                    "column": "Product_ID",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "pattern_generator"
+                },
+                {
+                    "column": "Rating",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "numeric_generator"
+                },
+                {
+                    "column": "Review_ID",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "pattern_generator"
+                },
+                {
+                    "column": "Review_Text",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "string_generator"
+                }
+            ]
+        },
+        {
+            "sheet_name": "Promotions",
+            "is_empty": false,
+            "plan": [
+                {
+                    "column": "Discount_Code",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "pattern_generator"
+                },
+                {
+                    "column": "Discount_Pct",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "numeric_generator"
+                },
+                {
+                    "column": "End_Date",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "date_generator"
+                },
+                {
+                    "column": "Promotion_ID",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "pattern_generator"
+                },
+                {
+                    "column": "Start_Date",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "date_generator"
+                }
+            ]
+        },
+        {
+            "sheet_name": "Stores",
+            "is_empty": false,
+            "plan": [
+                {
+                    "column": "Store_ID",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "pattern_generator"
+                },
+                {
+                    "column": "Store_Manager",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "string_generator"
+                },
+                {
+                    "column": "Store_Opened_Date",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "date_generator"
+                },
+                {
+                    "column": "Store_Region",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "string_generator"
+                }
+            ]
+        },
+        {
+            "sheet_name": "Suppliers",
+            "is_empty": false,
+            "plan": [
+                {
+                    "column": "Supplier_Contact_Email",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "email_generator"
+                },
+                {
+                    "column": "Supplier_Country",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "string_generator"
+                },
+                {
+                    "column": "Supplier_ID",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "supplier_id_generator"
+                },
+                {
+                    "column": "Supplier_Name",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "string_generator"
+                }
+            ]
+        }
+    ],
+    "plan_id": "b93b4119-2044-4300-9a11-1a303d183b7c"
+}

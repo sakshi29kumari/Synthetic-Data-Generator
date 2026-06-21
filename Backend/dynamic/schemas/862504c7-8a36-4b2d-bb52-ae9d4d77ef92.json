@@ -1,0 +1,472 @@
+{
+    "filename": "Universal_Synthetic_Data_Test_File.xlsx",
+    "file_type": "excel",
+    "sheets": [
+        {
+            "sheet_name": "Customer",
+            "is_empty": false,
+            "columns": [
+                {
+                    "name": "CUSTOMER_ID",
+                    "datatype": "string",
+                    "order": 0,
+                    "sample_values": [
+                        "CUS000001",
+                        "CUS000002",
+                        "CUS000003"
+                    ],
+                    "description": null,
+                    "constraints": {
+                        "nullable": false,
+                        "unique": true,
+                        "min_length": 9,
+                        "max_length": 9
+                    },
+                    "semantic_type": "customer_id",
+                    "generator_hint": "pattern",
+                    "confidence": 0.73
+                },
+                {
+                    "name": "CUSTOMER_NAME",
+                    "datatype": "string",
+                    "order": 1,
+                    "sample_values": [
+                        "Rahul Sharma",
+                        "Anjali Verma",
+                        "Amit Singh"
+                    ],
+                    "description": null,
+                    "constraints": {
+                        "nullable": false,
+                        "unique": true,
+                        "min_length": 10,
+                        "max_length": 12
+                    },
+                    "semantic_type": "full_name",
+                    "generator_hint": "name",
+                    "confidence": 0.68
+                },
+                {
+                    "name": "EMAIL",
+                    "datatype": "string",
+                    "order": 2,
+                    "sample_values": [
+                        "rahul.sharma@gmail.com",
+                        "anjali.verma@gmail.com",
+                        "amit.singh@gmail.com"
+                    ],
+                    "description": null,
+                    "constraints": {
+                        "nullable": false,
+                        "unique": true,
+                        "min_length": 20,
+                        "max_length": 22
+                    },
+                    "semantic_type": "email",
+                    "generator_hint": "email",
+                    "confidence": 0.76
+                },
+                {
+                    "name": "PHONE",
+                    "datatype": "integer",
+                    "order": 3,
+                    "sample_values": [
+                        9876543210,
+                        9123456780,
+                        9988776655
+                    ],
+                    "description": null,
+                    "constraints": {
+                        "nullable": false,
+                        "unique": true,
+                        "min": 9123456780,
+                        "max": 9988776655
+                    },
+                    "semantic_type": "integer",
+                    "generator_hint": "int",
+                    "confidence": 0.5
+                },
+                {
+                    "name": "DOB",
+                    "datatype": "date",
+                    "order": 4,
+                    "sample_values": [
+                        "1998-05-10",
+                        "2000-08-21",
+                        "1995-01-15"
+                    ],
+                    "description": null,
+                    "constraints": {
+                        "nullable": false,
+                        "unique": true,
+                        "start_date": "1995-01-15T00:00:00",
+                        "end_date": "2000-08-21T00:00:00"
+                    },
+                    "semantic_type": "dob",
+                    "generator_hint": "date",
+                    "confidence": 0.68
+                },
+                {
+                    "name": "CITY",
+                    "datatype": "string",
+                    "order": 5,
+                    "sample_values": [
+                        "Delhi",
+                        "Mumbai",
+                        "Lucknow"
+                    ],
+                    "description": null,
+                    "constraints": {
+                        "nullable": false,
+                        "unique": true,
+                        "min_length": 5,
+                        "max_length": 7
+                    },
+                    "semantic_type": "city",
+                    "generator_hint": "city",
+                    "confidence": 0.68
+                }
+            ]
+        },
+        {
+            "sheet_name": "Employee",
+            "is_empty": false,
+            "columns": [
+                {
+                    "name": "EMP_ID",
+                    "datatype": "string",
+                    "order": 0,
+                    "sample_values": [
+                        "EMP000001",
+                        "EMP000002"
+                    ],
+                    "description": null,
+                    "constraints": {
+                        "nullable": false,
+                        "unique": true,
+                        "min_length": 9,
+                        "max_length": 9
+                    },
+                    "semantic_type": "employee_id",
+                    "generator_hint": "pattern",
+                    "confidence": 0.81
+                },
+                {
+                    "name": "EMP_NAME",
+                    "datatype": "string",
+                    "order": 1,
+                    "sample_values": [
+                        "Priya Gupta",
+                        "Rohit Kumar"
+                    ],
+                    "description": null,
+                    "constraints": {
+                        "nullable": false,
+                        "unique": true,
+                        "min_length": 11,
+                        "max_length": 11
+                    },
+                    "semantic_type": "full_name",
+                    "generator_hint": "name",
+                    "confidence": 0.68
+                },
+                {
+                    "name": "DEPARTMENT",
+                    "datatype": "string",
+                    "order": 2,
+                    "sample_values": [
+                        "IT",
+                        "HR"
+                    ],
+                    "description": null,
+                    "constraints": {
+                        "nullable": false,
+                        "unique": true,
+                        "min_length": 2,
+                        "max_length": 2
+                    },
+                    "semantic_type": "generic_string",
+                    "generator_hint": "string_generator",
+                    "confidence": 0.5
+                },
+                {
+                    "name": "SALARY",
+                    "datatype": "integer",
+                    "order": 3,
+                    "sample_values": [
+                        65000,
+                        55000
+                    ],
+                    "description": null,
+                    "constraints": {
+                        "nullable": false,
+                        "unique": true,
+                        "min": 55000,
+                        "max": 65000
+                    },
+                    "semantic_type": "salary",
+                    "generator_hint": "float",
+                    "confidence": 0.73
+                },
+                {
+                    "name": "EMAIL",
+                    "datatype": "string",
+                    "order": 4,
+                    "sample_values": [
+                        "priya.gupta@company.com",
+                        "rohit.kumar@company.com"
+                    ],
+                    "description": null,
+                    "constraints": {
+                        "nullable": false,
+                        "unique": true,
+                        "min_length": 23,
+                        "max_length": 23
+                    },
+                    "semantic_type": "email",
+                    "generator_hint": "email",
+                    "confidence": 0.76
+                },
+                {
+                    "name": "JOINING_DATE",
+                    "datatype": "date",
+                    "order": 5,
+                    "sample_values": [
+                        "2023-07-01",
+                        "2022-03-15"
+                    ],
+                    "description": null,
+                    "constraints": {
+                        "nullable": false,
+                        "unique": true,
+                        "start_date": "2022-03-15T00:00:00",
+                        "end_date": "2023-07-01T00:00:00"
+                    },
+                    "semantic_type": "joining_date",
+                    "generator_hint": "date",
+                    "confidence": 0.73
+                }
+            ]
+        },
+        {
+            "sheet_name": "Patient",
+            "is_empty": false,
+            "columns": [
+                {
+                    "name": "PATIENT_ID",
+                    "datatype": "string",
+                    "order": 0,
+                    "sample_values": [
+                        "PAT000001",
+                        "PAT000002"
+                    ],
+                    "description": null,
+                    "constraints": {
+                        "nullable": false,
+                        "unique": true,
+                        "min_length": 9,
+                        "max_length": 9
+                    },
+                    "semantic_type": "patient_id",
+                    "generator_hint": "pattern",
+                    "confidence": 0.81
+                },
+                {
+                    "name": "PATIENT_NAME",
+                    "datatype": "string",
+                    "order": 1,
+                    "sample_values": [
+                        "Suresh Yadav",
+                        "Neha Singh"
+                    ],
+                    "description": null,
+                    "constraints": {
+                        "nullable": false,
+                        "unique": true,
+                        "min_length": 10,
+                        "max_length": 12
+                    },
+                    "semantic_type": "full_name",
+                    "generator_hint": "name",
+                    "confidence": 0.68
+                },
+                {
+                    "name": "AGE",
+                    "datatype": "integer",
+                    "order": 2,
+                    "sample_values": [
+                        45,
+                        30
+                    ],
+                    "description": null,
+                    "constraints": {
+                        "nullable": false,
+                        "unique": true,
+                        "min": 30,
+                        "max": 45
+                    },
+                    "semantic_type": "integer",
+                    "generator_hint": "int",
+                    "confidence": 0.5
+                },
+                {
+                    "name": "GENDER",
+                    "datatype": "string",
+                    "order": 3,
+                    "sample_values": [
+                        "M",
+                        "F"
+                    ],
+                    "description": null,
+                    "constraints": {
+                        "nullable": false,
+                        "unique": true,
+                        "min_length": 1,
+                        "max_length": 1
+                    },
+                    "semantic_type": "generic_string",
+                    "generator_hint": "string_generator",
+                    "confidence": 0.5
+                },
+                {
+                    "name": "ADMISSION_DATE",
+                    "datatype": "date",
+                    "order": 4,
+                    "sample_values": [
+                        "2025-02-15",
+                        "2025-03-20"
+                    ],
+                    "description": null,
+                    "constraints": {
+                        "nullable": false,
+                        "unique": true,
+                        "start_date": "2025-02-15T00:00:00",
+                        "end_date": "2025-03-20T00:00:00"
+                    },
+                    "semantic_type": "admission_date",
+                    "generator_hint": "date",
+                    "confidence": 0.73
+                },
+                {
+                    "name": "DIAGNOSIS_CODE",
+                    "datatype": "string",
+                    "order": 5,
+                    "sample_values": [
+                        "I10",
+                        "E11"
+                    ],
+                    "description": null,
+                    "constraints": {
+                        "nullable": false,
+                        "unique": true,
+                        "min_length": 3,
+                        "max_length": 3
+                    },
+                    "semantic_type": "diagnosis_code",
+                    "generator_hint": "string",
+                    "confidence": 0.73
+                }
+            ]
+        },
+        {
+            "sheet_name": "Custom",
+            "is_empty": false,
+            "columns": [
+                {
+                    "name": "ABC_ID",
+                    "datatype": "string",
+                    "order": 0,
+                    "sample_values": [
+                        "ABC001",
+                        "ABC002"
+                    ],
+                    "description": null,
+                    "constraints": {
+                        "nullable": false,
+                        "unique": true,
+                        "min_length": 6,
+                        "max_length": 6
+                    },
+                    "semantic_type": "generic_identifier",
+                    "generator_hint": "customer_id_generator",
+                    "confidence": 0.95
+                },
+                {
+                    "name": "XYZ_CODE",
+                    "datatype": "string",
+                    "order": 1,
+                    "sample_values": [
+                        "XZ100",
+                        "XZ200"
+                    ],
+                    "description": null,
+                    "constraints": {
+                        "nullable": false,
+                        "unique": true,
+                        "min_length": 5,
+                        "max_length": 5
+                    },
+                    "semantic_type": "generic_code",
+                    "generator_hint": "code_generator",
+                    "confidence": 0.95
+                },
+                {
+                    "name": "PQR_DATE",
+                    "datatype": "date",
+                    "order": 2,
+                    "sample_values": [
+                        "2025-01-01",
+                        "2025-02-01"
+                    ],
+                    "description": null,
+                    "constraints": {
+                        "nullable": false,
+                        "unique": true,
+                        "start_date": "2025-01-01T00:00:00",
+                        "end_date": "2025-02-01T00:00:00"
+                    },
+                    "semantic_type": "generic_date",
+                    "generator_hint": "date_generator",
+                    "confidence": 0.95
+                },
+                {
+                    "name": "CUSTOM_FLAG",
+                    "datatype": "boolean",
+                    "order": 3,
+                    "sample_values": [
+                        "Y",
+                        "N"
+                    ],
+                    "description": null,
+                    "constraints": {
+                        "nullable": false,
+                        "unique": true
+                    },
+                    "semantic_type": "active",
+                    "generator_hint": "boolean",
+                    "confidence": 0.72
+                },
+                {
+                    "name": "AMT_VALUE",
+                    "datatype": "integer",
+                    "order": 4,
+                    "sample_values": [
+                        1000,
+                        2500
+                    ],
+                    "description": null,
+                    "constraints": {
+                        "nullable": false,
+                        "unique": true,
+                        "min": 1000,
+                        "max": 2500
+                    },
+                    "semantic_type": "amount",
+                    "generator_hint": "float",
+                    "confidence": 0.64
+                }
+            ]
+        }
+    ],
+    "schema_id": "862504c7-8a36-4b2d-bb52-ae9d4d77ef92"
+}

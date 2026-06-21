@@ -1,0 +1,15 @@
+{
+    "source_blueprint_id": "1e06f071-ba11-420d-ab3b-b3dca059b527",
+    "filename": "Universal_Synthetic_Data_Test_File.xlsx",
+    "relationships": [
+        {
+            "parent": "Custom",
+            "child": "Customer",
+            "pk": "ABC_ID",
+            "fk": "CUSTOMER_ID",
+            "cardinality": "1:1",
+            "confidence": 0.7
+        }
+    ],
+    "graph_id": "ae9b08e6-1498-4c13-9e3a-2d483b251e4e"
+}

@@ -1,0 +1,511 @@
+{
+    "source_schema_id": "0dbfde9d-4f36-471d-8a5b-6874bf4ca959",
+    "filename": "Universal_Category_Library_Test.xlsx",
+    "file_type": "excel",
+    "sheets": [
+        {
+            "sheet_name": "Universal_Category_Test",
+            "is_empty": false,
+            "columns": [
+                {
+                    "name": "GENDER",
+                    "semantic_type": "gender",
+                    "generator": "category_generator",
+                    "unique": true,
+                    "nullable": false,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 7,
+                        "unique": true,
+                        "nullable": false,
+                        "allowed_values": null,
+                        "regex": null,
+                        "min_length": 4
+                    }
+                },
+                {
+                    "name": "STATUS",
+                    "semantic_type": "status",
+                    "generator": "category_generator",
+                    "unique": false,
+                    "nullable": false,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": "active",
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 8,
+                        "unique": false,
+                        "nullable": false,
+                        "allowed_values": null,
+                        "regex": null,
+                        "min_length": 6
+                    }
+                },
+                {
+                    "name": "FLAG",
+                    "semantic_type": "generic_flag",
+                    "generator": "string_generator",
+                    "unique": false,
+                    "nullable": false,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": null,
+                        "unique": false,
+                        "nullable": false,
+                        "allowed_values": null,
+                        "regex": null
+                    }
+                },
+                {
+                    "name": "MARITAL_STATUS",
+                    "semantic_type": "marital_status",
+                    "generator": "category_generator",
+                    "unique": true,
+                    "nullable": false,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 8,
+                        "unique": true,
+                        "nullable": false,
+                        "allowed_values": null,
+                        "regex": null,
+                        "min_length": 6
+                    }
+                },
+                {
+                    "name": "BLOOD_GROUP",
+                    "semantic_type": "blood_group",
+                    "generator": "category_generator",
+                    "unique": true,
+                    "nullable": false,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 2,
+                        "unique": true,
+                        "nullable": false,
+                        "allowed_values": null,
+                        "regex": null,
+                        "min_length": 2
+                    }
+                },
+                {
+                    "name": "DEPARTMENT",
+                    "semantic_type": "department",
+                    "generator": "category_generator",
+                    "unique": true,
+                    "nullable": false,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 7,
+                        "unique": true,
+                        "nullable": false,
+                        "allowed_values": null,
+                        "regex": null,
+                        "min_length": 2
+                    }
+                },
+                {
+                    "name": "PRIORITY",
+                    "semantic_type": "priority",
+                    "generator": "category_generator",
+                    "unique": true,
+                    "nullable": false,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 6,
+                        "unique": true,
+                        "nullable": false,
+                        "allowed_values": null,
+                        "regex": null,
+                        "min_length": 3
+                    }
+                },
+                {
+                    "name": "EMPLOYMENT_TYPE",
+                    "semantic_type": "employment_type",
+                    "generator": "category_generator",
+                    "unique": true,
+                    "nullable": false,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 9,
+                        "unique": true,
+                        "nullable": false,
+                        "allowed_values": null,
+                        "regex": null,
+                        "min_length": 6
+                    }
+                },
+                {
+                    "name": "PAYMENT_STATUS",
+                    "semantic_type": "salary",
+                    "generator": "currency_generator",
+                    "unique": true,
+                    "nullable": false,
+                    "pattern": null,
+                    "dependencies": [
+                        {
+                            "target": "tax",
+                            "rule": "CALCULATE_TAX_FROM_SALARY"
+                        }
+                    ],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 7,
+                        "unique": true,
+                        "nullable": false,
+                        "allowed_values": null,
+                        "regex": null,
+                        "min_length": 4
+                    }
+                },
+                {
+                    "name": "PATIENT_STATUS",
+                    "semantic_type": "patient_status",
+                    "generator": "category_generator",
+                    "unique": true,
+                    "nullable": false,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 15,
+                        "unique": true,
+                        "nullable": false,
+                        "allowed_values": null,
+                        "regex": null,
+                        "min_length": 8
+                    }
+                },
+                {
+                    "name": "CUSTOMER_TYPE",
+                    "semantic_type": "customer_type",
+                    "generator": "category_generator",
+                    "unique": true,
+                    "nullable": false,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 7,
+                        "unique": true,
+                        "nullable": false,
+                        "allowed_values": null,
+                        "regex": null,
+                        "min_length": 3
+                    }
+                },
+                {
+                    "name": "COUNTRY",
+                    "semantic_type": "country",
+                    "generator": "category_generator",
+                    "unique": false,
+                    "nullable": false,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": "US",
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 5,
+                        "unique": false,
+                        "nullable": false,
+                        "allowed_values": null,
+                        "regex": null,
+                        "min_length": 5
+                    }
+                },
+                {
+                    "name": "STATE",
+                    "semantic_type": "state",
+                    "generator": "category_generator",
+                    "unique": true,
+                    "nullable": false,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 13,
+                        "unique": true,
+                        "nullable": false,
+                        "allowed_values": null,
+                        "regex": null,
+                        "min_length": 5
+                    }
+                },
+                {
+                    "name": "CITY",
+                    "semantic_type": "city",
+                    "generator": "category_generator",
+                    "unique": true,
+                    "nullable": false,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 7,
+                        "unique": true,
+                        "nullable": false,
+                        "allowed_values": null,
+                        "regex": null,
+                        "min_length": 5
+                    }
+                },
+                {
+                    "name": "EMP_ID",
+                    "semantic_type": "employee_id",
+                    "generator": "employee_id_generator",
+                    "unique": true,
+                    "nullable": false,
+                    "pattern": "EMP{seq:6}",
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 9,
+                        "unique": true,
+                        "nullable": false,
+                        "allowed_values": null,
+                        "regex": "^EMP\\d{6}$",
+                        "min_length": 9
+                    }
+                },
+                {
+                    "name": "EMP_NAME",
+                    "semantic_type": "full_name",
+                    "generator": "name_generator",
+                    "unique": true,
+                    "nullable": false,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 12,
+                        "unique": true,
+                        "nullable": false,
+                        "allowed_values": null,
+                        "regex": null,
+                        "min_length": 10
+                    }
+                },
+                {
+                    "name": "EMAIL",
+                    "semantic_type": "email",
+                    "generator": "email_generator",
+                    "unique": true,
+                    "nullable": false,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 16,
+                        "unique": true,
+                        "nullable": false,
+                        "allowed_values": null,
+                        "regex": null,
+                        "min_length": 14
+                    }
+                },
+                {
+                    "name": "PHONE",
+                    "semantic_type": "integer",
+                    "generator": "integer_generator",
+                    "unique": true,
+                    "nullable": false,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 9123456780,
+                        "max": 9988776655,
+                        "length": null,
+                        "unique": true,
+                        "nullable": false,
+                        "allowed_values": null,
+                        "regex": null
+                    }
+                },
+                {
+                    "name": "AGE",
+                    "semantic_type": "integer",
+                    "generator": "integer_generator",
+                    "unique": true,
+                    "nullable": false,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 25,
+                        "max": 34,
+                        "length": null,
+                        "unique": true,
+                        "nullable": false,
+                        "allowed_values": null,
+                        "regex": null
+                    }
+                },
+                {
+                    "name": "SALARY",
+                    "semantic_type": "salary",
+                    "generator": "currency_generator",
+                    "unique": true,
+                    "nullable": false,
+                    "pattern": null,
+                    "dependencies": [
+                        {
+                            "target": "tax",
+                            "rule": "CALCULATE_TAX_FROM_SALARY"
+                        }
+                    ],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 45000,
+                        "max": 72000,
+                        "length": null,
+                        "unique": true,
+                        "nullable": false,
+                        "allowed_values": null,
+                        "regex": null
+                    }
+                }
+            ]
+        },
+        {
+            "sheet_name": "Expected_Mapping",
+            "is_empty": false,
+            "columns": [
+                {
+                    "name": "COLUMN_NAME",
+                    "semantic_type": "full_name",
+                    "generator": "name_generator",
+                    "unique": true,
+                    "nullable": false,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 14,
+                        "unique": true,
+                        "nullable": false,
+                        "allowed_values": null,
+                        "regex": null,
+                        "min_length": 3
+                    }
+                },
+                {
+                    "name": "EXPECTED_TYPE",
+                    "semantic_type": "generic_string",
+                    "generator": "string_generator",
+                    "unique": false,
+                    "nullable": false,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 8,
+                        "unique": false,
+                        "nullable": false,
+                        "allowed_values": [
+                            "category",
+                            "pattern",
+                            "faker",
+                            "numeric"
+                        ],
+                        "regex": null,
+                        "min_length": 5
+                    }
+                },
+                {
+                    "name": "EXPECTED_GENERATOR",
+                    "semantic_type": "generic_string",
+                    "generator": "string_generator",
+                    "unique": false,
+                    "nullable": false,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 18,
+                        "unique": false,
+                        "nullable": false,
+                        "allowed_values": null,
+                        "regex": null,
+                        "min_length": 13
+                    }
+                },
+                {
+                    "name": "EXPECTED_VALUES",
+                    "semantic_type": "generic_string",
+                    "generator": "string_generator",
+                    "unique": true,
+                    "nullable": false,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 31,
+                        "unique": true,
+                        "nullable": false,
+                        "allowed_values": null,
+                        "regex": null,
+                        "min_length": 5
+                    }
+                }
+            ]
+        }
+    ],
+    "blueprint_id": "34236749-fda9-4e18-8288-a1273cc21706"
+}

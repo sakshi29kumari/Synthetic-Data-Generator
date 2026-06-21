@@ -1,0 +1,511 @@
+{
+    "filename": "Universal_Category_Library_Test.xlsx",
+    "file_type": "excel",
+    "sheets": [
+        {
+            "sheet_name": "Universal_Category_Test",
+            "is_empty": false,
+            "columns": [
+                {
+                    "name": "GENDER",
+                    "datatype": "string",
+                    "order": 0,
+                    "sample_values": [
+                        "Male",
+                        "Female",
+                        "Unknown"
+                    ],
+                    "description": null,
+                    "constraints": {
+                        "nullable": false,
+                        "unique": true,
+                        "min_length": 4,
+                        "max_length": 7
+                    },
+                    "semantic_type": "gender",
+                    "generator_hint": "category_generator",
+                    "confidence": 0.68
+                },
+                {
+                    "name": "STATUS",
+                    "datatype": "string",
+                    "order": 1,
+                    "sample_values": [
+                        "Active",
+                        "Inactive",
+                        "Active"
+                    ],
+                    "description": null,
+                    "constraints": {
+                        "nullable": false,
+                        "unique": false,
+                        "min_length": 6,
+                        "max_length": 8
+                    },
+                    "semantic_type": "status",
+                    "generator_hint": "category_generator",
+                    "confidence": 0.66
+                },
+                {
+                    "name": "FLAG",
+                    "datatype": "boolean",
+                    "order": 2,
+                    "sample_values": [
+                        "Yes",
+                        "No",
+                        "Yes"
+                    ],
+                    "description": null,
+                    "constraints": {
+                        "nullable": false,
+                        "unique": false
+                    },
+                    "semantic_type": "generic_flag",
+                    "generator_hint": "category_generator",
+                    "confidence": 0.5
+                },
+                {
+                    "name": "MARITAL_STATUS",
+                    "datatype": "string",
+                    "order": 3,
+                    "sample_values": [
+                        "Single",
+                        "Married",
+                        "Divorced"
+                    ],
+                    "description": null,
+                    "constraints": {
+                        "nullable": false,
+                        "unique": true,
+                        "min_length": 6,
+                        "max_length": 8
+                    },
+                    "semantic_type": "marital_status",
+                    "generator_hint": "category_generator",
+                    "confidence": 0.68
+                },
+                {
+                    "name": "BLOOD_GROUP",
+                    "datatype": "string",
+                    "order": 4,
+                    "sample_values": [
+                        "A+",
+                        "O+",
+                        "B-"
+                    ],
+                    "description": null,
+                    "constraints": {
+                        "nullable": false,
+                        "unique": true,
+                        "min_length": 2,
+                        "max_length": 2
+                    },
+                    "semantic_type": "blood_group",
+                    "generator_hint": "category_generator",
+                    "confidence": 0.68
+                },
+                {
+                    "name": "DEPARTMENT",
+                    "datatype": "string",
+                    "order": 5,
+                    "sample_values": [
+                        "IT",
+                        "HR",
+                        "Finance"
+                    ],
+                    "description": null,
+                    "constraints": {
+                        "nullable": false,
+                        "unique": true,
+                        "min_length": 2,
+                        "max_length": 7
+                    },
+                    "semantic_type": "department",
+                    "generator_hint": "category_generator",
+                    "confidence": 0.68
+                },
+                {
+                    "name": "PRIORITY",
+                    "datatype": "string",
+                    "order": 6,
+                    "sample_values": [
+                        "High",
+                        "Medium",
+                        "Low"
+                    ],
+                    "description": null,
+                    "constraints": {
+                        "nullable": false,
+                        "unique": true,
+                        "min_length": 3,
+                        "max_length": 6
+                    },
+                    "semantic_type": "priority",
+                    "generator_hint": "category_generator",
+                    "confidence": 0.68
+                },
+                {
+                    "name": "EMPLOYMENT_TYPE",
+                    "datatype": "string",
+                    "order": 7,
+                    "sample_values": [
+                        "Permanent",
+                        "Contract",
+                        "Intern"
+                    ],
+                    "description": null,
+                    "constraints": {
+                        "nullable": false,
+                        "unique": true,
+                        "min_length": 6,
+                        "max_length": 9
+                    },
+                    "semantic_type": "employment_type",
+                    "generator_hint": "category_generator",
+                    "confidence": 0.68
+                },
+                {
+                    "name": "PAYMENT_STATUS",
+                    "datatype": "string",
+                    "order": 8,
+                    "sample_values": [
+                        "Paid",
+                        "Pending",
+                        "Failed"
+                    ],
+                    "description": null,
+                    "constraints": {
+                        "nullable": false,
+                        "unique": true,
+                        "min_length": 4,
+                        "max_length": 7
+                    },
+                    "semantic_type": "salary",
+                    "generator_hint": "float",
+                    "confidence": 0.71
+                },
+                {
+                    "name": "PATIENT_STATUS",
+                    "datatype": "string",
+                    "order": 9,
+                    "sample_values": [
+                        "Admitted",
+                        "Discharged",
+                        "Under Treatment"
+                    ],
+                    "description": null,
+                    "constraints": {
+                        "nullable": false,
+                        "unique": true,
+                        "min_length": 8,
+                        "max_length": 15
+                    },
+                    "semantic_type": "patient_status",
+                    "generator_hint": "category_generator",
+                    "confidence": 0.68
+                },
+                {
+                    "name": "CUSTOMER_TYPE",
+                    "datatype": "string",
+                    "order": 10,
+                    "sample_values": [
+                        "Premium",
+                        "Regular",
+                        "VIP"
+                    ],
+                    "description": null,
+                    "constraints": {
+                        "nullable": false,
+                        "unique": true,
+                        "min_length": 3,
+                        "max_length": 7
+                    },
+                    "semantic_type": "customer_type",
+                    "generator_hint": "category_generator",
+                    "confidence": 0.68
+                },
+                {
+                    "name": "COUNTRY",
+                    "datatype": "string",
+                    "order": 11,
+                    "sample_values": [
+                        "India",
+                        "India",
+                        "India"
+                    ],
+                    "description": null,
+                    "constraints": {
+                        "nullable": false,
+                        "unique": false,
+                        "min_length": 5,
+                        "max_length": 5
+                    },
+                    "semantic_type": "country",
+                    "generator_hint": "category_generator",
+                    "confidence": 0.68
+                },
+                {
+                    "name": "STATE",
+                    "datatype": "string",
+                    "order": 12,
+                    "sample_values": [
+                        "Haryana",
+                        "Delhi",
+                        "Uttar Pradesh"
+                    ],
+                    "description": null,
+                    "constraints": {
+                        "nullable": false,
+                        "unique": true,
+                        "min_length": 5,
+                        "max_length": 13
+                    },
+                    "semantic_type": "state",
+                    "generator_hint": "category_generator",
+                    "confidence": 0.68
+                },
+                {
+                    "name": "CITY",
+                    "datatype": "string",
+                    "order": 13,
+                    "sample_values": [
+                        "Gurgaon",
+                        "Delhi",
+                        "Lucknow"
+                    ],
+                    "description": null,
+                    "constraints": {
+                        "nullable": false,
+                        "unique": true,
+                        "min_length": 5,
+                        "max_length": 7
+                    },
+                    "semantic_type": "city",
+                    "generator_hint": "category_generator",
+                    "confidence": 0.68
+                },
+                {
+                    "name": "EMP_ID",
+                    "datatype": "string",
+                    "order": 14,
+                    "sample_values": [
+                        "EMP000001",
+                        "EMP000002",
+                        "EMP000003"
+                    ],
+                    "description": null,
+                    "constraints": {
+                        "nullable": false,
+                        "unique": true,
+                        "min_length": 9,
+                        "max_length": 9
+                    },
+                    "semantic_type": "employee_id",
+                    "generator_hint": "pattern",
+                    "confidence": 0.81
+                },
+                {
+                    "name": "EMP_NAME",
+                    "datatype": "string",
+                    "order": 15,
+                    "sample_values": [
+                        "Rahul Sharma",
+                        "Anjali Verma",
+                        "Amit Singh"
+                    ],
+                    "description": null,
+                    "constraints": {
+                        "nullable": false,
+                        "unique": true,
+                        "min_length": 10,
+                        "max_length": 12
+                    },
+                    "semantic_type": "full_name",
+                    "generator_hint": "name",
+                    "confidence": 0.68
+                },
+                {
+                    "name": "EMAIL",
+                    "datatype": "string",
+                    "order": 16,
+                    "sample_values": [
+                        "rahul@gmail.com",
+                        "anjali@gmail.com",
+                        "amit@gmail.com"
+                    ],
+                    "description": null,
+                    "constraints": {
+                        "nullable": false,
+                        "unique": true,
+                        "min_length": 14,
+                        "max_length": 16
+                    },
+                    "semantic_type": "email",
+                    "generator_hint": "email",
+                    "confidence": 0.76
+                },
+                {
+                    "name": "PHONE",
+                    "datatype": "integer",
+                    "order": 17,
+                    "sample_values": [
+                        9876543210,
+                        9123456780,
+                        9988776655
+                    ],
+                    "description": null,
+                    "constraints": {
+                        "nullable": false,
+                        "unique": true,
+                        "min": 9123456780,
+                        "max": 9988776655
+                    },
+                    "semantic_type": "integer",
+                    "generator_hint": "int",
+                    "confidence": 0.5
+                },
+                {
+                    "name": "AGE",
+                    "datatype": "integer",
+                    "order": 18,
+                    "sample_values": [
+                        28,
+                        34,
+                        25
+                    ],
+                    "description": null,
+                    "constraints": {
+                        "nullable": false,
+                        "unique": true,
+                        "min": 25,
+                        "max": 34
+                    },
+                    "semantic_type": "integer",
+                    "generator_hint": "int",
+                    "confidence": 0.5
+                },
+                {
+                    "name": "SALARY",
+                    "datatype": "integer",
+                    "order": 19,
+                    "sample_values": [
+                        65000,
+                        72000,
+                        45000
+                    ],
+                    "description": null,
+                    "constraints": {
+                        "nullable": false,
+                        "unique": true,
+                        "min": 45000,
+                        "max": 72000
+                    },
+                    "semantic_type": "salary",
+                    "generator_hint": "float",
+                    "confidence": 0.73
+                }
+            ]
+        },
+        {
+            "sheet_name": "Expected_Mapping",
+            "is_empty": false,
+            "columns": [
+                {
+                    "name": "COLUMN_NAME",
+                    "datatype": "string",
+                    "order": 0,
+                    "sample_values": [
+                        "GENDER",
+                        "STATUS",
+                        "FLAG",
+                        "MARITAL_STATUS",
+                        "BLOOD_GROUP"
+                    ],
+                    "description": null,
+                    "constraints": {
+                        "nullable": false,
+                        "unique": true,
+                        "min_length": 3,
+                        "max_length": 14
+                    },
+                    "semantic_type": "full_name",
+                    "generator_hint": "name",
+                    "confidence": 0.64
+                },
+                {
+                    "name": "EXPECTED_TYPE",
+                    "datatype": "string",
+                    "order": 1,
+                    "sample_values": [
+                        "category",
+                        "category",
+                        "category",
+                        "category",
+                        "category"
+                    ],
+                    "description": null,
+                    "constraints": {
+                        "nullable": false,
+                        "unique": false,
+                        "min_length": 5,
+                        "max_length": 8,
+                        "categories": [
+                            "category",
+                            "pattern",
+                            "faker",
+                            "numeric"
+                        ]
+                    },
+                    "semantic_type": "generic_string",
+                    "generator_hint": "string_generator",
+                    "confidence": 0.5
+                },
+                {
+                    "name": "EXPECTED_GENERATOR",
+                    "datatype": "string",
+                    "order": 2,
+                    "sample_values": [
+                        "category_generator",
+                        "category_generator",
+                        "category_generator",
+                        "category_generator",
+                        "category_generator"
+                    ],
+                    "description": null,
+                    "constraints": {
+                        "nullable": false,
+                        "unique": false,
+                        "min_length": 13,
+                        "max_length": 18
+                    },
+                    "semantic_type": "generic_string",
+                    "generator_hint": "string_generator",
+                    "confidence": 0.5
+                },
+                {
+                    "name": "EXPECTED_VALUES",
+                    "datatype": "string",
+                    "order": 3,
+                    "sample_values": [
+                        "Male,Female,Unknown",
+                        "Active,Inactive",
+                        "Yes,No",
+                        "Single,Married,Divorced,Widowed",
+                        "A+,A-,B+,B-,AB+,AB-,O+,O-"
+                    ],
+                    "description": null,
+                    "constraints": {
+                        "nullable": false,
+                        "unique": true,
+                        "min_length": 5,
+                        "max_length": 31
+                    },
+                    "semantic_type": "generic_string",
+                    "generator_hint": "string_generator",
+                    "confidence": 0.5
+                }
+            ]
+        }
+    ],
+    "schema_id": "0dbfde9d-4f36-471d-8a5b-6874bf4ca959"
+}

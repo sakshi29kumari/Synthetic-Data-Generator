@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+pandas
+faker
+simpleeval
+pydantic
+sqlalchemy
+psycopg2-binary
+langchain-ollama
+python-dotenv
+rapidfuzz

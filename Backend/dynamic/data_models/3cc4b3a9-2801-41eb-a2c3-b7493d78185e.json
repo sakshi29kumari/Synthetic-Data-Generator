@@ -1,0 +1,46 @@
+{
+    "source_blueprint_id": "7bb5f1ba-2f4e-48f4-a7ee-26553bf2bc77",
+    "filename": "Retail_Ecommerce_DD.xlsx",
+    "entities": {
+        "Order_Items": {
+            "entity_name": "Order_Items",
+            "primary_key": "Order_Items_ID",
+            "relationships": [],
+            "estimated_count": 100,
+            "dependencies": [],
+            "distribution": {
+                "type": "Uniform",
+                "parameters": {}
+            }
+        },
+        "Stores": {
+            "entity_name": "Stores",
+            "primary_key": "Stores_ID",
+            "relationships": [],
+            "estimated_count": 100,
+            "dependencies": [],
+            "distribution": {
+                "type": "Uniform",
+                "parameters": {}
+            }
+        },
+        "Payments": {
+            "entity_name": "Payments",
+            "primary_key": "Payments_ID",
+            "relationships": [],
+            "estimated_count": 100,
+            "dependencies": [],
+            "distribution": {
+                "type": "Uniform",
+                "parameters": {}
+            }
+        }
+    },
+    "relationships": [],
+    "parent_child_mappings": {
+        "Order_Items": [],
+        "Stores": [],
+        "Payments": []
+    },
+    "model_id": "3cc4b3a9-2801-41eb-a2c3-b7493d78185e"
+}

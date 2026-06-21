@@ -1,0 +1,1783 @@
+{
+    "source_blueprint_id": "d0270231-b471-46f0-9e5b-ab42f5ffc722",
+    "filename": "Retail_Ecommerce_DD (1).xlsx",
+    "relationships": [
+        {
+            "parent": "Customers",
+            "child": "Orders",
+            "pk": "Customer_ID",
+            "fk": "Order_ID",
+            "cardinality": "1:1",
+            "confidence": 0.65
+        },
+        {
+            "parent": "Customers",
+            "child": "Orders",
+            "pk": "Customer_ID",
+            "fk": "Customer_ID",
+            "cardinality": "1:1",
+            "confidence": 0.85
+        },
+        {
+            "parent": "Customers",
+            "child": "Orders",
+            "pk": "Customer_ID",
+            "fk": "Discount_Code",
+            "cardinality": "1:1",
+            "confidence": 0.65
+        },
+        {
+            "parent": "Customers",
+            "child": "Order_Items",
+            "pk": "Customer_ID",
+            "fk": "Order_Item_ID",
+            "cardinality": "1:1",
+            "confidence": 0.65
+        },
+        {
+            "parent": "Customers",
+            "child": "Order_Items",
+            "pk": "Customer_ID",
+            "fk": "Order_ID",
+            "cardinality": "1:1",
+            "confidence": 0.65
+        },
+        {
+            "parent": "Customers",
+            "child": "Order_Items",
+            "pk": "Customer_ID",
+            "fk": "Product_ID",
+            "cardinality": "1:1",
+            "confidence": 0.65
+        },
+        {
+            "parent": "Customers",
+            "child": "Products",
+            "pk": "Customer_ID",
+            "fk": "Product_ID",
+            "cardinality": "1:1",
+            "confidence": 0.65
+        },
+        {
+            "parent": "Customers",
+            "child": "Inventory",
+            "pk": "Customer_ID",
+            "fk": "Inventory_ID",
+            "cardinality": "M:M",
+            "confidence": 0.65
+        },
+        {
+            "parent": "Customers",
+            "child": "Inventory",
+            "pk": "Customer_ID",
+            "fk": "Product_ID",
+            "cardinality": "M:M",
+            "confidence": 0.65
+        },
+        {
+            "parent": "Customers",
+            "child": "Inventory",
+            "pk": "Customer_ID",
+            "fk": "Warehouse_Code",
+            "cardinality": "M:M",
+            "confidence": 0.65
+        },
+        {
+            "parent": "Customers",
+            "child": "Payments",
+            "pk": "Customer_ID",
+            "fk": "Order_ID",
+            "cardinality": "1:1",
+            "confidence": 0.65
+        },
+        {
+            "parent": "Customers",
+            "child": "Shipping",
+            "pk": "Customer_ID",
+            "fk": "Shipping_ID",
+            "cardinality": "1:1",
+            "confidence": 0.65
+        },
+        {
+            "parent": "Customers",
+            "child": "Shipping",
+            "pk": "Customer_ID",
+            "fk": "Order_ID",
+            "cardinality": "1:1",
+            "confidence": 0.65
+        },
+        {
+            "parent": "Customers",
+            "child": "Returns",
+            "pk": "Customer_ID",
+            "fk": "Return_ID",
+            "cardinality": "1:1",
+            "confidence": 0.65
+        },
+        {
+            "parent": "Customers",
+            "child": "Returns",
+            "pk": "Customer_ID",
+            "fk": "Order_Item_ID",
+            "cardinality": "1:1",
+            "confidence": 0.65
+        },
+        {
+            "parent": "Customers",
+            "child": "Reviews",
+            "pk": "Customer_ID",
+            "fk": "Review_ID",
+            "cardinality": "M:M",
+            "confidence": 0.65
+        },
+        {
+            "parent": "Customers",
+            "child": "Reviews",
+            "pk": "Customer_ID",
+            "fk": "Customer_ID",
+            "cardinality": "M:M",
+            "confidence": 0.85
+        },
+        {
+            "parent": "Customers",
+            "child": "Reviews",
+            "pk": "Customer_ID",
+            "fk": "Product_ID",
+            "cardinality": "M:M",
+            "confidence": 0.65
+        },
+        {
+            "parent": "Customers",
+            "child": "Promotions",
+            "pk": "Customer_ID",
+            "fk": "Promotion_ID",
+            "cardinality": "1:1",
+            "confidence": 0.65
+        },
+        {
+            "parent": "Customers",
+            "child": "Promotions",
+            "pk": "Customer_ID",
+            "fk": "Discount_Code",
+            "cardinality": "1:1",
+            "confidence": 0.65
+        },
+        {
+            "parent": "Customers",
+            "child": "Stores",
+            "pk": "Customer_ID",
+            "fk": "Store_ID",
+            "cardinality": "1:1",
+            "confidence": 0.65
+        },
+        {
+            "parent": "Orders",
+            "child": "Customers",
+            "pk": "Order_ID",
+            "fk": "Customer_ID",
+            "cardinality": "1:1",
+            "confidence": 0.65
+        },
+        {
+            "parent": "Orders",
+            "child": "Order_Items",
+            "pk": "Order_ID",
+            "fk": "Order_Item_ID",
+            "cardinality": "1:1",
+            "confidence": 0.7
+        },
+        {
+            "parent": "Orders",
+            "child": "Order_Items",
+            "pk": "Order_ID",
+            "fk": "Order_ID",
+            "cardinality": "1:1",
+            "confidence": 0.85
+        },
+        {
+            "parent": "Orders",
+            "child": "Order_Items",
+            "pk": "Order_ID",
+            "fk": "Product_ID",
+            "cardinality": "1:1",
+            "confidence": 0.65
+        },
+        {
+            "parent": "Orders",
+            "child": "Products",
+            "pk": "Order_ID",
+            "fk": "Product_ID",
+            "cardinality": "1:1",
+            "confidence": 0.65
+        },
+        {
+            "parent": "Orders",
+            "child": "Inventory",
+            "pk": "Order_ID",
+            "fk": "Inventory_ID",
+            "cardinality": "M:M",
+            "confidence": 0.65
+        },
+        {
+            "parent": "Orders",
+            "child": "Inventory",
+            "pk": "Order_ID",
+            "fk": "Product_ID",
+            "cardinality": "M:M",
+            "confidence": 0.65
+        },
+        {
+            "parent": "Orders",
+            "child": "Inventory",
+            "pk": "Order_ID",
+            "fk": "Warehouse_Code",
+            "cardinality": "M:M",
+            "confidence": 0.65
+        },
+        {
+            "parent": "Orders",
+            "child": "Payments",
+            "pk": "Order_ID",
+            "fk": "Order_ID",
+            "cardinality": "1:1",
+            "confidence": 0.85
+        },
+        {
+            "parent": "Orders",
+            "child": "Shipping",
+            "pk": "Order_ID",
+            "fk": "Shipping_ID",
+            "cardinality": "1:1",
+            "confidence": 0.65
+        },
+        {
+            "parent": "Orders",
+            "child": "Shipping",
+            "pk": "Order_ID",
+            "fk": "Order_ID",
+            "cardinality": "1:1",
+            "confidence": 0.85
+        },
+        {
+            "parent": "Orders",
+            "child": "Returns",
+            "pk": "Order_ID",
+            "fk": "Return_ID",
+            "cardinality": "1:1",
+            "confidence": 0.65
+        },
+        {
+            "parent": "Orders",
+            "child": "Returns",
+            "pk": "Order_ID",
+            "fk": "Order_Item_ID",
+            "cardinality": "1:1",
+            "confidence": 0.7
+        },
+        {
+            "parent": "Orders",
+            "child": "Reviews",
+            "pk": "Order_ID",
+            "fk": "Review_ID",
+            "cardinality": "M:M",
+            "confidence": 0.65
+        },
+        {
+            "parent": "Orders",
+            "child": "Reviews",
+            "pk": "Order_ID",
+            "fk": "Customer_ID",
+            "cardinality": "M:M",
+            "confidence": 0.65
+        },
+        {
+            "parent": "Orders",
+            "child": "Reviews",
+            "pk": "Order_ID",
+            "fk": "Product_ID",
+            "cardinality": "M:M",
+            "confidence": 0.65
+        },
+        {
+            "parent": "Orders",
+            "child": "Promotions",
+            "pk": "Order_ID",
+            "fk": "Promotion_ID",
+            "cardinality": "1:1",
+            "confidence": 0.65
+        },
+        {
+            "parent": "Orders",
+            "child": "Promotions",
+            "pk": "Order_ID",
+            "fk": "Discount_Code",
+            "cardinality": "1:1",
+            "confidence": 0.65
+        },
+        {
+            "parent": "Orders",
+            "child": "Stores",
+            "pk": "Order_ID",
+            "fk": "Store_ID",
+            "cardinality": "1:1",
+            "confidence": 0.65
+        },
+        {
+            "parent": "Order_Items",
+            "child": "Customers",
+            "pk": "Order_Item_ID",
+            "fk": "Customer_ID",
+            "cardinality": "1:1",
+            "confidence": 0.65
+        },
+        {
+            "parent": "Order_Items",
+            "child": "Orders",
+            "pk": "Order_Item_ID",
+            "fk": "Order_ID",
+            "cardinality": "1:1",
+            "confidence": 0.7
+        },
+        {
+            "parent": "Order_Items",
+            "child": "Orders",
+            "pk": "Order_Item_ID",
+            "fk": "Customer_ID",
+            "cardinality": "1:1",
+            "confidence": 0.65
+        },
+        {
+            "parent": "Order_Items",
+            "child": "Orders",
+            "pk": "Order_Item_ID",
+            "fk": "Discount_Code",
+            "cardinality": "1:1",
+            "confidence": 0.65
+        },
+        {
+            "parent": "Order_Items",
+            "child": "Products",
+            "pk": "Order_Item_ID",
+            "fk": "Product_ID",
+            "cardinality": "1:1",
+            "confidence": 0.65
+        },
+        {
+            "parent": "Order_Items",
+            "child": "Inventory",
+            "pk": "Order_Item_ID",
+            "fk": "Inventory_ID",
+            "cardinality": "M:M",
+            "confidence": 0.65
+        },
+        {
+            "parent": "Order_Items",
+            "child": "Inventory",
+            "pk": "Order_Item_ID",
+            "fk": "Product_ID",
+            "cardinality": "M:M",
+            "confidence": 0.65
+        },
+        {
+            "parent": "Order_Items",
+            "child": "Inventory",
+            "pk": "Order_Item_ID",
+            "fk": "Warehouse_Code",
+            "cardinality": "M:M",
+            "confidence": 0.65
+        },
+        {
+            "parent": "Order_Items",
+            "child": "Payments",
+            "pk": "Order_Item_ID",
+            "fk": "Order_ID",
+            "cardinality": "1:1",
+            "confidence": 0.7
+        },
+        {
+            "parent": "Order_Items",
+            "child": "Shipping",
+            "pk": "Order_Item_ID",
+            "fk": "Shipping_ID",
+            "cardinality": "1:1",
+            "confidence": 0.65
+        },
+        {
+            "parent": "Order_Items",
+            "child": "Shipping",
+            "pk": "Order_Item_ID",
+            "fk": "Order_ID",
+            "cardinality": "1:1",
+            "confidence": 0.7
+        },
+        {
+            "parent": "Order_Items",
+            "child": "Returns",
+            "pk": "Order_Item_ID",
+            "fk": "Return_ID",
+            "cardinality": "1:1",
+            "confidence": 0.65
+        },
+        {
+            "parent": "Order_Items",
+            "child": "Returns",
+            "pk": "Order_Item_ID",
+            "fk": "Order_Item_ID",
+            "cardinality": "1:1",
+            "confidence": 0.85
+        },
+        {
+            "parent": "Order_Items",
+            "child": "Reviews",
+            "pk": "Order_Item_ID",
+            "fk": "Review_ID",
+            "cardinality": "M:M",
+            "confidence": 0.65
+        },
+        {
+            "parent": "Order_Items",
+            "child": "Reviews",
+            "pk": "Order_Item_ID",
+            "fk": "Customer_ID",
+            "cardinality": "M:M",
+            "confidence": 0.65
+        },
+        {
+            "parent": "Order_Items",
+            "child": "Reviews",
+            "pk": "Order_Item_ID",
+            "fk": "Product_ID",
+            "cardinality": "M:M",
+            "confidence": 0.65
+        },
+        {
+            "parent": "Order_Items",
+            "child": "Promotions",
+            "pk": "Order_Item_ID",
+            "fk": "Promotion_ID",
+            "cardinality": "1:1",
+            "confidence": 0.65
+        },
+        {
+            "parent": "Order_Items",
+            "child": "Promotions",
+            "pk": "Order_Item_ID",
+            "fk": "Discount_Code",
+            "cardinality": "1:1",
+            "confidence": 0.65
+        },
+        {
+            "parent": "Order_Items",
+            "child": "Stores",
+            "pk": "Order_Item_ID",
+            "fk": "Store_ID",
+            "cardinality": "1:1",
+            "confidence": 0.65
+        },
+        {
+            "parent": "Products",
+            "child": "Customers",
+            "pk": "Product_ID",
+            "fk": "Customer_ID",
+            "cardinality": "1:1",
+            "confidence": 0.65
+        },
+        {
+            "parent": "Products",
+            "child": "Orders",
+            "pk": "Product_ID",
+            "fk": "Order_ID",
+            "cardinality": "1:1",
+            "confidence": 0.65
+        },
+        {
+            "parent": "Products",
+            "child": "Orders",
+            "pk": "Product_ID",
+            "fk": "Customer_ID",
+            "cardinality": "1:1",
+            "confidence": 0.65
+        },
+        {
+            "parent": "Products",
+            "child": "Orders",
+            "pk": "Product_ID",
+            "fk": "Discount_Code",
+            "cardinality": "1:1",
+            "confidence": 0.65
+        },
+        {
+            "parent": "Products",
+            "child": "Order_Items",
+            "pk": "Product_ID",
+            "fk": "Order_Item_ID",
+            "cardinality": "1:1",
+            "confidence": 0.65
+        },
+        {
+            "parent": "Products",
+            "child": "Order_Items",
+            "pk": "Product_ID",
+            "fk": "Order_ID",
+            "cardinality": "1:1",
+            "confidence": 0.65
+        },
+        {
+            "parent": "Products",
+            "child": "Order_Items",
+            "pk": "Product_ID",
+            "fk": "Product_ID",
+            "cardinality": "1:1",
+            "confidence": 0.85
+        },
+        {
+            "parent": "Products",
+            "child": "Inventory",
+            "pk": "Product_ID",
+            "fk": "Inventory_ID",
+            "cardinality": "M:M",
+            "confidence": 0.65
+        },
+        {
+            "parent": "Products",
+            "child": "Inventory",
+            "pk": "Product_ID",
+            "fk": "Product_ID",
+            "cardinality": "M:M",
+            "confidence": 0.85
+        },
+        {
+            "parent": "Products",
+            "child": "Inventory",
+            "pk": "Product_ID",
+            "fk": "Warehouse_Code",
+            "cardinality": "M:M",
+            "confidence": 0.65
+        },
+        {
+            "parent": "Products",
+            "child": "Payments",
+            "pk": "Product_ID",
+            "fk": "Order_ID",
+            "cardinality": "1:1",
+            "confidence": 0.65
+        },
+        {
+            "parent": "Products",
+            "child": "Shipping",
+            "pk": "Product_ID",
+            "fk": "Shipping_ID",
+            "cardinality": "1:1",
+            "confidence": 0.65
+        },
+        {
+            "parent": "Products",
+            "child": "Shipping",
+            "pk": "Product_ID",
+            "fk": "Order_ID",
+            "cardinality": "1:1",
+            "confidence": 0.65
+        },
+        {
+            "parent": "Products",
+            "child": "Returns",
+            "pk": "Product_ID",
+            "fk": "Return_ID",
+            "cardinality": "1:1",
+            "confidence": 0.65
+        },
+        {
+            "parent": "Products",
+            "child": "Returns",
+            "pk": "Product_ID",
+            "fk": "Order_Item_ID",
+            "cardinality": "1:1",
+            "confidence": 0.65
+        },
+        {
+            "parent": "Products",
+            "child": "Reviews",
+            "pk": "Product_ID",
+            "fk": "Review_ID",
+            "cardinality": "M:M",
+            "confidence": 0.65
+        },
+        {
+            "parent": "Products",
+            "child": "Reviews",
+            "pk": "Product_ID",
+            "fk": "Customer_ID",
+            "cardinality": "M:M",
+            "confidence": 0.65
+        },
+        {
+            "parent": "Products",
+            "child": "Reviews",
+            "pk": "Product_ID",
+            "fk": "Product_ID",
+            "cardinality": "M:M",
+            "confidence": 0.85
+        },
+        {
+            "parent": "Products",
+            "child": "Promotions",
+            "pk": "Product_ID",
+            "fk": "Promotion_ID",
+            "cardinality": "1:1",
+            "confidence": 0.65
+        },
+        {
+            "parent": "Products",
+            "child": "Promotions",
+            "pk": "Product_ID",
+            "fk": "Discount_Code",
+            "cardinality": "1:1",
+            "confidence": 0.65
+        },
+        {
+            "parent": "Products",
+            "child": "Stores",
+            "pk": "Product_ID",
+            "fk": "Store_ID",
+            "cardinality": "1:1",
+            "confidence": 0.65
+        },
+        {
+            "parent": "Inventory",
+            "child": "Customers",
+            "pk": "Inventory_ID",
+            "fk": "Customer_ID",
+            "cardinality": "1:1",
+            "confidence": 0.65
+        },
+        {
+            "parent": "Inventory",
+            "child": "Orders",
+            "pk": "Inventory_ID",
+            "fk": "Order_ID",
+            "cardinality": "1:1",
+            "confidence": 0.65
+        },
+        {
+            "parent": "Inventory",
+            "child": "Orders",
+            "pk": "Inventory_ID",
+            "fk": "Customer_ID",
+            "cardinality": "1:1",
+            "confidence": 0.65
+        },
+        {
+            "parent": "Inventory",
+            "child": "Orders",
+            "pk": "Inventory_ID",
+            "fk": "Discount_Code",
+            "cardinality": "1:1",
+            "confidence": 0.65
+        },
+        {
+            "parent": "Inventory",
+            "child": "Order_Items",
+            "pk": "Inventory_ID",
+            "fk": "Order_Item_ID",
+            "cardinality": "1:1",
+            "confidence": 0.65
+        },
+        {
+            "parent": "Inventory",
+            "child": "Order_Items",
+            "pk": "Inventory_ID",
+            "fk": "Order_ID",
+            "cardinality": "1:1",
+            "confidence": 0.65
+        },
+        {
+            "parent": "Inventory",
+            "child": "Order_Items",
+            "pk": "Inventory_ID",
+            "fk": "Product_ID",
+            "cardinality": "1:1",
+            "confidence": 0.65
+        },
+        {
+            "parent": "Inventory",
+            "child": "Products",
+            "pk": "Inventory_ID",
+            "fk": "Product_ID",
+            "cardinality": "1:1",
+            "confidence": 0.65
+        },
+        {
+            "parent": "Inventory",
+            "child": "Payments",
+            "pk": "Inventory_ID",
+            "fk": "Order_ID",
+            "cardinality": "1:1",
+            "confidence": 0.65
+        },
+        {
+            "parent": "Inventory",
+            "child": "Shipping",
+            "pk": "Inventory_ID",
+            "fk": "Shipping_ID",
+            "cardinality": "1:1",
+            "confidence": 0.65
+        },
+        {
+            "parent": "Inventory",
+            "child": "Shipping",
+            "pk": "Inventory_ID",
+            "fk": "Order_ID",
+            "cardinality": "1:1",
+            "confidence": 0.65
+        },
+        {
+            "parent": "Inventory",
+            "child": "Returns",
+            "pk": "Inventory_ID",
+            "fk": "Return_ID",
+            "cardinality": "1:1",
+            "confidence": 0.65
+        },
+        {
+            "parent": "Inventory",
+            "child": "Returns",
+            "pk": "Inventory_ID",
+            "fk": "Order_Item_ID",
+            "cardinality": "1:1",
+            "confidence": 0.65
+        },
+        {
+            "parent": "Inventory",
+            "child": "Reviews",
+            "pk": "Inventory_ID",
+            "fk": "Review_ID",
+            "cardinality": "M:M",
+            "confidence": 0.65
+        },
+        {
+            "parent": "Inventory",
+            "child": "Reviews",
+            "pk": "Inventory_ID",
+            "fk": "Customer_ID",
+            "cardinality": "M:M",
+            "confidence": 0.65
+        },
+        {
+            "parent": "Inventory",
+            "child": "Reviews",
+            "pk": "Inventory_ID",
+            "fk": "Product_ID",
+            "cardinality": "M:M",
+            "confidence": 0.65
+        },
+        {
+            "parent": "Inventory",
+            "child": "Promotions",
+            "pk": "Inventory_ID",
+            "fk": "Promotion_ID",
+            "cardinality": "1:1",
+            "confidence": 0.65
+        },
+        {
+            "parent": "Inventory",
+            "child": "Promotions",
+            "pk": "Inventory_ID",
+            "fk": "Discount_Code",
+            "cardinality": "1:1",
+            "confidence": 0.65
+        },
+        {
+            "parent": "Inventory",
+            "child": "Stores",
+            "pk": "Inventory_ID",
+            "fk": "Store_ID",
+            "cardinality": "1:1",
+            "confidence": 0.65
+        },
+        {
+            "parent": "Payments",
+            "child": "Customers",
+            "pk": "Order_ID",
+            "fk": "Customer_ID",
+            "cardinality": "1:1",
+            "confidence": 0.65
+        },
+        {
+            "parent": "Payments",
+            "child": "Orders",
+            "pk": "Order_ID",
+            "fk": "Order_ID",
+            "cardinality": "1:1",
+            "confidence": 0.85
+        },
+        {
+            "parent": "Payments",
+            "child": "Orders",
+            "pk": "Order_ID",
+            "fk": "Customer_ID",
+            "cardinality": "1:1",
+            "confidence": 0.65
+        },
+        {
+            "parent": "Payments",
+            "child": "Orders",
+            "pk": "Order_ID",
+            "fk": "Discount_Code",
+            "cardinality": "1:1",
+            "confidence": 0.65
+        },
+        {
+            "parent": "Payments",
+            "child": "Order_Items",
+            "pk": "Order_ID",
+            "fk": "Order_Item_ID",
+            "cardinality": "1:1",
+            "confidence": 0.65
+        },
+        {
+            "parent": "Payments",
+            "child": "Order_Items",
+            "pk": "Order_ID",
+            "fk": "Order_ID",
+            "cardinality": "1:1",
+            "confidence": 0.85
+        },
+        {
+            "parent": "Payments",
+            "child": "Order_Items",
+            "pk": "Order_ID",
+            "fk": "Product_ID",
+            "cardinality": "1:1",
+            "confidence": 0.65
+        },
+        {
+            "parent": "Payments",
+            "child": "Products",
+            "pk": "Order_ID",
+            "fk": "Product_ID",
+            "cardinality": "1:1",
+            "confidence": 0.65
+        },
+        {
+            "parent": "Payments",
+            "child": "Inventory",
+            "pk": "Order_ID",
+            "fk": "Inventory_ID",
+            "cardinality": "M:M",
+            "confidence": 0.65
+        },
+        {
+            "parent": "Payments",
+            "child": "Inventory",
+            "pk": "Order_ID",
+            "fk": "Product_ID",
+            "cardinality": "M:M",
+            "confidence": 0.65
+        },
+        {
+            "parent": "Payments",
+            "child": "Inventory",
+            "pk": "Order_ID",
+            "fk": "Warehouse_Code",
+            "cardinality": "M:M",
+            "confidence": 0.65
+        },
+        {
+            "parent": "Payments",
+            "child": "Shipping",
+            "pk": "Order_ID",
+            "fk": "Shipping_ID",
+            "cardinality": "1:1",
+            "confidence": 0.65
+        },
+        {
+            "parent": "Payments",
+            "child": "Shipping",
+            "pk": "Order_ID",
+            "fk": "Order_ID",
+            "cardinality": "1:1",
+            "confidence": 0.85
+        },
+        {
+            "parent": "Payments",
+            "child": "Returns",
+            "pk": "Order_ID",
+            "fk": "Return_ID",
+            "cardinality": "1:1",
+            "confidence": 0.65
+        },
+        {
+            "parent": "Payments",
+            "child": "Returns",
+            "pk": "Order_ID",
+            "fk": "Order_Item_ID",
+            "cardinality": "1:1",
+            "confidence": 0.65
+        },
+        {
+            "parent": "Payments",
+            "child": "Reviews",
+            "pk": "Order_ID",
+            "fk": "Review_ID",
+            "cardinality": "M:M",
+            "confidence": 0.65
+        },
+        {
+            "parent": "Payments",
+            "child": "Reviews",
+            "pk": "Order_ID",
+            "fk": "Customer_ID",
+            "cardinality": "M:M",
+            "confidence": 0.65
+        },
+        {
+            "parent": "Payments",
+            "child": "Reviews",
+            "pk": "Order_ID",
+            "fk": "Product_ID",
+            "cardinality": "M:M",
+            "confidence": 0.65
+        },
+        {
+            "parent": "Payments",
+            "child": "Promotions",
+            "pk": "Order_ID",
+            "fk": "Promotion_ID",
+            "cardinality": "1:1",
+            "confidence": 0.65
+        },
+        {
+            "parent": "Payments",
+            "child": "Promotions",
+            "pk": "Order_ID",
+            "fk": "Discount_Code",
+            "cardinality": "1:1",
+            "confidence": 0.65
+        },
+        {
+            "parent": "Payments",
+            "child": "Stores",
+            "pk": "Order_ID",
+            "fk": "Store_ID",
+            "cardinality": "1:1",
+            "confidence": 0.65
+        },
+        {
+            "parent": "Shipping",
+            "child": "Customers",
+            "pk": "Shipping_ID",
+            "fk": "Customer_ID",
+            "cardinality": "1:1",
+            "confidence": 0.65
+        },
+        {
+            "parent": "Shipping",
+            "child": "Orders",
+            "pk": "Shipping_ID",
+            "fk": "Order_ID",
+            "cardinality": "1:1",
+            "confidence": 0.65
+        },
+        {
+            "parent": "Shipping",
+            "child": "Orders",
+            "pk": "Shipping_ID",
+            "fk": "Customer_ID",
+            "cardinality": "1:1",
+            "confidence": 0.65
+        },
+        {
+            "parent": "Shipping",
+            "child": "Orders",
+            "pk": "Shipping_ID",
+            "fk": "Discount_Code",
+            "cardinality": "1:1",
+            "confidence": 0.65
+        },
+        {
+            "parent": "Shipping",
+            "child": "Order_Items",
+            "pk": "Shipping_ID",
+            "fk": "Order_Item_ID",
+            "cardinality": "1:1",
+            "confidence": 0.65
+        },
+        {
+            "parent": "Shipping",
+            "child": "Order_Items",
+            "pk": "Shipping_ID",
+            "fk": "Order_ID",
+            "cardinality": "1:1",
+            "confidence": 0.65
+        },
+        {
+            "parent": "Shipping",
+            "child": "Order_Items",
+            "pk": "Shipping_ID",
+            "fk": "Product_ID",
+            "cardinality": "1:1",
+            "confidence": 0.65
+        },
+        {
+            "parent": "Shipping",
+            "child": "Products",
+            "pk": "Shipping_ID",
+            "fk": "Product_ID",
+            "cardinality": "1:1",
+            "confidence": 0.65
+        },
+        {
+            "parent": "Shipping",
+            "child": "Inventory",
+            "pk": "Shipping_ID",
+            "fk": "Inventory_ID",
+            "cardinality": "M:M",
+            "confidence": 0.65
+        },
+        {
+            "parent": "Shipping",
+            "child": "Inventory",
+            "pk": "Shipping_ID",
+            "fk": "Product_ID",
+            "cardinality": "M:M",
+            "confidence": 0.65
+        },
+        {
+            "parent": "Shipping",
+            "child": "Inventory",
+            "pk": "Shipping_ID",
+            "fk": "Warehouse_Code",
+            "cardinality": "M:M",
+            "confidence": 0.65
+        },
+        {
+            "parent": "Shipping",
+            "child": "Payments",
+            "pk": "Shipping_ID",
+            "fk": "Order_ID",
+            "cardinality": "1:1",
+            "confidence": 0.65
+        },
+        {
+            "parent": "Shipping",
+            "child": "Returns",
+            "pk": "Shipping_ID",
+            "fk": "Return_ID",
+            "cardinality": "1:1",
+            "confidence": 0.65
+        },
+        {
+            "parent": "Shipping",
+            "child": "Returns",
+            "pk": "Shipping_ID",
+            "fk": "Order_Item_ID",
+            "cardinality": "1:1",
+            "confidence": 0.65
+        },
+        {
+            "parent": "Shipping",
+            "child": "Reviews",
+            "pk": "Shipping_ID",
+            "fk": "Review_ID",
+            "cardinality": "M:M",
+            "confidence": 0.65
+        },
+        {
+            "parent": "Shipping",
+            "child": "Reviews",
+            "pk": "Shipping_ID",
+            "fk": "Customer_ID",
+            "cardinality": "M:M",
+            "confidence": 0.65
+        },
+        {
+            "parent": "Shipping",
+            "child": "Reviews",
+            "pk": "Shipping_ID",
+            "fk": "Product_ID",
+            "cardinality": "M:M",
+            "confidence": 0.65
+        },
+        {
+            "parent": "Shipping",
+            "child": "Promotions",
+            "pk": "Shipping_ID",
+            "fk": "Promotion_ID",
+            "cardinality": "1:1",
+            "confidence": 0.65
+        },
+        {
+            "parent": "Shipping",
+            "child": "Promotions",
+            "pk": "Shipping_ID",
+            "fk": "Discount_Code",
+            "cardinality": "1:1",
+            "confidence": 0.65
+        },
+        {
+            "parent": "Shipping",
+            "child": "Stores",
+            "pk": "Shipping_ID",
+            "fk": "Store_ID",
+            "cardinality": "1:1",
+            "confidence": 0.65
+        },
+        {
+            "parent": "Returns",
+            "child": "Customers",
+            "pk": "Return_ID",
+            "fk": "Customer_ID",
+            "cardinality": "1:1",
+            "confidence": 0.65
+        },
+        {
+            "parent": "Returns",
+            "child": "Orders",
+            "pk": "Return_ID",
+            "fk": "Order_ID",
+            "cardinality": "1:1",
+            "confidence": 0.65
+        },
+        {
+            "parent": "Returns",
+            "child": "Orders",
+            "pk": "Return_ID",
+            "fk": "Customer_ID",
+            "cardinality": "1:1",
+            "confidence": 0.65
+        },
+        {
+            "parent": "Returns",
+            "child": "Orders",
+            "pk": "Return_ID",
+            "fk": "Discount_Code",
+            "cardinality": "1:1",
+            "confidence": 0.65
+        },
+        {
+            "parent": "Returns",
+            "child": "Order_Items",
+            "pk": "Return_ID",
+            "fk": "Order_Item_ID",
+            "cardinality": "1:1",
+            "confidence": 0.65
+        },
+        {
+            "parent": "Returns",
+            "child": "Order_Items",
+            "pk": "Return_ID",
+            "fk": "Order_ID",
+            "cardinality": "1:1",
+            "confidence": 0.65
+        },
+        {
+            "parent": "Returns",
+            "child": "Order_Items",
+            "pk": "Return_ID",
+            "fk": "Product_ID",
+            "cardinality": "1:1",
+            "confidence": 0.65
+        },
+        {
+            "parent": "Returns",
+            "child": "Products",
+            "pk": "Return_ID",
+            "fk": "Product_ID",
+            "cardinality": "1:1",
+            "confidence": 0.65
+        },
+        {
+            "parent": "Returns",
+            "child": "Inventory",
+            "pk": "Return_ID",
+            "fk": "Inventory_ID",
+            "cardinality": "M:M",
+            "confidence": 0.65
+        },
+        {
+            "parent": "Returns",
+            "child": "Inventory",
+            "pk": "Return_ID",
+            "fk": "Product_ID",
+            "cardinality": "M:M",
+            "confidence": 0.65
+        },
+        {
+            "parent": "Returns",
+            "child": "Inventory",
+            "pk": "Return_ID",
+            "fk": "Warehouse_Code",
+            "cardinality": "M:M",
+            "confidence": 0.65
+        },
+        {
+            "parent": "Returns",
+            "child": "Payments",
+            "pk": "Return_ID",
+            "fk": "Order_ID",
+            "cardinality": "1:1",
+            "confidence": 0.65
+        },
+        {
+            "parent": "Returns",
+            "child": "Shipping",
+            "pk": "Return_ID",
+            "fk": "Shipping_ID",
+            "cardinality": "1:1",
+            "confidence": 0.65
+        },
+        {
+            "parent": "Returns",
+            "child": "Shipping",
+            "pk": "Return_ID",
+            "fk": "Order_ID",
+            "cardinality": "1:1",
+            "confidence": 0.65
+        },
+        {
+            "parent": "Returns",
+            "child": "Reviews",
+            "pk": "Return_ID",
+            "fk": "Review_ID",
+            "cardinality": "M:M",
+            "confidence": 0.65
+        },
+        {
+            "parent": "Returns",
+            "child": "Reviews",
+            "pk": "Return_ID",
+            "fk": "Customer_ID",
+            "cardinality": "M:M",
+            "confidence": 0.65
+        },
+        {
+            "parent": "Returns",
+            "child": "Reviews",
+            "pk": "Return_ID",
+            "fk": "Product_ID",
+            "cardinality": "M:M",
+            "confidence": 0.65
+        },
+        {
+            "parent": "Returns",
+            "child": "Promotions",
+            "pk": "Return_ID",
+            "fk": "Promotion_ID",
+            "cardinality": "1:1",
+            "confidence": 0.65
+        },
+        {
+            "parent": "Returns",
+            "child": "Promotions",
+            "pk": "Return_ID",
+            "fk": "Discount_Code",
+            "cardinality": "1:1",
+            "confidence": 0.65
+        },
+        {
+            "parent": "Returns",
+            "child": "Stores",
+            "pk": "Return_ID",
+            "fk": "Store_ID",
+            "cardinality": "1:1",
+            "confidence": 0.65
+        },
+        {
+            "parent": "Reviews",
+            "child": "Customers",
+            "pk": "Review_ID",
+            "fk": "Customer_ID",
+            "cardinality": "1:1",
+            "confidence": 0.65
+        },
+        {
+            "parent": "Reviews",
+            "child": "Orders",
+            "pk": "Review_ID",
+            "fk": "Order_ID",
+            "cardinality": "1:1",
+            "confidence": 0.65
+        },
+        {
+            "parent": "Reviews",
+            "child": "Orders",
+            "pk": "Review_ID",
+            "fk": "Customer_ID",
+            "cardinality": "1:1",
+            "confidence": 0.65
+        },
+        {
+            "parent": "Reviews",
+            "child": "Orders",
+            "pk": "Review_ID",
+            "fk": "Discount_Code",
+            "cardinality": "1:1",
+            "confidence": 0.65
+        },
+        {
+            "parent": "Reviews",
+            "child": "Order_Items",
+            "pk": "Review_ID",
+            "fk": "Order_Item_ID",
+            "cardinality": "1:1",
+            "confidence": 0.65
+        },
+        {
+            "parent": "Reviews",
+            "child": "Order_Items",
+            "pk": "Review_ID",
+            "fk": "Order_ID",
+            "cardinality": "1:1",
+            "confidence": 0.65
+        },
+        {
+            "parent": "Reviews",
+            "child": "Order_Items",
+            "pk": "Review_ID",
+            "fk": "Product_ID",
+            "cardinality": "1:1",
+            "confidence": 0.65
+        },
+        {
+            "parent": "Reviews",
+            "child": "Products",
+            "pk": "Review_ID",
+            "fk": "Product_ID",
+            "cardinality": "1:1",
+            "confidence": 0.65
+        },
+        {
+            "parent": "Reviews",
+            "child": "Inventory",
+            "pk": "Review_ID",
+            "fk": "Inventory_ID",
+            "cardinality": "M:M",
+            "confidence": 0.65
+        },
+        {
+            "parent": "Reviews",
+            "child": "Inventory",
+            "pk": "Review_ID",
+            "fk": "Product_ID",
+            "cardinality": "M:M",
+            "confidence": 0.65
+        },
+        {
+            "parent": "Reviews",
+            "child": "Inventory",
+            "pk": "Review_ID",
+            "fk": "Warehouse_Code",
+            "cardinality": "M:M",
+            "confidence": 0.65
+        },
+        {
+            "parent": "Reviews",
+            "child": "Payments",
+            "pk": "Review_ID",
+            "fk": "Order_ID",
+            "cardinality": "1:1",
+            "confidence": 0.65
+        },
+        {
+            "parent": "Reviews",
+            "child": "Shipping",
+            "pk": "Review_ID",
+            "fk": "Shipping_ID",
+            "cardinality": "1:1",
+            "confidence": 0.65
+        },
+        {
+            "parent": "Reviews",
+            "child": "Shipping",
+            "pk": "Review_ID",
+            "fk": "Order_ID",
+            "cardinality": "1:1",
+            "confidence": 0.65
+        },
+        {
+            "parent": "Reviews",
+            "child": "Returns",
+            "pk": "Review_ID",
+            "fk": "Return_ID",
+            "cardinality": "1:1",
+            "confidence": 0.65
+        },
+        {
+            "parent": "Reviews",
+            "child": "Returns",
+            "pk": "Review_ID",
+            "fk": "Order_Item_ID",
+            "cardinality": "1:1",
+            "confidence": 0.65
+        },
+        {
+            "parent": "Reviews",
+            "child": "Promotions",
+            "pk": "Review_ID",
+            "fk": "Promotion_ID",
+            "cardinality": "1:1",
+            "confidence": 0.65
+        },
+        {
+            "parent": "Reviews",
+            "child": "Promotions",
+            "pk": "Review_ID",
+            "fk": "Discount_Code",
+            "cardinality": "1:1",
+            "confidence": 0.65
+        },
+        {
+            "parent": "Reviews",
+            "child": "Stores",
+            "pk": "Review_ID",
+            "fk": "Store_ID",
+            "cardinality": "1:1",
+            "confidence": 0.65
+        },
+        {
+            "parent": "Promotions",
+            "child": "Customers",
+            "pk": "Promotion_ID",
+            "fk": "Customer_ID",
+            "cardinality": "1:1",
+            "confidence": 0.65
+        },
+        {
+            "parent": "Promotions",
+            "child": "Orders",
+            "pk": "Promotion_ID",
+            "fk": "Order_ID",
+            "cardinality": "1:1",
+            "confidence": 0.65
+        },
+        {
+            "parent": "Promotions",
+            "child": "Orders",
+            "pk": "Promotion_ID",
+            "fk": "Customer_ID",
+            "cardinality": "1:1",
+            "confidence": 0.65
+        },
+        {
+            "parent": "Promotions",
+            "child": "Orders",
+            "pk": "Promotion_ID",
+            "fk": "Discount_Code",
+            "cardinality": "1:1",
+            "confidence": 0.65
+        },
+        {
+            "parent": "Promotions",
+            "child": "Order_Items",
+            "pk": "Promotion_ID",
+            "fk": "Order_Item_ID",
+            "cardinality": "1:1",
+            "confidence": 0.65
+        },
+        {
+            "parent": "Promotions",
+            "child": "Order_Items",
+            "pk": "Promotion_ID",
+            "fk": "Order_ID",
+            "cardinality": "1:1",
+            "confidence": 0.65
+        },
+        {
+            "parent": "Promotions",
+            "child": "Order_Items",
+            "pk": "Promotion_ID",
+            "fk": "Product_ID",
+            "cardinality": "1:1",
+            "confidence": 0.65
+        },
+        {
+            "parent": "Promotions",
+            "child": "Products",
+            "pk": "Promotion_ID",
+            "fk": "Product_ID",
+            "cardinality": "1:1",
+            "confidence": 0.65
+        },
+        {
+            "parent": "Promotions",
+            "child": "Inventory",
+            "pk": "Promotion_ID",
+            "fk": "Inventory_ID",
+            "cardinality": "M:M",
+            "confidence": 0.65
+        },
+        {
+            "parent": "Promotions",
+            "child": "Inventory",
+            "pk": "Promotion_ID",
+            "fk": "Product_ID",
+            "cardinality": "M:M",
+            "confidence": 0.65
+        },
+        {
+            "parent": "Promotions",
+            "child": "Inventory",
+            "pk": "Promotion_ID",
+            "fk": "Warehouse_Code",
+            "cardinality": "M:M",
+            "confidence": 0.65
+        },
+        {
+            "parent": "Promotions",
+            "child": "Payments",
+            "pk": "Promotion_ID",
+            "fk": "Order_ID",
+            "cardinality": "1:1",
+            "confidence": 0.65
+        },
+        {
+            "parent": "Promotions",
+            "child": "Shipping",
+            "pk": "Promotion_ID",
+            "fk": "Shipping_ID",
+            "cardinality": "1:1",
+            "confidence": 0.65
+        },
+        {
+            "parent": "Promotions",
+            "child": "Shipping",
+            "pk": "Promotion_ID",
+            "fk": "Order_ID",
+            "cardinality": "1:1",
+            "confidence": 0.65
+        },
+        {
+            "parent": "Promotions",
+            "child": "Returns",
+            "pk": "Promotion_ID",
+            "fk": "Return_ID",
+            "cardinality": "1:1",
+            "confidence": 0.65
+        },
+        {
+            "parent": "Promotions",
+            "child": "Returns",
+            "pk": "Promotion_ID",
+            "fk": "Order_Item_ID",
+            "cardinality": "1:1",
+            "confidence": 0.65
+        },
+        {
+            "parent": "Promotions",
+            "child": "Reviews",
+            "pk": "Promotion_ID",
+            "fk": "Review_ID",
+            "cardinality": "M:M",
+            "confidence": 0.65
+        },
+        {
+            "parent": "Promotions",
+            "child": "Reviews",
+            "pk": "Promotion_ID",
+            "fk": "Customer_ID",
+            "cardinality": "M:M",
+            "confidence": 0.65
+        },
+        {
+            "parent": "Promotions",
+            "child": "Reviews",
+            "pk": "Promotion_ID",
+            "fk": "Product_ID",
+            "cardinality": "M:M",
+            "confidence": 0.65
+        },
+        {
+            "parent": "Promotions",
+            "child": "Stores",
+            "pk": "Promotion_ID",
+            "fk": "Store_ID",
+            "cardinality": "1:1",
+            "confidence": 0.65
+        },
+        {
+            "parent": "Stores",
+            "child": "Customers",
+            "pk": "Store_ID",
+            "fk": "Customer_ID",
+            "cardinality": "1:1",
+            "confidence": 0.65
+        },
+        {
+            "parent": "Stores",
+            "child": "Orders",
+            "pk": "Store_ID",
+            "fk": "Order_ID",
+            "cardinality": "1:1",
+            "confidence": 0.65
+        },
+        {
+            "parent": "Stores",
+            "child": "Orders",
+            "pk": "Store_ID",
+            "fk": "Customer_ID",
+            "cardinality": "1:1",
+            "confidence": 0.65
+        },
+        {
+            "parent": "Stores",
+            "child": "Orders",
+            "pk": "Store_ID",
+            "fk": "Discount_Code",
+            "cardinality": "1:1",
+            "confidence": 0.65
+        },
+        {
+            "parent": "Stores",
+            "child": "Order_Items",
+            "pk": "Store_ID",
+            "fk": "Order_Item_ID",
+            "cardinality": "1:1",
+            "confidence": 0.65
+        },
+        {
+            "parent": "Stores",
+            "child": "Order_Items",
+            "pk": "Store_ID",
+            "fk": "Order_ID",
+            "cardinality": "1:1",
+            "confidence": 0.65
+        },
+        {
+            "parent": "Stores",
+            "child": "Order_Items",
+            "pk": "Store_ID",
+            "fk": "Product_ID",
+            "cardinality": "1:1",
+            "confidence": 0.65
+        },
+        {
+            "parent": "Stores",
+            "child": "Products",
+            "pk": "Store_ID",
+            "fk": "Product_ID",
+            "cardinality": "1:1",
+            "confidence": 0.65
+        },
+        {
+            "parent": "Stores",
+            "child": "Inventory",
+            "pk": "Store_ID",
+            "fk": "Inventory_ID",
+            "cardinality": "M:M",
+            "confidence": 0.65
+        },
+        {
+            "parent": "Stores",
+            "child": "Inventory",
+            "pk": "Store_ID",
+            "fk": "Product_ID",
+            "cardinality": "M:M",
+            "confidence": 0.65
+        },
+        {
+            "parent": "Stores",
+            "child": "Inventory",
+            "pk": "Store_ID",
+            "fk": "Warehouse_Code",
+            "cardinality": "M:M",
+            "confidence": 0.65
+        },
+        {
+            "parent": "Stores",
+            "child": "Payments",
+            "pk": "Store_ID",
+            "fk": "Order_ID",
+            "cardinality": "1:1",
+            "confidence": 0.65
+        },
+        {
+            "parent": "Stores",
+            "child": "Shipping",
+            "pk": "Store_ID",
+            "fk": "Shipping_ID",
+            "cardinality": "1:1",
+            "confidence": 0.65
+        },
+        {
+            "parent": "Stores",
+            "child": "Shipping",
+            "pk": "Store_ID",
+            "fk": "Order_ID",
+            "cardinality": "1:1",
+            "confidence": 0.65
+        },
+        {
+            "parent": "Stores",
+            "child": "Returns",
+            "pk": "Store_ID",
+            "fk": "Return_ID",
+            "cardinality": "1:1",
+            "confidence": 0.65
+        },
+        {
+            "parent": "Stores",
+            "child": "Returns",
+            "pk": "Store_ID",
+            "fk": "Order_Item_ID",
+            "cardinality": "1:1",
+            "confidence": 0.65
+        },
+        {
+            "parent": "Stores",
+            "child": "Reviews",
+            "pk": "Store_ID",
+            "fk": "Review_ID",
+            "cardinality": "M:M",
+            "confidence": 0.65
+        },
+        {
+            "parent": "Stores",
+            "child": "Reviews",
+            "pk": "Store_ID",
+            "fk": "Customer_ID",
+            "cardinality": "M:M",
+            "confidence": 0.65
+        },
+        {
+            "parent": "Stores",
+            "child": "Reviews",
+            "pk": "Store_ID",
+            "fk": "Product_ID",
+            "cardinality": "M:M",
+            "confidence": 0.65
+        },
+        {
+            "parent": "Stores",
+            "child": "Promotions",
+            "pk": "Store_ID",
+            "fk": "Promotion_ID",
+            "cardinality": "1:1",
+            "confidence": 0.65
+        },
+        {
+            "parent": "Stores",
+            "child": "Promotions",
+            "pk": "Store_ID",
+            "fk": "Discount_Code",
+            "cardinality": "1:1",
+            "confidence": 0.65
+        },
+        {
+            "parent": "Suppliers",
+            "child": "Products",
+            "pk": "Supplier_ID",
+            "fk": "Supplier_ID",
+            "cardinality": "1:M",
+            "confidence": 0.68
+        },
+        {
+            "parent": "Suppliers",
+            "child": "Shipping",
+            "pk": "Supplier_ID",
+            "fk": "Carrier_Name",
+            "cardinality": "1:M",
+            "confidence": 0.52
+        }
+    ],
+    "graph_id": "fb82f2d1-ad68-4f9d-8182-13b5271980d4"
+}

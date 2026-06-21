@@ -1,0 +1,1625 @@
+{
+    "source_schema_id": "509884ee-cb53-40af-942d-1e3748b235af",
+    "filename": "Retail_Ecommerce_DD (1).xlsx",
+    "file_type": "excel_specification",
+    "sheets": [
+        {
+            "sheet_name": "Customers",
+            "is_empty": false,
+            "columns": [
+                {
+                    "name": "Customer_ID",
+                    "semantic_type": "customer_id",
+                    "generator": "customer_id_generator",
+                    "unique": true,
+                    "nullable": false,
+                    "pattern": "CUS{seq:6}",
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 1,
+                        "max": 100,
+                        "length": null,
+                        "unique": true,
+                        "nullable": false,
+                        "allowed_values": null,
+                        "regex": "^CUS\\d{6}$"
+                    }
+                },
+                {
+                    "name": "Customer_Name",
+                    "semantic_type": "full_name",
+                    "generator": "name_generator",
+                    "unique": false,
+                    "nullable": false,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 100,
+                        "unique": false,
+                        "nullable": false,
+                        "allowed_values": null,
+                        "regex": null,
+                        "min_length": 1
+                    }
+                },
+                {
+                    "name": "Email_Address",
+                    "semantic_type": "email",
+                    "generator": "email_generator",
+                    "unique": true,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 100,
+                        "unique": true,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null,
+                        "min_length": 1
+                    }
+                },
+                {
+                    "name": "Phone_Number",
+                    "semantic_type": "phone",
+                    "generator": "phone_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 15,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null,
+                        "min_length": 1
+                    }
+                },
+                {
+                    "name": "Billing_Address",
+                    "semantic_type": "address",
+                    "generator": "address_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 150,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null,
+                        "min_length": 1
+                    }
+                },
+                {
+                    "name": "Shipping_Address",
+                    "semantic_type": "address",
+                    "generator": "address_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 150,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null,
+                        "min_length": 1
+                    }
+                },
+                {
+                    "name": "Loyalty_Tier",
+                    "semantic_type": "generic_string",
+                    "generator": "string_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 1,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": [
+                            "1",
+                            "2",
+                            "3",
+                            "4"
+                        ],
+                        "regex": null,
+                        "min_length": 1
+                    }
+                },
+                {
+                    "name": "Registration_Date",
+                    "semantic_type": "generic_date",
+                    "generator": "date_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": null,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": [
+                            "2020-01-01",
+                            "2021-01-01"
+                        ],
+                        "regex": null,
+                        "start_date": "2020-01-01T00:00:00",
+                        "end_date": "2025-12-31T00:00:00"
+                    }
+                }
+            ]
+        },
+        {
+            "sheet_name": "Orders",
+            "is_empty": false,
+            "columns": [
+                {
+                    "name": "Order_ID",
+                    "semantic_type": "order_id",
+                    "generator": "order_id_generator",
+                    "unique": true,
+                    "nullable": false,
+                    "pattern": "ORD{seq:6}",
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 1,
+                        "max": 100,
+                        "length": null,
+                        "unique": true,
+                        "nullable": false,
+                        "allowed_values": null,
+                        "regex": "^ORD\\d{6}$"
+                    }
+                },
+                {
+                    "name": "Customer_ID",
+                    "semantic_type": "customer_id",
+                    "generator": "customer_id_generator",
+                    "unique": true,
+                    "nullable": false,
+                    "pattern": "CUS{seq:6}",
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 1,
+                        "max": 100,
+                        "length": null,
+                        "unique": true,
+                        "nullable": false,
+                        "allowed_values": null,
+                        "regex": "^CUS\\d{6}$"
+                    }
+                },
+                {
+                    "name": "Order_Date",
+                    "semantic_type": "generic_date",
+                    "generator": "date_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": null,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": [
+                            "2020-01-01",
+                            "2021-01-01"
+                        ],
+                        "regex": null,
+                        "start_date": "2020-01-01T00:00:00",
+                        "end_date": "2025-12-31T00:00:00"
+                    }
+                },
+                {
+                    "name": "Order_Status",
+                    "semantic_type": "order_status",
+                    "generator": "category_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 1,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": [
+                            "1",
+                            "2",
+                            "3",
+                            "4",
+                            "5"
+                        ],
+                        "regex": null,
+                        "min_length": 1
+                    }
+                },
+                {
+                    "name": "Payment_Method",
+                    "semantic_type": "salary",
+                    "generator": "currency_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [
+                        {
+                            "target": "tax",
+                            "rule": "CALCULATE_TAX_FROM_SALARY"
+                        }
+                    ],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 1,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": [
+                            "1",
+                            "2",
+                            "3",
+                            "4",
+                            "5"
+                        ],
+                        "regex": null,
+                        "min_length": 1
+                    }
+                },
+                {
+                    "name": "Discount_Code",
+                    "semantic_type": "generic_code",
+                    "generator": "code_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 15,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": [
+                            "value1",
+                            "value2"
+                        ],
+                        "regex": null,
+                        "min_length": 1
+                    }
+                },
+                {
+                    "name": "Tax_Amount",
+                    "semantic_type": "tax",
+                    "generator": "currency_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 0.0,
+                        "max": 100.0,
+                        "length": null,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null
+                    }
+                },
+                {
+                    "name": "Total_Amount",
+                    "semantic_type": "amount",
+                    "generator": "currency_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [
+                        {
+                            "target": "tax",
+                            "rule": "CALCULATE_TAX_FROM_AMOUNT"
+                        }
+                    ],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 0.0,
+                        "max": 100.0,
+                        "length": null,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null
+                    }
+                },
+                {
+                    "name": "Currency_Code",
+                    "semantic_type": "generic_code",
+                    "generator": "code_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 3,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": [
+                            "USD",
+                            "INR",
+                            "EUR",
+                            "GBP"
+                        ],
+                        "regex": null,
+                        "min_length": 1
+                    }
+                }
+            ]
+        },
+        {
+            "sheet_name": "Order_Items",
+            "is_empty": false,
+            "columns": [
+                {
+                    "name": "Order_Item_ID",
+                    "semantic_type": "order_items_id",
+                    "generator": "order_items_id_generator",
+                    "unique": true,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 1,
+                        "max": 100,
+                        "length": null,
+                        "unique": true,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null
+                    }
+                },
+                {
+                    "name": "Order_ID",
+                    "semantic_type": "order_id",
+                    "generator": "order_id_generator",
+                    "unique": true,
+                    "nullable": false,
+                    "pattern": "ORD{seq:6}",
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 1,
+                        "max": 100,
+                        "length": null,
+                        "unique": true,
+                        "nullable": false,
+                        "allowed_values": null,
+                        "regex": "^ORD\\d{6}$"
+                    }
+                },
+                {
+                    "name": "Product_ID",
+                    "semantic_type": "generic_identifier",
+                    "generator": "customer_id_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 1,
+                        "max": 100,
+                        "length": null,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null
+                    }
+                },
+                {
+                    "name": "Quantity",
+                    "semantic_type": "count",
+                    "generator": "integer_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 1,
+                        "max": 100,
+                        "length": null,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null
+                    }
+                },
+                {
+                    "name": "Unit_Price",
+                    "semantic_type": "amount",
+                    "generator": "currency_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [
+                        {
+                            "target": "tax",
+                            "rule": "CALCULATE_TAX_FROM_AMOUNT"
+                        }
+                    ],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 0.0,
+                        "max": 100.0,
+                        "length": null,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null
+                    }
+                },
+                {
+                    "name": "Discount_Pct",
+                    "semantic_type": "count",
+                    "generator": "integer_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 0,
+                        "max": 100,
+                        "length": null,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null
+                    }
+                },
+                {
+                    "name": "Line_Total",
+                    "semantic_type": "float",
+                    "generator": "float_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 0.0,
+                        "max": 100.0,
+                        "length": null,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null
+                    }
+                }
+            ]
+        },
+        {
+            "sheet_name": "Products",
+            "is_empty": false,
+            "columns": [
+                {
+                    "name": "Product_ID",
+                    "semantic_type": "generic_identifier",
+                    "generator": "customer_id_generator",
+                    "unique": true,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 1,
+                        "max": 100,
+                        "length": null,
+                        "unique": true,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null
+                    }
+                },
+                {
+                    "name": "Product_SKU",
+                    "semantic_type": "generic_string",
+                    "generator": "string_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 20,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": [
+                            "value1",
+                            "value2"
+                        ],
+                        "regex": null,
+                        "min_length": 1
+                    }
+                },
+                {
+                    "name": "Product_Name",
+                    "semantic_type": "full_name",
+                    "generator": "name_generator",
+                    "unique": false,
+                    "nullable": false,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 100,
+                        "unique": false,
+                        "nullable": false,
+                        "allowed_values": null,
+                        "regex": null,
+                        "min_length": 1
+                    }
+                },
+                {
+                    "name": "Product_Category",
+                    "semantic_type": "generic_string",
+                    "generator": "string_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 1,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": [
+                            "1",
+                            "2",
+                            "3",
+                            "4",
+                            "5"
+                        ],
+                        "regex": null,
+                        "min_length": 1
+                    }
+                },
+                {
+                    "name": "Unit_Price",
+                    "semantic_type": "amount",
+                    "generator": "currency_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [
+                        {
+                            "target": "tax",
+                            "rule": "CALCULATE_TAX_FROM_AMOUNT"
+                        }
+                    ],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 0.0,
+                        "max": 100.0,
+                        "length": null,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null
+                    }
+                },
+                {
+                    "name": "Supplier_ID",
+                    "semantic_type": "generic_identifier",
+                    "generator": "customer_id_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 1,
+                        "max": 100,
+                        "length": null,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null
+                    }
+                }
+            ]
+        },
+        {
+            "sheet_name": "Inventory",
+            "is_empty": false,
+            "columns": [
+                {
+                    "name": "Inventory_ID",
+                    "semantic_type": "generic_identifier",
+                    "generator": "customer_id_generator",
+                    "unique": true,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 1,
+                        "max": 100,
+                        "length": null,
+                        "unique": true,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null
+                    }
+                },
+                {
+                    "name": "Product_ID",
+                    "semantic_type": "generic_identifier",
+                    "generator": "customer_id_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 1,
+                        "max": 100,
+                        "length": null,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null
+                    }
+                },
+                {
+                    "name": "Warehouse_Code",
+                    "semantic_type": "generic_code",
+                    "generator": "code_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 10,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": [
+                            "value1",
+                            "value2"
+                        ],
+                        "regex": null,
+                        "min_length": 1
+                    }
+                },
+                {
+                    "name": "Quantity_On_Hand",
+                    "semantic_type": "count",
+                    "generator": "integer_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 1,
+                        "max": 100,
+                        "length": null,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null
+                    }
+                },
+                {
+                    "name": "Reorder_Level",
+                    "semantic_type": "integer",
+                    "generator": "integer_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 1,
+                        "max": 100,
+                        "length": null,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null
+                    }
+                }
+            ]
+        },
+        {
+            "sheet_name": "Payments",
+            "is_empty": false,
+            "columns": [
+                {
+                    "name": "Payment_ID",
+                    "semantic_type": "payment_id",
+                    "generator": "payment_id_generator",
+                    "unique": true,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 1,
+                        "max": 100,
+                        "length": null,
+                        "unique": true,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null
+                    }
+                },
+                {
+                    "name": "Order_ID",
+                    "semantic_type": "order_id",
+                    "generator": "order_id_generator",
+                    "unique": true,
+                    "nullable": false,
+                    "pattern": "ORD{seq:6}",
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 1,
+                        "max": 100,
+                        "length": null,
+                        "unique": true,
+                        "nullable": false,
+                        "allowed_values": null,
+                        "regex": "^ORD\\d{6}$"
+                    }
+                },
+                {
+                    "name": "Payment_Method",
+                    "semantic_type": "salary",
+                    "generator": "currency_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [
+                        {
+                            "target": "tax",
+                            "rule": "CALCULATE_TAX_FROM_SALARY"
+                        }
+                    ],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 1,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": [
+                            "1",
+                            "2",
+                            "3",
+                            "4",
+                            "5"
+                        ],
+                        "regex": null,
+                        "min_length": 1
+                    }
+                },
+                {
+                    "name": "Payment_Status",
+                    "semantic_type": "payment_status",
+                    "generator": "category_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 1,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": [
+                            "1",
+                            "2",
+                            "3",
+                            "4"
+                        ],
+                        "regex": null,
+                        "min_length": 1
+                    }
+                },
+                {
+                    "name": "Amount_Paid",
+                    "semantic_type": "amount",
+                    "generator": "currency_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [
+                        {
+                            "target": "tax",
+                            "rule": "CALCULATE_TAX_FROM_AMOUNT"
+                        }
+                    ],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 0.0,
+                        "max": 100.0,
+                        "length": null,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null
+                    }
+                },
+                {
+                    "name": "Payment_Date",
+                    "semantic_type": "generic_date",
+                    "generator": "date_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": null,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": [
+                            "2020-01-01",
+                            "2021-01-01"
+                        ],
+                        "regex": null,
+                        "start_date": "2020-01-01T00:00:00",
+                        "end_date": "2025-12-31T00:00:00"
+                    }
+                }
+            ]
+        },
+        {
+            "sheet_name": "Shipping",
+            "is_empty": false,
+            "columns": [
+                {
+                    "name": "Shipping_ID",
+                    "semantic_type": "generic_identifier",
+                    "generator": "customer_id_generator",
+                    "unique": true,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 1,
+                        "max": 100,
+                        "length": null,
+                        "unique": true,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null
+                    }
+                },
+                {
+                    "name": "Order_ID",
+                    "semantic_type": "order_id",
+                    "generator": "order_id_generator",
+                    "unique": true,
+                    "nullable": false,
+                    "pattern": "ORD{seq:6}",
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 1,
+                        "max": 100,
+                        "length": null,
+                        "unique": true,
+                        "nullable": false,
+                        "allowed_values": null,
+                        "regex": "^ORD\\d{6}$"
+                    }
+                },
+                {
+                    "name": "Carrier_Name",
+                    "semantic_type": "full_name",
+                    "generator": "name_generator",
+                    "unique": false,
+                    "nullable": false,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 30,
+                        "unique": false,
+                        "nullable": false,
+                        "allowed_values": [
+                            "FedEx",
+                            "DHL",
+                            "BlueDart",
+                            "Delhivery",
+                            "UPS"
+                        ],
+                        "regex": null,
+                        "min_length": 1
+                    }
+                },
+                {
+                    "name": "Tracking_Number",
+                    "semantic_type": "generic_string",
+                    "generator": "string_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 20,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": [
+                            "value1",
+                            "value2"
+                        ],
+                        "regex": null,
+                        "min_length": 1
+                    }
+                },
+                {
+                    "name": "Shipped_Date",
+                    "semantic_type": "generic_date",
+                    "generator": "date_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": null,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": [
+                            "2020-01-01",
+                            "2021-01-01"
+                        ],
+                        "regex": null,
+                        "start_date": "2020-01-01T00:00:00",
+                        "end_date": "2025-12-31T00:00:00"
+                    }
+                },
+                {
+                    "name": "Delivered_Date",
+                    "semantic_type": "generic_date",
+                    "generator": "date_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": null,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": [
+                            "2020-01-01",
+                            "2021-01-01"
+                        ],
+                        "regex": null,
+                        "start_date": "2020-01-01T00:00:00",
+                        "end_date": "2025-12-31T00:00:00"
+                    }
+                },
+                {
+                    "name": "Delivery_Status",
+                    "semantic_type": "status",
+                    "generator": "category_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": "active",
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 1,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": [
+                            "1",
+                            "2",
+                            "3",
+                            "4"
+                        ],
+                        "regex": null,
+                        "min_length": 1
+                    }
+                }
+            ]
+        },
+        {
+            "sheet_name": "Returns",
+            "is_empty": false,
+            "columns": [
+                {
+                    "name": "Return_ID",
+                    "semantic_type": "generic_identifier",
+                    "generator": "customer_id_generator",
+                    "unique": true,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 1,
+                        "max": 100,
+                        "length": null,
+                        "unique": true,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null
+                    }
+                },
+                {
+                    "name": "Order_Item_ID",
+                    "semantic_type": "order_items_id",
+                    "generator": "order_items_id_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 1,
+                        "max": 100,
+                        "length": null,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null
+                    }
+                },
+                {
+                    "name": "Refund_Reason",
+                    "semantic_type": "generic_string",
+                    "generator": "string_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 1,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": [
+                            "1",
+                            "2",
+                            "3",
+                            "4",
+                            "5"
+                        ],
+                        "regex": null,
+                        "min_length": 1
+                    }
+                },
+                {
+                    "name": "Refund_Amount",
+                    "semantic_type": "amount",
+                    "generator": "currency_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [
+                        {
+                            "target": "tax",
+                            "rule": "CALCULATE_TAX_FROM_AMOUNT"
+                        }
+                    ],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 0.0,
+                        "max": 100.0,
+                        "length": null,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null
+                    }
+                },
+                {
+                    "name": "Return_Date",
+                    "semantic_type": "generic_date",
+                    "generator": "date_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": null,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": [
+                            "2020-01-01",
+                            "2021-01-01"
+                        ],
+                        "regex": null,
+                        "start_date": "2020-01-01T00:00:00",
+                        "end_date": "2025-12-31T00:00:00"
+                    }
+                }
+            ]
+        },
+        {
+            "sheet_name": "Reviews",
+            "is_empty": false,
+            "columns": [
+                {
+                    "name": "Review_ID",
+                    "semantic_type": "generic_identifier",
+                    "generator": "customer_id_generator",
+                    "unique": true,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 1,
+                        "max": 100,
+                        "length": null,
+                        "unique": true,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null
+                    }
+                },
+                {
+                    "name": "Customer_ID",
+                    "semantic_type": "customer_id",
+                    "generator": "customer_id_generator",
+                    "unique": true,
+                    "nullable": false,
+                    "pattern": "CUS{seq:6}",
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 1,
+                        "max": 100,
+                        "length": null,
+                        "unique": true,
+                        "nullable": false,
+                        "allowed_values": null,
+                        "regex": "^CUS\\d{6}$"
+                    }
+                },
+                {
+                    "name": "Product_ID",
+                    "semantic_type": "generic_identifier",
+                    "generator": "customer_id_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 1,
+                        "max": 100,
+                        "length": null,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null
+                    }
+                },
+                {
+                    "name": "Rating",
+                    "semantic_type": "rating",
+                    "generator": "category_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 1,
+                        "max": 5,
+                        "length": null,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null
+                    }
+                },
+                {
+                    "name": "Review_Text",
+                    "semantic_type": "generic_string",
+                    "generator": "string_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 255,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": [
+                            "value1",
+                            "value2"
+                        ],
+                        "regex": null,
+                        "min_length": 1
+                    }
+                }
+            ]
+        },
+        {
+            "sheet_name": "Promotions",
+            "is_empty": false,
+            "columns": [
+                {
+                    "name": "Promotion_ID",
+                    "semantic_type": "generic_identifier",
+                    "generator": "customer_id_generator",
+                    "unique": true,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 1,
+                        "max": 100,
+                        "length": null,
+                        "unique": true,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null
+                    }
+                },
+                {
+                    "name": "Discount_Code",
+                    "semantic_type": "generic_code",
+                    "generator": "code_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 15,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": [
+                            "value1",
+                            "value2"
+                        ],
+                        "regex": null,
+                        "min_length": 1
+                    }
+                },
+                {
+                    "name": "Discount_Pct",
+                    "semantic_type": "count",
+                    "generator": "integer_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 0,
+                        "max": 100,
+                        "length": null,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null
+                    }
+                },
+                {
+                    "name": "Start_Date",
+                    "semantic_type": "start_date",
+                    "generator": "date_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [
+                        {
+                            "target": "end_date",
+                            "rule": "END_DATE_AFTER_START_DATE"
+                        }
+                    ],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": null,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": [
+                            "2020-01-01",
+                            "2021-01-01"
+                        ],
+                        "regex": null,
+                        "start_date": "2020-01-01T00:00:00",
+                        "end_date": "2025-12-31T00:00:00"
+                    }
+                },
+                {
+                    "name": "End_Date",
+                    "semantic_type": "end_date",
+                    "generator": "date_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": null,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": [
+                            "2020-01-01",
+                            "2021-01-01"
+                        ],
+                        "regex": null,
+                        "start_date": "2020-01-01T00:00:00",
+                        "end_date": "2025-12-31T00:00:00"
+                    }
+                }
+            ]
+        },
+        {
+            "sheet_name": "Stores",
+            "is_empty": false,
+            "columns": [
+                {
+                    "name": "Store_ID",
+                    "semantic_type": "store_id",
+                    "generator": "store_id_generator",
+                    "unique": true,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 1,
+                        "max": 100,
+                        "length": null,
+                        "unique": true,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null
+                    }
+                },
+                {
+                    "name": "Store_Region",
+                    "semantic_type": "state",
+                    "generator": "category_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 1,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": [
+                            "1",
+                            "2",
+                            "3",
+                            "4",
+                            "5"
+                        ],
+                        "regex": null,
+                        "min_length": 1
+                    }
+                },
+                {
+                    "name": "Store_Manager",
+                    "semantic_type": "generic_string",
+                    "generator": "string_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 100,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": [
+                            "value1",
+                            "value2"
+                        ],
+                        "regex": null,
+                        "min_length": 1
+                    }
+                },
+                {
+                    "name": "Store_Opened_Date",
+                    "semantic_type": "generic_date",
+                    "generator": "date_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": null,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": [
+                            "2020-01-01",
+                            "2021-01-01"
+                        ],
+                        "regex": null,
+                        "start_date": "2020-01-01T00:00:00",
+                        "end_date": "2025-12-31T00:00:00"
+                    }
+                }
+            ]
+        },
+        {
+            "sheet_name": "Suppliers",
+            "is_empty": false,
+            "columns": [
+                {
+                    "name": "Supplier_ID",
+                    "semantic_type": "generic_identifier",
+                    "generator": "customer_id_generator",
+                    "unique": true,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 1,
+                        "max": 100,
+                        "length": null,
+                        "unique": true,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null
+                    }
+                },
+                {
+                    "name": "Supplier_Name",
+                    "semantic_type": "full_name",
+                    "generator": "name_generator",
+                    "unique": false,
+                    "nullable": false,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 100,
+                        "unique": false,
+                        "nullable": false,
+                        "allowed_values": null,
+                        "regex": null,
+                        "min_length": 1
+                    }
+                },
+                {
+                    "name": "Supplier_Contact_Email",
+                    "semantic_type": "email",
+                    "generator": "email_generator",
+                    "unique": true,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 100,
+                        "unique": true,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null,
+                        "min_length": 1
+                    }
+                },
+                {
+                    "name": "Supplier_Country",
+                    "semantic_type": "country",
+                    "generator": "category_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": "US",
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 50,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null,
+                        "min_length": 1
+                    }
+                }
+            ]
+        }
+    ],
+    "master_data": {},
+    "blueprint_id": "551d590b-f8c8-45a7-9caa-86f1d42bba79"
+}

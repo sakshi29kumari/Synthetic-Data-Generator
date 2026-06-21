@@ -1,0 +1,254 @@
+{
+    "source_blueprint_id": "7b203339-e20e-494e-b97c-e2ef13990d04",
+    "filename": "Universal_Healthcare_DD_Test.xlsx",
+    "file_type": "excel",
+    "sheets": [
+        {
+            "sheet_name": "Table-Relationship",
+            "is_empty": false,
+            "plan": [
+                {
+                    "column": "Category",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "string_generator"
+                },
+                {
+                    "column": "Description",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "string_generator"
+                },
+                {
+                    "column": "File",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "string_generator"
+                },
+                {
+                    "column": "PrimaryKey",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "string_generator"
+                },
+                {
+                    "column": "Relationship",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "string_generator"
+                }
+            ]
+        },
+        {
+            "sheet_name": "Patients",
+            "is_empty": false,
+            "plan": [
+                {
+                    "column": "Column Name",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "name_generator"
+                },
+                {
+                    "column": "Column Order",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "integer_generator"
+                },
+                {
+                    "column": "Data Type",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "string_generator"
+                },
+                {
+                    "column": "Description",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "string_generator"
+                },
+                {
+                    "column": "Length",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "integer_generator"
+                }
+            ]
+        },
+        {
+            "sheet_name": "Visits",
+            "is_empty": false,
+            "plan": [
+                {
+                    "column": "Column Name",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "name_generator"
+                },
+                {
+                    "column": "Column Order",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "integer_generator"
+                },
+                {
+                    "column": "Data Type",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "string_generator"
+                },
+                {
+                    "column": "Description",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "string_generator"
+                },
+                {
+                    "column": "Length",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "integer_generator"
+                }
+            ]
+        },
+        {
+            "sheet_name": "Providers",
+            "is_empty": false,
+            "plan": [
+                {
+                    "column": "Column Name",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "name_generator"
+                },
+                {
+                    "column": "Column Order",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "integer_generator"
+                },
+                {
+                    "column": "Data Type",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "string_generator"
+                },
+                {
+                    "column": "Description",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "string_generator"
+                },
+                {
+                    "column": "Length",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "integer_generator"
+                }
+            ]
+        },
+        {
+            "sheet_name": "Claims",
+            "is_empty": false,
+            "plan": [
+                {
+                    "column": "Column Name",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "name_generator"
+                },
+                {
+                    "column": "Column Order",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "integer_generator"
+                },
+                {
+                    "column": "Data Type",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "string_generator"
+                },
+                {
+                    "column": "Description",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "string_generator"
+                },
+                {
+                    "column": "Length",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "integer_generator"
+                }
+            ]
+        },
+        {
+            "sheet_name": "Payments",
+            "is_empty": false,
+            "plan": [
+                {
+                    "column": "Column Name",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "name_generator"
+                },
+                {
+                    "column": "Column Order",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "integer_generator"
+                },
+                {
+                    "column": "Data Type",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "string_generator"
+                },
+                {
+                    "column": "Description",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "string_generator"
+                },
+                {
+                    "column": "Length",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "integer_generator"
+                }
+            ]
+        }
+    ],
+    "plan_id": "64df6004-79ec-4f1f-9f6f-5bccacea21fe"
+}

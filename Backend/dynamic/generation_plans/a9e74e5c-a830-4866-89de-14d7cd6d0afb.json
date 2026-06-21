@@ -1,0 +1,173 @@
+{
+    "source_blueprint_id": "7bb5f1ba-2f4e-48f4-a7ee-26553bf2bc77",
+    "filename": "Retail_Ecommerce_DD.xlsx",
+    "file_type": "excel_specification",
+    "sheets": [
+        {
+            "sheet_name": "Order_Items",
+            "is_empty": false,
+            "plan": [
+                {
+                    "column": "Carrier_Name",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "date_generator"
+                },
+                {
+                    "column": "Discount_Pct",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "integer_generator"
+                },
+                {
+                    "column": "Order_Items_ID",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "order_id_generator"
+                },
+                {
+                    "column": "Quantity",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "integer_generator"
+                },
+                {
+                    "column": "Refund_Reason",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "string_generator"
+                },
+                {
+                    "column": "Total_Amount",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "category_generator"
+                }
+            ]
+        },
+        {
+            "sheet_name": "Stores",
+            "is_empty": false,
+            "plan": [
+                {
+                    "column": "Currency_Code",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "code_generator"
+                },
+                {
+                    "column": "Customer_Name",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "date_generator"
+                },
+                {
+                    "column": "Loyalty_Tier",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "category_generator"
+                },
+                {
+                    "column": "Payment_Method",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "currency_generator"
+                },
+                {
+                    "column": "Product_Category",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "string_generator"
+                },
+                {
+                    "column": "Refund_Reason",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "string_generator"
+                },
+                {
+                    "column": "Shipping_Address",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "address_generator"
+                },
+                {
+                    "column": "Stores_ID",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "customer_id_generator"
+                },
+                {
+                    "column": "Warehouse_Code",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "code_generator"
+                }
+            ]
+        },
+        {
+            "sheet_name": "Payments",
+            "is_empty": false,
+            "plan": [
+                {
+                    "column": "Discount_Pct",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "integer_generator"
+                },
+                {
+                    "column": "Email_Address",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "float_generator"
+                },
+                {
+                    "column": "Payments_ID",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "customer_id_generator"
+                },
+                {
+                    "column": "Quantity",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "date_generator"
+                },
+                {
+                    "column": "Store_Region",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "integer_generator"
+                },
+                {
+                    "column": "Unit_Price",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "currency_generator"
+                }
+            ]
+        }
+    ],
+    "plan_id": "a9e74e5c-a830-4866-89de-14d7cd6d0afb"
+}

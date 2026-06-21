@@ -1,0 +1,3263 @@
+{
+    "source_schema_id": "915aae61-321b-4acc-aa20-dc4b4fca1386",
+    "filename": "Finthrive DD.xlsx",
+    "file_type": "excel_specification",
+    "sheets": [
+        {
+            "sheet_name": "Episodes",
+            "is_empty": false,
+            "columns": [
+                {
+                    "name": "Record_ID",
+                    "semantic_type": "generic_identifier",
+                    "generator": "customer_id_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 1,
+                        "max": 100,
+                        "length": null,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null
+                    }
+                },
+                {
+                    "name": "Provider_ID",
+                    "semantic_type": "generic_identifier",
+                    "generator": "customer_id_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 1,
+                        "max": 100,
+                        "length": null,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null
+                    }
+                },
+                {
+                    "name": "Unique_Patient_ID",
+                    "semantic_type": "patient_id",
+                    "generator": "patient_id_generator",
+                    "unique": true,
+                    "nullable": false,
+                    "pattern": "PAT{seq:6}",
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 1,
+                        "max": 100,
+                        "length": null,
+                        "unique": true,
+                        "nullable": false,
+                        "allowed_values": null,
+                        "regex": "^PAT\\d{6}$"
+                    }
+                },
+                {
+                    "name": "drg_id",
+                    "semantic_type": "generic_identifier",
+                    "generator": "customer_id_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 1,
+                        "max": 100,
+                        "length": null,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null
+                    }
+                },
+                {
+                    "name": "Ms_drg_Code",
+                    "semantic_type": "generic_code",
+                    "generator": "code_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 7,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": [
+                            "value1",
+                            "value2"
+                        ],
+                        "regex": null,
+                        "min_length": 1,
+                        "parent_table": "MS_DRG master table for code and description",
+                        "parent_field": null
+                    }
+                },
+                {
+                    "name": "Bill_Type",
+                    "semantic_type": "integer",
+                    "generator": "integer_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 1,
+                        "max": 100,
+                        "length": null,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null
+                    }
+                },
+                {
+                    "name": "Patient_Type",
+                    "semantic_type": "generic_string",
+                    "generator": "string_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 1,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": [
+                            "I",
+                            "O"
+                        ],
+                        "regex": null,
+                        "min_length": 1
+                    }
+                },
+                {
+                    "name": "Gender",
+                    "semantic_type": "gender",
+                    "generator": "category_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 1,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": [
+                            "M",
+                            "F",
+                            "U"
+                        ],
+                        "regex": null,
+                        "min_length": 1
+                    }
+                },
+                {
+                    "name": "Age",
+                    "semantic_type": "integer",
+                    "generator": "integer_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 1,
+                        "max": 100,
+                        "length": null,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null
+                    }
+                },
+                {
+                    "name": "Age_days",
+                    "semantic_type": "integer",
+                    "generator": "integer_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 1,
+                        "max": 100,
+                        "length": null,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null
+                    }
+                },
+                {
+                    "name": "Pat_mar_stat",
+                    "semantic_type": "generic_string",
+                    "generator": "string_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 1,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": [
+                            "value1",
+                            "value2"
+                        ],
+                        "regex": null,
+                        "min_length": 1,
+                        "parent_table": "Marital Status master table for description",
+                        "parent_field": null
+                    }
+                },
+                {
+                    "name": "Admit_Date",
+                    "semantic_type": "generic_date",
+                    "generator": "date_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": null,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": [
+                            "2020-01-01",
+                            "2021-01-01"
+                        ],
+                        "regex": null,
+                        "start_date": "2020-01-01T00:00:00",
+                        "end_date": "2025-12-31T00:00:00"
+                    }
+                },
+                {
+                    "name": "Discharge_Date",
+                    "semantic_type": "discharge_date",
+                    "generator": "date_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": null,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": [
+                            "2020-01-01",
+                            "2021-01-01"
+                        ],
+                        "regex": null,
+                        "start_date": "2020-01-01T00:00:00",
+                        "end_date": "2025-12-31T00:00:00"
+                    }
+                },
+                {
+                    "name": "Admission_source",
+                    "semantic_type": "generic_string",
+                    "generator": "string_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 4,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": [
+                            "value1",
+                            "value2"
+                        ],
+                        "regex": null,
+                        "min_length": 1
+                    }
+                },
+                {
+                    "name": "Admit_source_desc",
+                    "semantic_type": "generic_string",
+                    "generator": "string_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 80,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": [
+                            "value1",
+                            "value2"
+                        ],
+                        "regex": null,
+                        "min_length": 1
+                    }
+                },
+                {
+                    "name": "Admission_type",
+                    "semantic_type": "generic_string",
+                    "generator": "string_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 1,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": [
+                            "value1",
+                            "value2"
+                        ],
+                        "regex": null,
+                        "min_length": 1
+                    }
+                },
+                {
+                    "name": "Admit_type_desc",
+                    "semantic_type": "generic_string",
+                    "generator": "string_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 25,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": [
+                            "value1",
+                            "value2"
+                        ],
+                        "regex": null,
+                        "min_length": 1
+                    }
+                },
+                {
+                    "name": "Discharge_status",
+                    "semantic_type": "status",
+                    "generator": "category_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": "active",
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 2,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": [
+                            "value1",
+                            "value2"
+                        ],
+                        "regex": null,
+                        "min_length": 1
+                    }
+                },
+                {
+                    "name": "Discharge_stat_desc",
+                    "semantic_type": "generic_string",
+                    "generator": "string_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 300,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": [
+                            "value1",
+                            "value2"
+                        ],
+                        "regex": null,
+                        "min_length": 1
+                    }
+                },
+                {
+                    "name": "Zip_code",
+                    "semantic_type": "generic_code",
+                    "generator": "code_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 5,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": [
+                            "value1",
+                            "value2"
+                        ],
+                        "regex": null,
+                        "min_length": 1
+                    }
+                },
+                {
+                    "name": "LOS",
+                    "semantic_type": "integer",
+                    "generator": "integer_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 1,
+                        "max": 100,
+                        "length": null,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null
+                    }
+                },
+                {
+                    "name": "Los_adm_pri_proc",
+                    "semantic_type": "integer",
+                    "generator": "integer_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 1,
+                        "max": 100,
+                        "length": null,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null
+                    }
+                },
+                {
+                    "name": "Los_pri_proc_disch",
+                    "semantic_type": "integer",
+                    "generator": "integer_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 1,
+                        "max": 100,
+                        "length": null,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null
+                    }
+                },
+                {
+                    "name": "Los_in_hrs",
+                    "semantic_type": "integer",
+                    "generator": "integer_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 1,
+                        "max": 100,
+                        "length": null,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null
+                    }
+                },
+                {
+                    "name": "Mortality",
+                    "semantic_type": "integer",
+                    "generator": "integer_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 1,
+                        "max": 100,
+                        "length": null,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null
+                    }
+                },
+                {
+                    "name": "Total_charges",
+                    "semantic_type": "float",
+                    "generator": "float_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 0.0,
+                        "max": 100.0,
+                        "length": null,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null
+                    }
+                },
+                {
+                    "name": "Payment_actual",
+                    "semantic_type": "salary",
+                    "generator": "currency_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [
+                        {
+                            "target": "tax",
+                            "rule": "CALCULATE_TAX_FROM_SALARY"
+                        }
+                    ],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 0.0,
+                        "max": 100.0,
+                        "length": null,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null
+                    }
+                },
+                {
+                    "name": "Payment_expected",
+                    "semantic_type": "salary",
+                    "generator": "currency_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [
+                        {
+                            "target": "tax",
+                            "rule": "CALCULATE_TAX_FROM_SALARY"
+                        }
+                    ],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 0.0,
+                        "max": 100.0,
+                        "length": null,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null
+                    }
+                },
+                {
+                    "name": "discount_amount",
+                    "semantic_type": "amount",
+                    "generator": "currency_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [
+                        {
+                            "target": "tax",
+                            "rule": "CALCULATE_TAX_FROM_AMOUNT"
+                        }
+                    ],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 0.0,
+                        "max": 100.0,
+                        "length": null,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null
+                    }
+                },
+                {
+                    "name": "pat_liability_amount",
+                    "semantic_type": "amount",
+                    "generator": "currency_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [
+                        {
+                            "target": "tax",
+                            "rule": "CALCULATE_TAX_FROM_AMOUNT"
+                        }
+                    ],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 0.0,
+                        "max": 100.0,
+                        "length": null,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null
+                    }
+                },
+                {
+                    "name": "pat_payment",
+                    "semantic_type": "salary",
+                    "generator": "currency_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [
+                        {
+                            "target": "tax",
+                            "rule": "CALCULATE_TAX_FROM_SALARY"
+                        }
+                    ],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 0.0,
+                        "max": 100.0,
+                        "length": null,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null
+                    }
+                },
+                {
+                    "name": "account_balance",
+                    "semantic_type": "balance",
+                    "generator": "currency_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 0.0,
+                        "max": 100.0,
+                        "length": null,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null
+                    }
+                },
+                {
+                    "name": "eob_writeoff",
+                    "semantic_type": "float",
+                    "generator": "float_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 0.0,
+                        "max": 100.0,
+                        "length": null,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null
+                    }
+                },
+                {
+                    "name": "contractual_adjustment",
+                    "semantic_type": "float",
+                    "generator": "float_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 0.0,
+                        "max": 100.0,
+                        "length": null,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null
+                    }
+                },
+                {
+                    "name": "other_adjustment",
+                    "semantic_type": "float",
+                    "generator": "float_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 0.0,
+                        "max": 100.0,
+                        "length": null,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null
+                    }
+                },
+                {
+                    "name": "other_payment",
+                    "semantic_type": "salary",
+                    "generator": "currency_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [
+                        {
+                            "target": "tax",
+                            "rule": "CALCULATE_TAX_FROM_SALARY"
+                        }
+                    ],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 0.0,
+                        "max": 100.0,
+                        "length": null,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null
+                    }
+                },
+                {
+                    "name": "amount_denied",
+                    "semantic_type": "amount",
+                    "generator": "currency_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [
+                        {
+                            "target": "tax",
+                            "rule": "CALCULATE_TAX_FROM_AMOUNT"
+                        }
+                    ],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 0.0,
+                        "max": 100.0,
+                        "length": null,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null
+                    }
+                },
+                {
+                    "name": "amount_copay",
+                    "semantic_type": "salary",
+                    "generator": "currency_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [
+                        {
+                            "target": "tax",
+                            "rule": "CALCULATE_TAX_FROM_SALARY"
+                        }
+                    ],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 0.0,
+                        "max": 100.0,
+                        "length": null,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null
+                    }
+                },
+                {
+                    "name": "amount_deductible",
+                    "semantic_type": "amount",
+                    "generator": "currency_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [
+                        {
+                            "target": "tax",
+                            "rule": "CALCULATE_TAX_FROM_AMOUNT"
+                        }
+                    ],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 0.0,
+                        "max": 100.0,
+                        "length": null,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null
+                    }
+                },
+                {
+                    "name": "sec_insurance_payment",
+                    "semantic_type": "salary",
+                    "generator": "currency_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [
+                        {
+                            "target": "tax",
+                            "rule": "CALCULATE_TAX_FROM_SALARY"
+                        }
+                    ],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 0.0,
+                        "max": 100.0,
+                        "length": null,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null
+                    }
+                },
+                {
+                    "name": "days_to_readmit",
+                    "semantic_type": "integer",
+                    "generator": "integer_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 1,
+                        "max": 100,
+                        "length": null,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null
+                    }
+                },
+                {
+                    "name": "readmit_record_id",
+                    "semantic_type": "generic_identifier",
+                    "generator": "customer_id_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 1,
+                        "max": 100,
+                        "length": null,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null
+                    }
+                },
+                {
+                    "name": "Total_cost",
+                    "semantic_type": "amount",
+                    "generator": "currency_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [
+                        {
+                            "target": "tax",
+                            "rule": "CALCULATE_TAX_FROM_AMOUNT"
+                        }
+                    ],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 0.0,
+                        "max": 100.0,
+                        "length": null,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null
+                    }
+                },
+                {
+                    "name": "Visit_order",
+                    "semantic_type": "integer",
+                    "generator": "integer_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 1,
+                        "max": 100,
+                        "length": null,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null
+                    }
+                },
+                {
+                    "name": "Days_to_nxt_visit",
+                    "semantic_type": "integer",
+                    "generator": "integer_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 1,
+                        "max": 100,
+                        "length": null,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null
+                    }
+                },
+                {
+                    "name": "nxt_visit_record_id",
+                    "semantic_type": "generic_identifier",
+                    "generator": "customer_id_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 1,
+                        "max": 100,
+                        "length": null,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null
+                    }
+                },
+                {
+                    "name": "time_or",
+                    "semantic_type": "generic_string",
+                    "generator": "string_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 1,
+                        "max": 100,
+                        "length": null,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": [
+                            "are shown in mins"
+                        ],
+                        "regex": null
+                    }
+                },
+                {
+                    "name": "icu_ccu_days",
+                    "semantic_type": "integer",
+                    "generator": "integer_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 1,
+                        "max": 100,
+                        "length": null,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null
+                    }
+                },
+                {
+                    "name": "AttendingPhysicianNpi",
+                    "semantic_type": "generic_string",
+                    "generator": "string_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 10,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": [
+                            "value1",
+                            "value2"
+                        ],
+                        "regex": null,
+                        "min_length": 1
+                    }
+                },
+                {
+                    "name": "OperatingPhysicianNpi",
+                    "semantic_type": "rating",
+                    "generator": "category_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 10,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": [
+                            "value1",
+                            "value2"
+                        ],
+                        "regex": null,
+                        "min_length": 1
+                    }
+                },
+                {
+                    "name": "ReferringPhysicianNpi",
+                    "semantic_type": "generic_string",
+                    "generator": "string_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 10,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": [
+                            "value1",
+                            "value2"
+                        ],
+                        "regex": null,
+                        "min_length": 1
+                    }
+                },
+                {
+                    "name": "AdmittingPhysicianNpi",
+                    "semantic_type": "generic_string",
+                    "generator": "string_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 10,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": [
+                            "value1",
+                            "value2"
+                        ],
+                        "regex": null,
+                        "min_length": 1
+                    }
+                },
+                {
+                    "name": "ServingPhysicianNpi",
+                    "semantic_type": "generic_string",
+                    "generator": "string_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 10,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": [
+                            "value1",
+                            "value2"
+                        ],
+                        "regex": null,
+                        "min_length": 1
+                    }
+                },
+                {
+                    "name": "revised_Pay_Amount",
+                    "semantic_type": "salary",
+                    "generator": "currency_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [
+                        {
+                            "target": "tax",
+                            "rule": "CALCULATE_TAX_FROM_SALARY"
+                        }
+                    ],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 0.0,
+                        "max": 100.0,
+                        "length": null,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null
+                    }
+                },
+                {
+                    "name": "revised_Pay_Amount_indicator",
+                    "semantic_type": "salary",
+                    "generator": "currency_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [
+                        {
+                            "target": "tax",
+                            "rule": "CALCULATE_TAX_FROM_SALARY"
+                        }
+                    ],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 50,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": [
+                            "value1",
+                            "value2"
+                        ],
+                        "regex": null,
+                        "min_length": 1
+                    }
+                }
+            ]
+        },
+        {
+            "sheet_name": "CPT",
+            "is_empty": true,
+            "columns": []
+        },
+        {
+            "sheet_name": "procedures ",
+            "is_empty": false,
+            "columns": [
+                {
+                    "name": "Record_ID",
+                    "semantic_type": "generic_identifier",
+                    "generator": "customer_id_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 1,
+                        "max": 100,
+                        "length": null,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null
+                    }
+                },
+                {
+                    "name": "Icd_procedure_code",
+                    "semantic_type": "generic_code",
+                    "generator": "code_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 8,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": [
+                            "value1",
+                            "value2"
+                        ],
+                        "regex": null,
+                        "min_length": 1
+                    }
+                },
+                {
+                    "name": "Icd_procedure_desc",
+                    "semantic_type": "diagnosis_code",
+                    "generator": "category_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 200,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": [
+                            "value1",
+                            "value2"
+                        ],
+                        "regex": null,
+                        "min_length": 1
+                    }
+                },
+                {
+                    "name": "Proc_Class",
+                    "semantic_type": "integer",
+                    "generator": "integer_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 1,
+                        "max": 100,
+                        "length": null,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null
+                    }
+                },
+                {
+                    "name": "Proc_Class_Desc",
+                    "semantic_type": "generic_string",
+                    "generator": "string_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 500,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": [
+                            "value1",
+                            "value2"
+                        ],
+                        "regex": null,
+                        "min_length": 1
+                    }
+                },
+                {
+                    "name": "AHRQ_Version",
+                    "semantic_type": "integer",
+                    "generator": "integer_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 1,
+                        "max": 100,
+                        "length": null,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null
+                    }
+                },
+                {
+                    "name": "procedure_day",
+                    "semantic_type": "integer",
+                    "generator": "integer_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 1,
+                        "max": 100,
+                        "length": null,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null
+                    }
+                },
+                {
+                    "name": "procedure_order",
+                    "semantic_type": "generic_string",
+                    "generator": "string_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 1,
+                        "max": 100,
+                        "length": null,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": [
+                            "1",
+                            "2"
+                        ],
+                        "regex": null
+                    }
+                }
+            ]
+        },
+        {
+            "sheet_name": "diagnoses",
+            "is_empty": false,
+            "columns": [
+                {
+                    "name": "Record_ID",
+                    "semantic_type": "generic_identifier",
+                    "generator": "customer_id_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 1,
+                        "max": 100,
+                        "length": null,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null
+                    }
+                },
+                {
+                    "name": "icd_diagnosis_code",
+                    "semantic_type": "diagnosis_code",
+                    "generator": "category_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 8,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": [
+                            "value1",
+                            "value2"
+                        ],
+                        "regex": null,
+                        "min_length": 1
+                    }
+                },
+                {
+                    "name": "icd_diagnosis_desc",
+                    "semantic_type": "diagnosis_code",
+                    "generator": "category_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 250,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": [
+                            "value1",
+                            "value2"
+                        ],
+                        "regex": null,
+                        "min_length": 1
+                    }
+                },
+                {
+                    "name": "code_type",
+                    "semantic_type": "generic_string",
+                    "generator": "string_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 1,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": [
+                            "P",
+                            "S",
+                            "A"
+                        ],
+                        "regex": null,
+                        "min_length": 1
+                    }
+                },
+                {
+                    "name": "diagnosis_order",
+                    "semantic_type": "diagnosis_code",
+                    "generator": "category_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 1,
+                        "max": 100,
+                        "length": null,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": [
+                            "1",
+                            "2"
+                        ],
+                        "regex": null
+                    }
+                },
+                {
+                    "name": "present_on_admit",
+                    "semantic_type": "generic_string",
+                    "generator": "string_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 1,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": [
+                            "value1",
+                            "value2"
+                        ],
+                        "regex": null,
+                        "min_length": 1
+                    }
+                },
+                {
+                    "name": "icd_diag_cc",
+                    "semantic_type": "diagnosis_code",
+                    "generator": "category_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 1,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": [
+                            "value1",
+                            "value2"
+                        ],
+                        "regex": null,
+                        "min_length": 1
+                    }
+                },
+                {
+                    "name": "icd_diag_mcc",
+                    "semantic_type": "diagnosis_code",
+                    "generator": "category_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 1,
+                        "max": 100,
+                        "length": null,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null
+                    }
+                },
+                {
+                    "name": "chronic_condition_ind",
+                    "semantic_type": "generic_string",
+                    "generator": "string_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 1,
+                        "max": 100,
+                        "length": null,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": [
+                            "1",
+                            "non"
+                        ],
+                        "regex": null
+                    }
+                },
+                {
+                    "name": "chronic_condition_ind_desc",
+                    "semantic_type": "generic_string",
+                    "generator": "string_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 1,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": [
+                            "1",
+                            "non"
+                        ],
+                        "regex": null,
+                        "min_length": 1
+                    }
+                },
+                {
+                    "name": "body_system",
+                    "semantic_type": "integer",
+                    "generator": "integer_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 1,
+                        "max": 100,
+                        "length": null,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null
+                    }
+                },
+                {
+                    "name": "body_system_desc",
+                    "semantic_type": "generic_string",
+                    "generator": "string_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 100,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": [
+                            "value1",
+                            "value2"
+                        ],
+                        "regex": null,
+                        "min_length": 1
+                    }
+                },
+                {
+                    "name": "AHRQ_version",
+                    "semantic_type": "integer",
+                    "generator": "integer_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 1,
+                        "max": 100,
+                        "length": null,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null
+                    }
+                }
+            ]
+        },
+        {
+            "sheet_name": "payers",
+            "is_empty": false,
+            "columns": [
+                {
+                    "name": "Record_ID",
+                    "semantic_type": "generic_identifier",
+                    "generator": "customer_id_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 1,
+                        "max": 100,
+                        "length": null,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null
+                    }
+                },
+                {
+                    "name": "Payer_order",
+                    "semantic_type": "salary",
+                    "generator": "currency_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [
+                        {
+                            "target": "tax",
+                            "rule": "CALCULATE_TAX_FROM_SALARY"
+                        }
+                    ],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 1,
+                        "max": 100,
+                        "length": null,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": [
+                            "1",
+                            "2"
+                        ],
+                        "regex": null
+                    }
+                },
+                {
+                    "name": "Emp_St_Code",
+                    "semantic_type": "generic_code",
+                    "generator": "code_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 1,
+                        "max": 100,
+                        "length": null,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null,
+                        "parent_table": "Employment status master table for description",
+                        "parent_field": null
+                    }
+                },
+                {
+                    "name": "Pat_Rel_Code",
+                    "semantic_type": "generic_code",
+                    "generator": "code_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 1,
+                        "max": 100,
+                        "length": null,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null,
+                        "parent_table": "Patient Relationship master table for description",
+                        "parent_field": null
+                    }
+                },
+                {
+                    "name": "Payer_Desc",
+                    "semantic_type": "salary",
+                    "generator": "currency_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [
+                        {
+                            "target": "tax",
+                            "rule": "CALCULATE_TAX_FROM_SALARY"
+                        }
+                    ],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 75,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": [
+                            "value1",
+                            "value2"
+                        ],
+                        "regex": null,
+                        "min_length": 1
+                    }
+                },
+                {
+                    "name": "Ins_Plan_Desc",
+                    "semantic_type": "generic_string",
+                    "generator": "string_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 100,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": [
+                            "value1",
+                            "value2"
+                        ],
+                        "regex": null,
+                        "min_length": 1
+                    }
+                },
+                {
+                    "name": "Payer_cat",
+                    "semantic_type": "salary",
+                    "generator": "currency_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [
+                        {
+                            "target": "tax",
+                            "rule": "CALCULATE_TAX_FROM_SALARY"
+                        }
+                    ],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 10,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": [
+                            "value1",
+                            "value2"
+                        ],
+                        "regex": null,
+                        "min_length": 1
+                    }
+                }
+            ]
+        },
+        {
+            "sheet_name": "cpt_code",
+            "is_empty": false,
+            "columns": [
+                {
+                    "name": "CPT_code",
+                    "semantic_type": "cpt_code",
+                    "generator": "string_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 5,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": [
+                            "value1",
+                            "value2"
+                        ],
+                        "regex": null,
+                        "min_length": 1
+                    }
+                },
+                {
+                    "name": "CPT_desc",
+                    "semantic_type": "cpt_code",
+                    "generator": "string_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 2500,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": [
+                            "value1",
+                            "value2"
+                        ],
+                        "regex": null,
+                        "min_length": 1
+                    }
+                }
+            ]
+        },
+        {
+            "sheet_name": "cpt_modifier",
+            "is_empty": false,
+            "columns": [
+                {
+                    "name": "CPT_modifier_code",
+                    "semantic_type": "cpt_code",
+                    "generator": "string_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 2,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": [
+                            "value1",
+                            "value2"
+                        ],
+                        "regex": null,
+                        "min_length": 1
+                    }
+                },
+                {
+                    "name": "CPT_modifier_desc",
+                    "semantic_type": "cpt_code",
+                    "generator": "string_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 200,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": [
+                            "value1",
+                            "value2"
+                        ],
+                        "regex": null,
+                        "min_length": 1
+                    }
+                }
+            ]
+        },
+        {
+            "sheet_name": "employment_status",
+            "is_empty": false,
+            "columns": [
+                {
+                    "name": "Emp_St_Code",
+                    "semantic_type": "generic_code",
+                    "generator": "code_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 1,
+                        "max": 100,
+                        "length": null,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null
+                    }
+                },
+                {
+                    "name": "Emp_St_Desc",
+                    "semantic_type": "generic_string",
+                    "generator": "string_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 20,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": [
+                            "value1",
+                            "value2"
+                        ],
+                        "regex": null,
+                        "min_length": 1
+                    }
+                }
+            ]
+        },
+        {
+            "sheet_name": "dtl_charges",
+            "is_empty": false,
+            "columns": [
+                {
+                    "name": "Record_ID",
+                    "semantic_type": "generic_identifier",
+                    "generator": "customer_id_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 1,
+                        "max": 100,
+                        "length": null,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null
+                    }
+                },
+                {
+                    "name": "Charge_ID",
+                    "semantic_type": "generic_identifier",
+                    "generator": "customer_id_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 1,
+                        "max": 100,
+                        "length": null,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null,
+                        "parent_table": "Charge Master master table for descriptions of charge items",
+                        "parent_field": null
+                    }
+                },
+                {
+                    "name": "Service_day",
+                    "semantic_type": "integer",
+                    "generator": "integer_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 1,
+                        "max": 100,
+                        "length": null,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null
+                    }
+                },
+                {
+                    "name": "Cpt_code",
+                    "semantic_type": "cpt_code",
+                    "generator": "string_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 5,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": [
+                            "value1",
+                            "value2"
+                        ],
+                        "regex": null,
+                        "min_length": 1
+                    }
+                },
+                {
+                    "name": "Cpt_modifier",
+                    "semantic_type": "cpt_code",
+                    "generator": "string_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 2,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": [
+                            "value1",
+                            "value2"
+                        ],
+                        "regex": null,
+                        "min_length": 1,
+                        "parent_table": "CPT Modifier master table for description",
+                        "parent_field": null
+                    }
+                },
+                {
+                    "name": "Units",
+                    "semantic_type": "float",
+                    "generator": "float_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 0.0,
+                        "max": 100.0,
+                        "length": null,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null
+                    }
+                },
+                {
+                    "name": "Charge",
+                    "semantic_type": "float",
+                    "generator": "float_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 0.0,
+                        "max": 100.0,
+                        "length": null,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null
+                    }
+                }
+            ]
+        },
+        {
+            "sheet_name": "charge_master ",
+            "is_empty": false,
+            "columns": [
+                {
+                    "name": "Charge_ID",
+                    "semantic_type": "generic_identifier",
+                    "generator": "customer_id_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 1,
+                        "max": 100,
+                        "length": null,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null,
+                        "parent_table": "Dtl_Charges",
+                        "parent_field": null,
+                        "is_master_lookup": true,
+                        "master_table": "Dtl_Charges"
+                    }
+                },
+                {
+                    "name": "Cdm_Version",
+                    "semantic_type": "integer",
+                    "generator": "integer_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 1,
+                        "max": 100,
+                        "length": null,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null
+                    }
+                },
+                {
+                    "name": "Charge_Code",
+                    "semantic_type": "generic_code",
+                    "generator": "code_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 25,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": [
+                            "value1",
+                            "value2"
+                        ],
+                        "regex": null,
+                        "min_length": 1
+                    }
+                },
+                {
+                    "name": "Charge_Desc",
+                    "semantic_type": "generic_string",
+                    "generator": "string_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 300,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": [
+                            "value1",
+                            "value2"
+                        ],
+                        "regex": null,
+                        "min_length": 1
+                    }
+                },
+                {
+                    "name": "Cdm_Dept_Code",
+                    "semantic_type": "generic_code",
+                    "generator": "code_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 10,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": [
+                            "value1",
+                            "value2"
+                        ],
+                        "regex": null,
+                        "min_length": 1
+                    }
+                },
+                {
+                    "name": "Cdm_Std_ID",
+                    "semantic_type": "generic_identifier",
+                    "generator": "customer_id_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 1,
+                        "max": 100,
+                        "length": null,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null,
+                        "parent_table": "the standardized charge master",
+                        "parent_field": null
+                    }
+                },
+                {
+                    "name": "Cdm_to_std_conv_factor",
+                    "semantic_type": "float",
+                    "generator": "float_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 0.0,
+                        "max": 100.0,
+                        "length": null,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null
+                    }
+                },
+                {
+                    "name": "Chg_in_time",
+                    "semantic_type": "integer",
+                    "generator": "integer_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 1,
+                        "max": 100,
+                        "length": null,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null
+                    }
+                },
+                {
+                    "name": "Effective_Date",
+                    "semantic_type": "generic_date",
+                    "generator": "date_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": null,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": [
+                            "2020-01-01",
+                            "2021-01-01"
+                        ],
+                        "regex": null,
+                        "start_date": "2020-01-01T00:00:00",
+                        "end_date": "2025-12-31T00:00:00"
+                    }
+                },
+                {
+                    "name": "End_Date",
+                    "semantic_type": "end_date",
+                    "generator": "date_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": null,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": [
+                            "2020-01-01",
+                            "2021-01-01"
+                        ],
+                        "regex": null,
+                        "start_date": "2020-01-01T00:00:00",
+                        "end_date": "2025-12-31T00:00:00"
+                    }
+                },
+                {
+                    "name": "ICUIndicator",
+                    "semantic_type": "generic_string",
+                    "generator": "string_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 1,
+                        "max": 100,
+                        "length": null,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": [
+                            "0",
+                            "1"
+                        ],
+                        "regex": null
+                    }
+                }
+            ]
+        },
+        {
+            "sheet_name": "Standard_Charge_Master",
+            "is_empty": true,
+            "columns": []
+        },
+        {
+            "sheet_name": "marital_status",
+            "is_empty": false,
+            "columns": [
+                {
+                    "name": "Pat_Mar_Stat",
+                    "semantic_type": "generic_string",
+                    "generator": "string_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 1,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": [
+                            "value1",
+                            "value2"
+                        ],
+                        "regex": null,
+                        "min_length": 1
+                    }
+                },
+                {
+                    "name": "Pat_Mar_Stat_Desc",
+                    "semantic_type": "generic_string",
+                    "generator": "string_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 12,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": [
+                            "value1",
+                            "value2"
+                        ],
+                        "regex": null,
+                        "min_length": 1
+                    }
+                }
+            ]
+        },
+        {
+            "sheet_name": "provider",
+            "is_empty": false,
+            "columns": [
+                {
+                    "name": "Provider_ID",
+                    "semantic_type": "generic_identifier",
+                    "generator": "customer_id_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 1,
+                        "max": 100,
+                        "length": null,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null
+                    }
+                },
+                {
+                    "name": "FacilityNPI",
+                    "semantic_type": "integer",
+                    "generator": "integer_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 1,
+                        "max": 100,
+                        "length": null,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null
+                    }
+                },
+                {
+                    "name": "Provider_Zip",
+                    "semantic_type": "zip_code",
+                    "generator": "zip_code_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": "{seq:5}",
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 10,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": [
+                            "value1",
+                            "value2"
+                        ],
+                        "regex": "^\\d{5}$",
+                        "min_length": 1
+                    }
+                },
+                {
+                    "name": "Bed_Grp",
+                    "semantic_type": "integer",
+                    "generator": "integer_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 1,
+                        "max": 100,
+                        "length": null,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null
+                    }
+                },
+                {
+                    "name": "Bed_Grp_Desc",
+                    "semantic_type": "generic_string",
+                    "generator": "string_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 25,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": [
+                            "1",
+                            "2",
+                            "3",
+                            "4",
+                            "5"
+                        ],
+                        "regex": null,
+                        "min_length": 1
+                    }
+                },
+                {
+                    "name": "Teaching",
+                    "semantic_type": "generic_string",
+                    "generator": "string_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 14,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": [
+                            "value1",
+                            "value2"
+                        ],
+                        "regex": null,
+                        "min_length": 1
+                    }
+                },
+                {
+                    "name": "Urban_Rural",
+                    "semantic_type": "generic_string",
+                    "generator": "string_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 5,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": [
+                            "value1",
+                            "value2"
+                        ],
+                        "regex": null,
+                        "min_length": 1
+                    }
+                },
+                {
+                    "name": "State",
+                    "semantic_type": "state",
+                    "generator": "category_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 2,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null,
+                        "min_length": 1
+                    }
+                },
+                {
+                    "name": "Region",
+                    "semantic_type": "integer",
+                    "generator": "integer_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 1,
+                        "max": 100,
+                        "length": null,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null
+                    }
+                },
+                {
+                    "name": "Region_Desc",
+                    "semantic_type": "state",
+                    "generator": "category_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 20,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null,
+                        "min_length": 1
+                    }
+                },
+                {
+                    "name": "Geo_Division",
+                    "semantic_type": "integer",
+                    "generator": "integer_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 1,
+                        "max": 100,
+                        "length": null,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null
+                    }
+                },
+                {
+                    "name": "Geo_Division_Desc",
+                    "semantic_type": "generic_string",
+                    "generator": "string_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 10,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": [
+                            "value1",
+                            "value2"
+                        ],
+                        "regex": null,
+                        "min_length": 1
+                    }
+                },
+                {
+                    "name": "RCC",
+                    "semantic_type": "float",
+                    "generator": "float_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 0.0,
+                        "max": 100.0,
+                        "length": null,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null
+                    }
+                }
+            ]
+        },
+        {
+            "sheet_name": "provider_cbsa",
+            "is_empty": false,
+            "columns": [
+                {
+                    "name": "Provider_ID",
+                    "semantic_type": "generic_identifier",
+                    "generator": "customer_id_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 1,
+                        "max": 100,
+                        "length": null,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null
+                    }
+                },
+                {
+                    "name": "cbsa",
+                    "semantic_type": "generic_string",
+                    "generator": "string_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 20,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": [
+                            "value1",
+                            "value2"
+                        ],
+                        "regex": null,
+                        "min_length": 1
+                    }
+                },
+                {
+                    "name": "cbsa_res_ratio",
+                    "semantic_type": "float",
+                    "generator": "float_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 0.0,
+                        "max": 100.0,
+                        "length": null,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null
+                    }
+                }
+            ]
+        },
+        {
+            "sheet_name": "provider_county",
+            "is_empty": false,
+            "columns": [
+                {
+                    "name": "Provider_ID",
+                    "semantic_type": "generic_identifier",
+                    "generator": "customer_id_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 1,
+                        "max": 100,
+                        "length": null,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null
+                    }
+                },
+                {
+                    "name": "County",
+                    "semantic_type": "count",
+                    "generator": "integer_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 20,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": [
+                            "value1",
+                            "value2"
+                        ],
+                        "regex": null,
+                        "min_length": 1
+                    }
+                },
+                {
+                    "name": "county_res_ratio",
+                    "semantic_type": "count",
+                    "generator": "integer_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 0.0,
+                        "max": 100.0,
+                        "length": null,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null
+                    }
+                }
+            ]
+        },
+        {
+            "sheet_name": "ms_drg",
+            "is_empty": false,
+            "columns": [
+                {
+                    "name": "MS_DRG_id",
+                    "semantic_type": "generic_identifier",
+                    "generator": "customer_id_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 1,
+                        "max": 100,
+                        "length": null,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null
+                    }
+                },
+                {
+                    "name": "MS_DRG_code",
+                    "semantic_type": "generic_code",
+                    "generator": "code_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 1,
+                        "max": 100,
+                        "length": null,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null
+                    }
+                },
+                {
+                    "name": "MS_DRG_desc",
+                    "semantic_type": "generic_string",
+                    "generator": "string_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 150,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": [
+                            "value1",
+                            "value2"
+                        ],
+                        "regex": null,
+                        "min_length": 1
+                    }
+                },
+                {
+                    "name": "MS_DRG_MDC_code",
+                    "semantic_type": "generic_code",
+                    "generator": "code_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 1,
+                        "max": 100,
+                        "length": null,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null
+                    }
+                },
+                {
+                    "name": "MS_DRG_MDC_desc",
+                    "semantic_type": "generic_string",
+                    "generator": "string_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 100,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": [
+                            "value1",
+                            "value2"
+                        ],
+                        "regex": null,
+                        "min_length": 1
+                    }
+                },
+                {
+                    "name": "Effective_date",
+                    "semantic_type": "generic_date",
+                    "generator": "date_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": null,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": [
+                            "2020-01-01",
+                            "2021-01-01"
+                        ],
+                        "regex": null,
+                        "start_date": "2020-01-01T00:00:00",
+                        "end_date": "2025-12-31T00:00:00"
+                    }
+                },
+                {
+                    "name": "Expiration_date",
+                    "semantic_type": "generic_date",
+                    "generator": "date_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": null,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": [
+                            "2020-01-01",
+                            "2021-01-01"
+                        ],
+                        "regex": null,
+                        "start_date": "2020-01-01T00:00:00",
+                        "end_date": "2025-12-31T00:00:00"
+                    }
+                }
+            ]
+        },
+        {
+            "sheet_name": "patient_relation",
+            "is_empty": false,
+            "columns": [
+                {
+                    "name": "Pat_Rel_Code",
+                    "semantic_type": "generic_code",
+                    "generator": "code_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 1,
+                        "max": 100,
+                        "length": null,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null
+                    }
+                },
+                {
+                    "name": "Pat_Rel_Desc",
+                    "semantic_type": "generic_string",
+                    "generator": "string_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 20,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": [
+                            "value1",
+                            "value2"
+                        ],
+                        "regex": null,
+                        "min_length": 1
+                    }
+                }
+            ]
+        },
+        {
+            "sheet_name": "File Counts",
+            "is_empty": false,
+            "columns": [
+                {
+                    "name": "Filename",
+                    "semantic_type": "full_name",
+                    "generator": "name_generator",
+                    "unique": false,
+                    "nullable": false,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 100,
+                        "unique": false,
+                        "nullable": false,
+                        "allowed_values": [
+                            "value1",
+                            "value2"
+                        ],
+                        "regex": null,
+                        "min_length": 1
+                    }
+                },
+                {
+                    "name": "Record Count",
+                    "semantic_type": "count",
+                    "generator": "integer_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 50,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": [
+                            "value1",
+                            "value2"
+                        ],
+                        "regex": null,
+                        "min_length": 1
+                    }
+                }
+            ]
+        }
+    ],
+    "master_data": {
+        "table-relationship": {
+            "sheet_name": "Table-Relationship",
+            "columns": [
+                "File",
+                "Category",
+                "PrimaryKey",
+                "Relationship",
+                "Description"
+            ],
+            "data": [
+                {
+                    "file": "episodes",
+                    "category": "Patient Data Table",
+                    "primarykey": "Record_ID",
+                    "relationship": "one-one",
+                    "description": "The Episodes table contains the master record for the hospital visit including demographic and summary financial data. The table below describes the data elements available."
+                },
+                {
+                    "file": "cpt",
+                    "category": "Patient Data Table",
+                    "primarykey": "Record_ID,procedure_order",
+                    "relationship": "1-M",
+                    "description": "The CPT table contains the procedure codes for each hospital visit. The table below describes the data elements available."
+                },
+                {
+                    "file": "procedures",
+                    "category": "Patient Data Table",
+                    "primarykey": "Record_ID,Procedure_order",
+                    "relationship": "1-M",
+                    "description": "The Procedures table contains the procedure codes for each hospital visit. The table below describes the data elements available."
+                },
+                {
+                    "file": "patient_detail",
+                    "category": "Patient Data Table",
+                    "primarykey": "Record_ID",
+                    "relationship": "one-one",
+                    "description": "The patient_detail table contains the demographics information for each patient. The table below describes the data elements available."
+                },
+                {
+                    "file": "diagnoses",
+                    "category": "Patient Data Table",
+                    "primarykey": "Record_ID,diagnosis_order,ICD_DIAGNOSIS_CODE, CODE_TYPE ",
+                    "relationship": "1-M",
+                    "description": "The Diagnosis table contains the diagnosis codes for each hospital visit. The table below describes the data elements available."
+                },
+                {
+                    "file": "payers",
+                    "category": "Patient Data Table",
+                    "primarykey": "Record_ID,payer_order",
+                    "relationship": "1-M",
+                    "description": "The Payers table contains the payers for each patient visit. The table below describes the data elements available. Payers and insurance plan description provide similar information. In general, insurance plan provides more detail than payer, however, some patients may only have one field populated"
+                },
+                {
+                    "file": "cpt_code",
+                    "category": "Master",
+                    "primarykey": "cpt_code",
+                    "relationship": "one-one",
+                    "description": "The CPT code table contains the master list of CPT codes and descriptions. This table can link to the CPT patient data table to obtain the descriptions of the CPT codes."
+                },
+                {
+                    "file": "cpt_modifier",
+                    "category": "Master",
+                    "primarykey": "CPT_modifier_code(Unique Key)",
+                    "relationship": "1-M",
+                    "description": "The CPT_Modifier table contains the master list of CPT modifier codes and descriptions. This table can link to the CPT_modifier, CPT_modifier2, and CPT_modifier3 fields. The table below describes the data elements available"
+                },
+                {
+                    "file": "employment_status",
+                    "category": "Master",
+                    "primarykey": "emp_st_code",
+                    "relationship": "one-one",
+                    "description": "The Employment_Status table contains the master list of descriptions for patient employment status. The Employment_Status table links to the Episode and Payer patient data tables."
+                },
+                {
+                    "file": "dtl_charges",
+                    "category": "Patient Data Table",
+                    "primarykey": null,
+                    "relationship": "1-M",
+                    "description": "The Dtl_Charges table contains the detail charge records for each hospital visit. The table below describes the data elements available."
+                },
+                {
+                    "file": "charge_master",
+                    "category": "Master",
+                    "primarykey": "Charge_Id",
+                    "relationship": "one-one",
+                    "description": "The Chargemaster table contains the charge description master (CDM) for all clients. This table includes information the charge code and description as well as the charge and cost information for all billable goods and services for each hospital. The Chargemaster table links to the DtlCharge patient data table. The table below describes the data elements available."
+                },
+                {
+                    "file": "standard_charge_master",
+                    "category": "Master",
+                    "primarykey": "cdm_std_id",
+                    "relationship": "one-one",
+                    "description": "The Standard_Charge_Master table contains the master list of hospital charge description masters, including the version. The Standard_Charge_Master table links to the Charge_Master table. The master CDM data is available for approximately 50 percent of the hospitals. The table below describes the data elements available."
+                },
+                {
+                    "file": "marital_status",
+                    "category": "Master",
+                    "primarykey": "Pat_mar_stat",
+                    "relationship": "one-one",
+                    "description": "The Marital_Status table contains the master list of descriptions for patient marital status codes. The Marital_Status table links to the Episode patient data table."
+                },
+                {
+                    "file": "provider",
+                    "category": "Master",
+                    "primarykey": "ProviderId",
+                    "relationship": "one-one",
+                    "description": "The Provider table contains the master list of facilities submitting data as well as their characteristics. The Provider table links to other master tables and patient data tables. The table below describes the data elements available"
+                },
+                {
+                    "file": "provider_cbsa",
+                    "category": "Master",
+                    "primarykey": "ProviderId,cbsa",
+                    "relationship": "one-one",
+                    "description": "The provider_cbsa table contains the cbsa information for all the provider id. The table below describes the data elements available."
+                },
+                {
+                    "file": "provider_county",
+                    "category": "Master",
+                    "primarykey": "ProviderId,county",
+                    "relationship": "one-one",
+                    "description": "The provider_county table contains the county information for all the provider id. The table below describes the data elements available."
+                },
+                {
+                    "file": "ms_drg",
+                    "category": "Master",
+                    "primarykey": "MS_DRG_id",
+                    "relationship": "one-one",
+                    "description": "The MS_DRG table contains the master list of CMS Medicare Severity – Diagnosis Related Groups (MS-DRG) codes. The MS_DRG table links to the Episodes patient data table. The table below describes the data elements available."
+                },
+                {
+                    "file": "patient_relation",
+                    "category": "Master",
+                    "primarykey": "Pat_rel_code",
+                    "relationship": "one-one",
+                    "description": "The Patient_Relation table contains the master list of descriptions for patient relationship to the insured. The Patient_Relation table links to the Payers patient data table."
+                }
+            ]
+        }
+    },
+    "blueprint_id": "ab05b82d-5604-41d5-a433-ba0252d640a3"
+}

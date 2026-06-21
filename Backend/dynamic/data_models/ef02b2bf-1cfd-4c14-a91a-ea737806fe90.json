@@ -1,0 +1,82 @@
+{
+    "source_blueprint_id": "7b203339-e20e-494e-b97c-e2ef13990d04",
+    "filename": "Universal_Healthcare_DD_Test.xlsx",
+    "entities": {
+        "Table-Relationship": {
+            "entity_name": "Table-Relationship",
+            "primary_key": null,
+            "relationships": [],
+            "estimated_count": 100,
+            "dependencies": [],
+            "distribution": {
+                "type": "Uniform",
+                "parameters": {}
+            }
+        },
+        "Patients": {
+            "entity_name": "Patients",
+            "primary_key": null,
+            "relationships": [],
+            "estimated_count": 100,
+            "dependencies": [],
+            "distribution": {
+                "type": "Uniform",
+                "parameters": {}
+            }
+        },
+        "Visits": {
+            "entity_name": "Visits",
+            "primary_key": null,
+            "relationships": [],
+            "estimated_count": 100,
+            "dependencies": [],
+            "distribution": {
+                "type": "Uniform",
+                "parameters": {}
+            }
+        },
+        "Providers": {
+            "entity_name": "Providers",
+            "primary_key": null,
+            "relationships": [],
+            "estimated_count": 100,
+            "dependencies": [],
+            "distribution": {
+                "type": "Uniform",
+                "parameters": {}
+            }
+        },
+        "Claims": {
+            "entity_name": "Claims",
+            "primary_key": null,
+            "relationships": [],
+            "estimated_count": 100,
+            "dependencies": [],
+            "distribution": {
+                "type": "Uniform",
+                "parameters": {}
+            }
+        },
+        "Payments": {
+            "entity_name": "Payments",
+            "primary_key": null,
+            "relationships": [],
+            "estimated_count": 100,
+            "dependencies": [],
+            "distribution": {
+                "type": "Uniform",
+                "parameters": {}
+            }
+        }
+    },
+    "relationships": [],
+    "parent_child_mappings": {
+        "Table-Relationship": [],
+        "Patients": [],
+        "Visits": [],
+        "Providers": [],
+        "Claims": [],
+        "Payments": []
+    },
+    "model_id": "ef02b2bf-1cfd-4c14-a91a-ea737806fe90"
+}

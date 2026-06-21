@@ -1,0 +1,1476 @@
+{
+    "source_schema_id": "5162cd53-374f-4cf2-870a-d8122cfe2b48",
+    "filename": "HR_Employee_DD.xlsx",
+    "file_type": "excel_specification",
+    "sheets": [
+        {
+            "sheet_name": "Departments",
+            "is_empty": false,
+            "columns": [
+                {
+                    "name": "Department_ID",
+                    "semantic_type": "category",
+                    "generator": "category_generator",
+                    "unique": true,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 1,
+                        "max": 100,
+                        "length": null,
+                        "unique": true,
+                        "nullable": true,
+                        "allowed_values": [
+                            "1",
+                            "2",
+                            "3"
+                        ],
+                        "regex": null,
+                        "categories": [
+                            "1",
+                            "2",
+                            "3"
+                        ]
+                    },
+                    "description": "Unique identifier for each department.",
+                    "confidence": 1.0,
+                    "source": "Generic"
+                },
+                {
+                    "name": "Department_Name",
+                    "semantic_type": "category",
+                    "generator": "category_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 50,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": [
+                            "Engineering",
+                            "Sales",
+                            "HR",
+                            "Finance",
+                            "Marketing"
+                        ],
+                        "regex": null,
+                        "min_length": 1,
+                        "categories": [
+                            "Engineering",
+                            "Sales",
+                            "HR",
+                            "Finance",
+                            "Marketing"
+                        ]
+                    },
+                    "description": "Name of the department, e.g. Engineering, Sales, HR, Finance, Marketing.",
+                    "confidence": 0.85,
+                    "source": "Generic"
+                },
+                {
+                    "name": "Department_Head_Name",
+                    "semantic_type": "PERSON_NAME",
+                    "generator": "name_generator",
+                    "unique": false,
+                    "nullable": false,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 100,
+                        "unique": false,
+                        "nullable": false,
+                        "allowed_values": null,
+                        "regex": null,
+                        "min_length": 1
+                    },
+                    "description": "Full name of the person heading the department.",
+                    "confidence": 0.85,
+                    "source": "Generic"
+                },
+                {
+                    "name": "Location",
+                    "semantic_type": "category",
+                    "generator": "string_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 50,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null,
+                        "min_length": 1
+                    },
+                    "description": "City where the department is based.",
+                    "confidence": 1.0,
+                    "source": "Generic"
+                }
+            ]
+        },
+        {
+            "sheet_name": "Employees",
+            "is_empty": false,
+            "columns": [
+                {
+                    "name": "Employee_ID",
+                    "semantic_type": "CUSTOMER_ID",
+                    "generator": "employee_id_generator",
+                    "unique": true,
+                    "nullable": false,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 1,
+                        "max": 100,
+                        "length": null,
+                        "unique": true,
+                        "nullable": false,
+                        "allowed_values": null,
+                        "regex": null
+                    },
+                    "description": "Unique identifier for each employee.",
+                    "confidence": 0.95,
+                    "source": "Generic"
+                },
+                {
+                    "name": "Employee_Code",
+                    "semantic_type": "pattern",
+                    "generator": "pattern_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": "EMP-XXXXX",
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 15,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null,
+                        "min_length": 1,
+                        "pattern_value": "EMP-XXXXX",
+                        "seq_start": 1001
+                    },
+                    "description": "Internal employee code in the format EMP-XXXXX.",
+                    "confidence": 1.0,
+                    "source": "Generic"
+                },
+                {
+                    "name": "Employee_Name",
+                    "semantic_type": "PERSON_NAME",
+                    "generator": "name_generator",
+                    "unique": false,
+                    "nullable": false,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 100,
+                        "unique": false,
+                        "nullable": false,
+                        "allowed_values": null,
+                        "regex": null,
+                        "min_length": 1
+                    },
+                    "description": "Full name of the employee.",
+                    "confidence": 0.85,
+                    "source": "Generic"
+                },
+                {
+                    "name": "Email_Address",
+                    "semantic_type": "EMAIL",
+                    "generator": "email_generator",
+                    "unique": true,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 100,
+                        "unique": true,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null,
+                        "min_length": 1
+                    },
+                    "description": "Employee's official email address.",
+                    "confidence": 0.95,
+                    "source": "Generic"
+                },
+                {
+                    "name": "Phone_Number",
+                    "semantic_type": "PHONE",
+                    "generator": "phone_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 15,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null,
+                        "min_length": 1
+                    },
+                    "description": "Employee's contact phone number.",
+                    "confidence": 0.9,
+                    "source": "Generic"
+                },
+                {
+                    "name": "Department_ID",
+                    "semantic_type": "category",
+                    "generator": "category_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 1,
+                        "max": 100,
+                        "length": null,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": [
+                            "1",
+                            "2",
+                            "3"
+                        ],
+                        "regex": null,
+                        "categories": [
+                            "1",
+                            "2",
+                            "3"
+                        ]
+                    },
+                    "description": "Foreign key referencing the Departments table.",
+                    "confidence": 1.0,
+                    "source": "Generic"
+                },
+                {
+                    "name": "Job_Title",
+                    "semantic_type": "category",
+                    "generator": "string_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 100,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null,
+                        "min_length": 1
+                    },
+                    "description": "Employee's current job title.",
+                    "confidence": 1.0,
+                    "source": "Generic"
+                },
+                {
+                    "name": "Employment_Type",
+                    "semantic_type": "category",
+                    "generator": "category_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 1,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": [
+                            "1",
+                            "2",
+                            "3",
+                            "4"
+                        ],
+                        "regex": null,
+                        "min_length": 1,
+                        "categories": [
+                            "1",
+                            "2",
+                            "3",
+                            "4"
+                        ]
+                    },
+                    "description": "Type of employment. 1=Full-time, 2=Part-time, 3=Contract, 4=Intern.",
+                    "confidence": 1.0,
+                    "source": "Generic"
+                },
+                {
+                    "name": "Date_of_Joining",
+                    "semantic_type": "category",
+                    "generator": "category_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "length": null,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null,
+                        "start_date": "2020-01-01T00:00:00",
+                        "end_date": "2025-12-31T00:00:00"
+                    },
+                    "description": "Date the employee joined the company.",
+                    "confidence": 0.9,
+                    "source": "Generic"
+                },
+                {
+                    "name": "Date_of_Exit",
+                    "semantic_type": "category",
+                    "generator": "category_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "length": null,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null,
+                        "start_date": "2020-01-01T00:00:00",
+                        "end_date": "2025-12-31T00:00:00"
+                    },
+                    "description": "Date the employee left the company, if applicable.",
+                    "confidence": 0.9,
+                    "source": "Generic"
+                }
+            ]
+        },
+        {
+            "sheet_name": "Bank_Details",
+            "is_empty": false,
+            "columns": [
+                {
+                    "name": "Bank_Detail_ID",
+                    "semantic_type": "faker",
+                    "generator": "generic_string_generator",
+                    "unique": true,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 1,
+                        "max": 100,
+                        "length": null,
+                        "unique": true,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null
+                    },
+                    "description": "Unique identifier for each bank detail record.",
+                    "confidence": 1.0,
+                    "source": "Generic"
+                },
+                {
+                    "name": "Employee_ID",
+                    "semantic_type": "CUSTOMER_ID",
+                    "generator": "employee_id_generator",
+                    "unique": true,
+                    "nullable": false,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 1,
+                        "max": 100,
+                        "length": null,
+                        "unique": true,
+                        "nullable": false,
+                        "allowed_values": null,
+                        "regex": null
+                    },
+                    "description": "Foreign key referencing the Employees table. Each employee has exactly one bank detail record.",
+                    "confidence": 0.95,
+                    "source": "Generic"
+                },
+                {
+                    "name": "Bank_Name",
+                    "semantic_type": "category",
+                    "generator": "category_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 100,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": [
+                            "HDFC Bank",
+                            "ICICI Bank",
+                            "State Bank of India",
+                            "Axis Bank",
+                            "Kotak Mahindra Bank"
+                        ],
+                        "regex": null,
+                        "min_length": 1,
+                        "categories": [
+                            "HDFC Bank",
+                            "ICICI Bank",
+                            "State Bank of India",
+                            "Axis Bank",
+                            "Kotak Mahindra Bank"
+                        ]
+                    },
+                    "description": "Name of the employee's bank, e.g. HDFC Bank, ICICI Bank, State Bank of India, Axis Bank, Kotak Mahindra Bank.",
+                    "confidence": 0.85,
+                    "source": "Generic"
+                },
+                {
+                    "name": "Account_Number_Masked",
+                    "semantic_type": "category",
+                    "generator": "string_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 20,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null,
+                        "min_length": 1
+                    },
+                    "description": "Masked bank account number on file.",
+                    "confidence": 1.0,
+                    "source": "Generic"
+                },
+                {
+                    "name": "IFSC_Code",
+                    "semantic_type": "category",
+                    "generator": "string_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 11,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null,
+                        "min_length": 1
+                    },
+                    "description": "Bank branch IFSC code.",
+                    "confidence": 1.0,
+                    "source": "Generic"
+                }
+            ]
+        },
+        {
+            "sheet_name": "Payroll",
+            "is_empty": false,
+            "columns": [
+                {
+                    "name": "Payroll_ID",
+                    "semantic_type": "AMOUNT",
+                    "generator": "currency_generator",
+                    "unique": true,
+                    "nullable": true,
+                    "pattern": "PAYR{seq:3}",
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 1,
+                        "max": 100,
+                        "length": null,
+                        "unique": true,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": "^PAYR\\d{3}$"
+                    },
+                    "description": "Unique identifier for each payroll record.",
+                    "confidence": 0.98,
+                    "source": "Generic"
+                },
+                {
+                    "name": "Employee_ID",
+                    "semantic_type": "CUSTOMER_ID",
+                    "generator": "employee_id_generator",
+                    "unique": true,
+                    "nullable": false,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 1,
+                        "max": 100,
+                        "length": null,
+                        "unique": true,
+                        "nullable": false,
+                        "allowed_values": null,
+                        "regex": null
+                    },
+                    "description": "Foreign key referencing the Employees table.",
+                    "confidence": 0.95,
+                    "source": "Generic"
+                },
+                {
+                    "name": "Pay_Period",
+                    "semantic_type": "AMOUNT",
+                    "generator": "currency_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 10,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null,
+                        "min_length": 1
+                    },
+                    "description": "The month and year this payroll run covers, e.g. 2025-06.",
+                    "confidence": 0.98,
+                    "source": "Generic"
+                },
+                {
+                    "name": "Basic_Salary",
+                    "semantic_type": "AMOUNT",
+                    "generator": "currency_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 0.0,
+                        "max": 100.0,
+                        "length": null,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null
+                    },
+                    "description": "Employee's basic salary for the pay period.",
+                    "confidence": 0.98,
+                    "source": "Generic"
+                },
+                {
+                    "name": "Tax_Deduction",
+                    "semantic_type": "AMOUNT",
+                    "generator": "currency_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 0.0,
+                        "max": 100.0,
+                        "length": null,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null
+                    },
+                    "description": "Tax amount deducted for the pay period.",
+                    "confidence": 0.98,
+                    "source": "Generic"
+                },
+                {
+                    "name": "Bonus_Amount",
+                    "semantic_type": "AMOUNT",
+                    "generator": "currency_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 0.0,
+                        "max": 100.0,
+                        "length": null,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null
+                    },
+                    "description": "Bonus amount paid for the pay period, if any.",
+                    "confidence": 0.98,
+                    "source": "Generic"
+                },
+                {
+                    "name": "Net_Salary",
+                    "semantic_type": "AMOUNT",
+                    "generator": "currency_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 0.0,
+                        "max": 100.0,
+                        "length": null,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null
+                    },
+                    "description": "Basic salary minus tax deduction plus bonus amount.",
+                    "confidence": 0.98,
+                    "source": "Generic"
+                }
+            ]
+        },
+        {
+            "sheet_name": "Attendance",
+            "is_empty": false,
+            "columns": [
+                {
+                    "name": "Attendance_ID",
+                    "semantic_type": "faker",
+                    "generator": "generic_string_generator",
+                    "unique": true,
+                    "nullable": true,
+                    "pattern": "ATTE{seq:3}",
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 1,
+                        "max": 100,
+                        "length": null,
+                        "unique": true,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": "^ATTE\\d{3}$"
+                    },
+                    "description": "Unique identifier for each attendance record.",
+                    "confidence": 1.0,
+                    "source": "Generic"
+                },
+                {
+                    "name": "Employee_ID",
+                    "semantic_type": "CUSTOMER_ID",
+                    "generator": "employee_id_generator",
+                    "unique": true,
+                    "nullable": false,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 1,
+                        "max": 100,
+                        "length": null,
+                        "unique": true,
+                        "nullable": false,
+                        "allowed_values": null,
+                        "regex": null
+                    },
+                    "description": "Foreign key referencing the Employees table.",
+                    "confidence": 0.95,
+                    "source": "Generic"
+                },
+                {
+                    "name": "Attendance_Date",
+                    "semantic_type": "category",
+                    "generator": "category_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "length": null,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null,
+                        "start_date": "2020-01-01T00:00:00",
+                        "end_date": "2025-12-31T00:00:00"
+                    },
+                    "description": "Date of the attendance record.",
+                    "confidence": 0.9,
+                    "source": "Generic"
+                },
+                {
+                    "name": "Status",
+                    "semantic_type": "category",
+                    "generator": "category_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 1,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": [
+                            "1",
+                            "2",
+                            "3",
+                            "4"
+                        ],
+                        "regex": null,
+                        "min_length": 1,
+                        "categories": [
+                            "1",
+                            "2",
+                            "3",
+                            "4"
+                        ]
+                    },
+                    "description": "Attendance status. 1=Present, 2=Absent, 3=Half-day, 4=On Leave.",
+                    "confidence": 1.0,
+                    "source": "Generic"
+                }
+            ]
+        },
+        {
+            "sheet_name": "Leave_Requests",
+            "is_empty": false,
+            "columns": [
+                {
+                    "name": "Leave_ID",
+                    "semantic_type": "faker",
+                    "generator": "generic_string_generator",
+                    "unique": true,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 1,
+                        "max": 100,
+                        "length": null,
+                        "unique": true,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null
+                    },
+                    "description": "Unique identifier for each leave request.",
+                    "confidence": 1.0,
+                    "source": "Generic"
+                },
+                {
+                    "name": "Employee_ID",
+                    "semantic_type": "CUSTOMER_ID",
+                    "generator": "employee_id_generator",
+                    "unique": true,
+                    "nullable": false,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 1,
+                        "max": 100,
+                        "length": null,
+                        "unique": true,
+                        "nullable": false,
+                        "allowed_values": null,
+                        "regex": null
+                    },
+                    "description": "Foreign key referencing the Employees table.",
+                    "confidence": 0.95,
+                    "source": "Generic"
+                },
+                {
+                    "name": "Leave_Type",
+                    "semantic_type": "category",
+                    "generator": "category_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 1,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": [
+                            "1",
+                            "2",
+                            "3",
+                            "4",
+                            "5"
+                        ],
+                        "regex": null,
+                        "min_length": 1,
+                        "categories": [
+                            "1",
+                            "2",
+                            "3",
+                            "4",
+                            "5"
+                        ]
+                    },
+                    "description": "Type of leave. 1=Sick, 2=Casual, 3=Earned, 4=Maternity, 5=Paternity.",
+                    "confidence": 1.0,
+                    "source": "Generic"
+                },
+                {
+                    "name": "Start_Date",
+                    "semantic_type": "category",
+                    "generator": "category_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "length": null,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null,
+                        "start_date": "2020-01-01T00:00:00",
+                        "end_date": "2025-12-31T00:00:00"
+                    },
+                    "description": "First date of the leave period.",
+                    "confidence": 0.9,
+                    "source": "Generic"
+                },
+                {
+                    "name": "End_Date",
+                    "semantic_type": "category",
+                    "generator": "category_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "length": null,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null,
+                        "start_date": "2020-01-01T00:00:00",
+                        "end_date": "2025-12-31T00:00:00"
+                    },
+                    "description": "Last date of the leave period.",
+                    "confidence": 0.9,
+                    "source": "Generic"
+                },
+                {
+                    "name": "Leave_Status",
+                    "semantic_type": "category",
+                    "generator": "category_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 1,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": [
+                            "1",
+                            "2",
+                            "3"
+                        ],
+                        "regex": null,
+                        "min_length": 1,
+                        "categories": [
+                            "1",
+                            "2",
+                            "3"
+                        ]
+                    },
+                    "description": "Status of the leave request. 1=Pending, 2=Approved, 3=Rejected.",
+                    "confidence": 1.0,
+                    "source": "Generic"
+                },
+                {
+                    "name": "Approved_By_Name",
+                    "semantic_type": "PERSON_NAME",
+                    "generator": "name_generator",
+                    "unique": false,
+                    "nullable": false,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 100,
+                        "unique": false,
+                        "nullable": false,
+                        "allowed_values": null,
+                        "regex": null,
+                        "min_length": 1
+                    },
+                    "description": "Full name of the manager who approved or rejected the request.",
+                    "confidence": 0.85,
+                    "source": "Generic"
+                }
+            ]
+        },
+        {
+            "sheet_name": "Performance_Reviews",
+            "is_empty": false,
+            "columns": [
+                {
+                    "name": "Review_ID",
+                    "semantic_type": "faker",
+                    "generator": "generic_string_generator",
+                    "unique": true,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 1,
+                        "max": 100,
+                        "length": null,
+                        "unique": true,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null
+                    },
+                    "description": "Unique identifier for each performance review.",
+                    "confidence": 1.0,
+                    "source": "Generic"
+                },
+                {
+                    "name": "Employee_ID",
+                    "semantic_type": "CUSTOMER_ID",
+                    "generator": "employee_id_generator",
+                    "unique": true,
+                    "nullable": false,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 1,
+                        "max": 100,
+                        "length": null,
+                        "unique": true,
+                        "nullable": false,
+                        "allowed_values": null,
+                        "regex": null
+                    },
+                    "description": "Foreign key referencing the Employees table.",
+                    "confidence": 0.95,
+                    "source": "Generic"
+                },
+                {
+                    "name": "Review_Period",
+                    "semantic_type": "category",
+                    "generator": "string_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 10,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null,
+                        "min_length": 1
+                    },
+                    "description": "The quarter this review covers, e.g. 2025-Q2.",
+                    "confidence": 1.0,
+                    "source": "Generic"
+                },
+                {
+                    "name": "Reviewer_Name",
+                    "semantic_type": "PERSON_NAME",
+                    "generator": "name_generator",
+                    "unique": false,
+                    "nullable": false,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 100,
+                        "unique": false,
+                        "nullable": false,
+                        "allowed_values": null,
+                        "regex": null,
+                        "min_length": 1
+                    },
+                    "description": "Full name of the manager conducting the review.",
+                    "confidence": 0.85,
+                    "source": "Generic"
+                },
+                {
+                    "name": "Review_Score",
+                    "semantic_type": "numeric",
+                    "generator": "string_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 1,
+                        "max": 5,
+                        "length": null,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null
+                    },
+                    "description": "Overall performance score, ranging from 1 to 5.",
+                    "confidence": 1.0,
+                    "source": "Generic"
+                },
+                {
+                    "name": "Review_Comments",
+                    "semantic_type": "category",
+                    "generator": "string_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 255,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null,
+                        "min_length": 1,
+                        "formula": "Free-text comments left by the reviewer"
+                    },
+                    "description": "Free-text comments left by the reviewer.",
+                    "confidence": 1.0,
+                    "source": "Generic"
+                }
+            ]
+        },
+        {
+            "sheet_name": "Training_Records",
+            "is_empty": false,
+            "columns": [
+                {
+                    "name": "Training_ID",
+                    "semantic_type": "faker",
+                    "generator": "generic_string_generator",
+                    "unique": true,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 1,
+                        "max": 100,
+                        "length": null,
+                        "unique": true,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null
+                    },
+                    "description": "Unique identifier for each training record.",
+                    "confidence": 1.0,
+                    "source": "Generic"
+                },
+                {
+                    "name": "Employee_ID",
+                    "semantic_type": "CUSTOMER_ID",
+                    "generator": "employee_id_generator",
+                    "unique": true,
+                    "nullable": false,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 1,
+                        "max": 100,
+                        "length": null,
+                        "unique": true,
+                        "nullable": false,
+                        "allowed_values": null,
+                        "regex": null
+                    },
+                    "description": "Foreign key referencing the Employees table.",
+                    "confidence": 0.95,
+                    "source": "Generic"
+                },
+                {
+                    "name": "Course_Name",
+                    "semantic_type": "PERSON_NAME",
+                    "generator": "name_generator",
+                    "unique": false,
+                    "nullable": false,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 100,
+                        "unique": false,
+                        "nullable": false,
+                        "allowed_values": null,
+                        "regex": null,
+                        "min_length": 1
+                    },
+                    "description": "Name of the training course taken.",
+                    "confidence": 0.85,
+                    "source": "Generic"
+                },
+                {
+                    "name": "Training_Provider",
+                    "semantic_type": "category",
+                    "generator": "category_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 100,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": [
+                            "Coursera",
+                            "Udemy",
+                            "LinkedIn Learning",
+                            "internal L&D team"
+                        ],
+                        "regex": null,
+                        "min_length": 1,
+                        "categories": [
+                            "Coursera",
+                            "Udemy",
+                            "LinkedIn Learning",
+                            "internal L&D team"
+                        ]
+                    },
+                    "description": "Organization providing the training, e.g. Coursera, Udemy, LinkedIn Learning, internal L&D team.",
+                    "confidence": 1.0,
+                    "source": "Generic"
+                },
+                {
+                    "name": "Start_Date",
+                    "semantic_type": "category",
+                    "generator": "category_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "length": null,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null,
+                        "start_date": "2020-01-01T00:00:00",
+                        "end_date": "2025-12-31T00:00:00"
+                    },
+                    "description": "Date the training started.",
+                    "confidence": 0.9,
+                    "source": "Generic"
+                },
+                {
+                    "name": "Completion_Date",
+                    "semantic_type": "category",
+                    "generator": "category_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "length": null,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null,
+                        "start_date": "2020-01-01T00:00:00",
+                        "end_date": "2025-12-31T00:00:00"
+                    },
+                    "description": "Date the training was completed.",
+                    "confidence": 0.9,
+                    "source": "Generic"
+                },
+                {
+                    "name": "Certification_Status",
+                    "semantic_type": "category",
+                    "generator": "category_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 1,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": [
+                            "1",
+                            "2",
+                            "3"
+                        ],
+                        "regex": null,
+                        "min_length": 1,
+                        "categories": [
+                            "1",
+                            "2",
+                            "3"
+                        ]
+                    },
+                    "description": "Status of certification. 1=Completed, 2=In Progress, 3=Not Started.",
+                    "confidence": 1.0,
+                    "source": "Generic"
+                }
+            ]
+        },
+        {
+            "sheet_name": "Recruitment",
+            "is_empty": false,
+            "columns": [
+                {
+                    "name": "Application_ID",
+                    "semantic_type": "faker",
+                    "generator": "generic_string_generator",
+                    "unique": true,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 1,
+                        "max": 100,
+                        "length": null,
+                        "unique": true,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null
+                    },
+                    "description": "Unique identifier for each job application.",
+                    "confidence": 1.0,
+                    "source": "Generic"
+                },
+                {
+                    "name": "Candidate_Name",
+                    "semantic_type": "DATE",
+                    "generator": "date_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "length": 100,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null,
+                        "min_length": 1
+                    },
+                    "description": "Full name of the job candidate.",
+                    "confidence": 0.9,
+                    "source": "Generic"
+                },
+                {
+                    "name": "Position_Applied",
+                    "semantic_type": "category",
+                    "generator": "string_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 100,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null,
+                        "min_length": 1
+                    },
+                    "description": "Job title the candidate applied for.",
+                    "confidence": 1.0,
+                    "source": "Generic"
+                },
+                {
+                    "name": "Department_ID",
+                    "semantic_type": "category",
+                    "generator": "category_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 1,
+                        "max": 100,
+                        "length": null,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": [
+                            "1",
+                            "2",
+                            "3"
+                        ],
+                        "regex": null,
+                        "categories": [
+                            "1",
+                            "2",
+                            "3"
+                        ]
+                    },
+                    "description": "Foreign key referencing the Departments table.",
+                    "confidence": 1.0,
+                    "source": "Generic"
+                },
+                {
+                    "name": "Application_Date",
+                    "semantic_type": "category",
+                    "generator": "category_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "length": null,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null,
+                        "start_date": "2020-01-01T00:00:00",
+                        "end_date": "2025-12-31T00:00:00"
+                    },
+                    "description": "Date the application was submitted.",
+                    "confidence": 0.9,
+                    "source": "Generic"
+                },
+                {
+                    "name": "Interview_Date",
+                    "semantic_type": "category",
+                    "generator": "category_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "length": null,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null,
+                        "start_date": "2020-01-01T00:00:00",
+                        "end_date": "2025-12-31T00:00:00"
+                    },
+                    "description": "Date the candidate was interviewed.",
+                    "confidence": 0.9,
+                    "source": "Generic"
+                },
+                {
+                    "name": "Application_Status",
+                    "semantic_type": "category",
+                    "generator": "category_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 1,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": [
+                            "1",
+                            "2",
+                            "3",
+                            "4",
+                            "5",
+                            "6"
+                        ],
+                        "regex": null,
+                        "min_length": 1,
+                        "categories": [
+                            "1",
+                            "2",
+                            "3",
+                            "4",
+                            "5",
+                            "6"
+                        ]
+                    },
+                    "description": "Status of the application. 1=Applied, 2=Shortlisted, 3=Interviewed, 4=Offered, 5=Rejected, 6=Hired.",
+                    "confidence": 1.0,
+                    "source": "Generic"
+                }
+            ]
+        }
+    ],
+    "master_data": {},
+    "blueprint_id": "d54bbe59-d6b2-481c-b6ff-10b06eef7cf4"
+}

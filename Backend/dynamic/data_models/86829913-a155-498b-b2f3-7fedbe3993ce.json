@@ -1,0 +1,238 @@
+{
+    "source_blueprint_id": "7ee0f804-f6e1-460f-ba69-9517417dc841",
+    "filename": "Finthrive DD.xlsx",
+    "entities": {
+        "Table-Relationship": {
+            "entity_name": "Table-Relationship",
+            "primary_key": null,
+            "relationships": [],
+            "estimated_count": 100,
+            "dependencies": [],
+            "distribution": {
+                "type": "Uniform",
+                "parameters": {}
+            }
+        },
+        "Episodes": {
+            "entity_name": "Episodes",
+            "primary_key": null,
+            "relationships": [],
+            "estimated_count": 100,
+            "dependencies": [],
+            "distribution": {
+                "type": "Uniform",
+                "parameters": {}
+            }
+        },
+        "CPT": {
+            "entity_name": "CPT",
+            "primary_key": null,
+            "relationships": [],
+            "estimated_count": 100,
+            "dependencies": [],
+            "distribution": {
+                "type": "Uniform",
+                "parameters": {}
+            }
+        },
+        "procedures ": {
+            "entity_name": "procedures ",
+            "primary_key": null,
+            "relationships": [],
+            "estimated_count": 100,
+            "dependencies": [],
+            "distribution": {
+                "type": "Uniform",
+                "parameters": {}
+            }
+        },
+        "diagnoses": {
+            "entity_name": "diagnoses",
+            "primary_key": null,
+            "relationships": [],
+            "estimated_count": 100,
+            "dependencies": [],
+            "distribution": {
+                "type": "Uniform",
+                "parameters": {}
+            }
+        },
+        "payers": {
+            "entity_name": "payers",
+            "primary_key": null,
+            "relationships": [],
+            "estimated_count": 100,
+            "dependencies": [],
+            "distribution": {
+                "type": "Uniform",
+                "parameters": {}
+            }
+        },
+        "cpt_code": {
+            "entity_name": "cpt_code",
+            "primary_key": null,
+            "relationships": [],
+            "estimated_count": 100,
+            "dependencies": [],
+            "distribution": {
+                "type": "Uniform",
+                "parameters": {}
+            }
+        },
+        "cpt_modifier": {
+            "entity_name": "cpt_modifier",
+            "primary_key": null,
+            "relationships": [],
+            "estimated_count": 100,
+            "dependencies": [],
+            "distribution": {
+                "type": "Uniform",
+                "parameters": {}
+            }
+        },
+        "employment_status": {
+            "entity_name": "employment_status",
+            "primary_key": null,
+            "relationships": [],
+            "estimated_count": 100,
+            "dependencies": [],
+            "distribution": {
+                "type": "Uniform",
+                "parameters": {}
+            }
+        },
+        "dtl_charges": {
+            "entity_name": "dtl_charges",
+            "primary_key": null,
+            "relationships": [],
+            "estimated_count": 100,
+            "dependencies": [],
+            "distribution": {
+                "type": "Uniform",
+                "parameters": {}
+            }
+        },
+        "charge_master ": {
+            "entity_name": "charge_master ",
+            "primary_key": null,
+            "relationships": [],
+            "estimated_count": 100,
+            "dependencies": [],
+            "distribution": {
+                "type": "Uniform",
+                "parameters": {}
+            }
+        },
+        "Standard_Charge_Master": {
+            "entity_name": "Standard_Charge_Master",
+            "primary_key": null,
+            "relationships": [],
+            "estimated_count": 100,
+            "dependencies": [],
+            "distribution": {
+                "type": "Uniform",
+                "parameters": {}
+            }
+        },
+        "marital_status": {
+            "entity_name": "marital_status",
+            "primary_key": null,
+            "relationships": [],
+            "estimated_count": 100,
+            "dependencies": [],
+            "distribution": {
+                "type": "Uniform",
+                "parameters": {}
+            }
+        },
+        "provider": {
+            "entity_name": "provider",
+            "primary_key": null,
+            "relationships": [],
+            "estimated_count": 100,
+            "dependencies": [],
+            "distribution": {
+                "type": "Uniform",
+                "parameters": {}
+            }
+        },
+        "provider_cbsa": {
+            "entity_name": "provider_cbsa",
+            "primary_key": null,
+            "relationships": [],
+            "estimated_count": 100,
+            "dependencies": [],
+            "distribution": {
+                "type": "Uniform",
+                "parameters": {}
+            }
+        },
+        "provider_county": {
+            "entity_name": "provider_county",
+            "primary_key": null,
+            "relationships": [],
+            "estimated_count": 100,
+            "dependencies": [],
+            "distribution": {
+                "type": "Uniform",
+                "parameters": {}
+            }
+        },
+        "ms_drg": {
+            "entity_name": "ms_drg",
+            "primary_key": null,
+            "relationships": [],
+            "estimated_count": 100,
+            "dependencies": [],
+            "distribution": {
+                "type": "Uniform",
+                "parameters": {}
+            }
+        },
+        "patient_relation": {
+            "entity_name": "patient_relation",
+            "primary_key": null,
+            "relationships": [],
+            "estimated_count": 100,
+            "dependencies": [],
+            "distribution": {
+                "type": "Uniform",
+                "parameters": {}
+            }
+        },
+        "File Counts": {
+            "entity_name": "File Counts",
+            "primary_key": null,
+            "relationships": [],
+            "estimated_count": 100,
+            "dependencies": [],
+            "distribution": {
+                "type": "Uniform",
+                "parameters": {}
+            }
+        }
+    },
+    "relationships": [],
+    "parent_child_mappings": {
+        "Table-Relationship": [],
+        "Episodes": [],
+        "CPT": [],
+        "procedures ": [],
+        "diagnoses": [],
+        "payers": [],
+        "cpt_code": [],
+        "cpt_modifier": [],
+        "employment_status": [],
+        "dtl_charges": [],
+        "charge_master ": [],
+        "Standard_Charge_Master": [],
+        "marital_status": [],
+        "provider": [],
+        "provider_cbsa": [],
+        "provider_county": [],
+        "ms_drg": [],
+        "patient_relation": [],
+        "File Counts": []
+    },
+    "model_id": "86829913-a155-498b-b2f3-7fedbe3993ce"
+}

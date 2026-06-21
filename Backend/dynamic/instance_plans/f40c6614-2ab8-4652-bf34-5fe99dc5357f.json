@@ -1,0 +1,822 @@
+{
+    "source_model_id": "c381822c-73b5-4a24-85e4-0bec86d6b96b",
+    "filename": "Universal_Category_Library_Test.xlsx",
+    "entities": {
+        "Universal_Category_Test": {
+            "entity": "Universal_Category_Test",
+            "planned_records": 100,
+            "instances": [
+                {
+                    "id": "Universal_Category_Test_0",
+                    "parents": {}
+                },
+                {
+                    "id": "Universal_Category_Test_1",
+                    "parents": {}
+                },
+                {
+                    "id": "Universal_Category_Test_2",
+                    "parents": {}
+                },
+                {
+                    "id": "Universal_Category_Test_3",
+                    "parents": {}
+                },
+                {
+                    "id": "Universal_Category_Test_4",
+                    "parents": {}
+                },
+                {
+                    "id": "Universal_Category_Test_5",
+                    "parents": {}
+                },
+                {
+                    "id": "Universal_Category_Test_6",
+                    "parents": {}
+                },
+                {
+                    "id": "Universal_Category_Test_7",
+                    "parents": {}
+                },
+                {
+                    "id": "Universal_Category_Test_8",
+                    "parents": {}
+                },
+                {
+                    "id": "Universal_Category_Test_9",
+                    "parents": {}
+                },
+                {
+                    "id": "Universal_Category_Test_10",
+                    "parents": {}
+                },
+                {
+                    "id": "Universal_Category_Test_11",
+                    "parents": {}
+                },
+                {
+                    "id": "Universal_Category_Test_12",
+                    "parents": {}
+                },
+                {
+                    "id": "Universal_Category_Test_13",
+                    "parents": {}
+                },
+                {
+                    "id": "Universal_Category_Test_14",
+                    "parents": {}
+                },
+                {
+                    "id": "Universal_Category_Test_15",
+                    "parents": {}
+                },
+                {
+                    "id": "Universal_Category_Test_16",
+                    "parents": {}
+                },
+                {
+                    "id": "Universal_Category_Test_17",
+                    "parents": {}
+                },
+                {
+                    "id": "Universal_Category_Test_18",
+                    "parents": {}
+                },
+                {
+                    "id": "Universal_Category_Test_19",
+                    "parents": {}
+                },
+                {
+                    "id": "Universal_Category_Test_20",
+                    "parents": {}
+                },
+                {
+                    "id": "Universal_Category_Test_21",
+                    "parents": {}
+                },
+                {
+                    "id": "Universal_Category_Test_22",
+                    "parents": {}
+                },
+                {
+                    "id": "Universal_Category_Test_23",
+                    "parents": {}
+                },
+                {
+                    "id": "Universal_Category_Test_24",
+                    "parents": {}
+                },
+                {
+                    "id": "Universal_Category_Test_25",
+                    "parents": {}
+                },
+                {
+                    "id": "Universal_Category_Test_26",
+                    "parents": {}
+                },
+                {
+                    "id": "Universal_Category_Test_27",
+                    "parents": {}
+                },
+                {
+                    "id": "Universal_Category_Test_28",
+                    "parents": {}
+                },
+                {
+                    "id": "Universal_Category_Test_29",
+                    "parents": {}
+                },
+                {
+                    "id": "Universal_Category_Test_30",
+                    "parents": {}
+                },
+                {
+                    "id": "Universal_Category_Test_31",
+                    "parents": {}
+                },
+                {
+                    "id": "Universal_Category_Test_32",
+                    "parents": {}
+                },
+                {
+                    "id": "Universal_Category_Test_33",
+                    "parents": {}
+                },
+                {
+                    "id": "Universal_Category_Test_34",
+                    "parents": {}
+                },
+                {
+                    "id": "Universal_Category_Test_35",
+                    "parents": {}
+                },
+                {
+                    "id": "Universal_Category_Test_36",
+                    "parents": {}
+                },
+                {
+                    "id": "Universal_Category_Test_37",
+                    "parents": {}
+                },
+                {
+                    "id": "Universal_Category_Test_38",
+                    "parents": {}
+                },
+                {
+                    "id": "Universal_Category_Test_39",
+                    "parents": {}
+                },
+                {
+                    "id": "Universal_Category_Test_40",
+                    "parents": {}
+                },
+                {
+                    "id": "Universal_Category_Test_41",
+                    "parents": {}
+                },
+                {
+                    "id": "Universal_Category_Test_42",
+                    "parents": {}
+                },
+                {
+                    "id": "Universal_Category_Test_43",
+                    "parents": {}
+                },
+                {
+                    "id": "Universal_Category_Test_44",
+                    "parents": {}
+                },
+                {
+                    "id": "Universal_Category_Test_45",
+                    "parents": {}
+                },
+                {
+                    "id": "Universal_Category_Test_46",
+                    "parents": {}
+                },
+                {
+                    "id": "Universal_Category_Test_47",
+                    "parents": {}
+                },
+                {
+                    "id": "Universal_Category_Test_48",
+                    "parents": {}
+                },
+                {
+                    "id": "Universal_Category_Test_49",
+                    "parents": {}
+                },
+                {
+                    "id": "Universal_Category_Test_50",
+                    "parents": {}
+                },
+                {
+                    "id": "Universal_Category_Test_51",
+                    "parents": {}
+                },
+                {
+                    "id": "Universal_Category_Test_52",
+                    "parents": {}
+                },
+                {
+                    "id": "Universal_Category_Test_53",
+                    "parents": {}
+                },
+                {
+                    "id": "Universal_Category_Test_54",
+                    "parents": {}
+                },
+                {
+                    "id": "Universal_Category_Test_55",
+                    "parents": {}
+                },
+                {
+                    "id": "Universal_Category_Test_56",
+                    "parents": {}
+                },
+                {
+                    "id": "Universal_Category_Test_57",
+                    "parents": {}
+                },
+                {
+                    "id": "Universal_Category_Test_58",
+                    "parents": {}
+                },
+                {
+                    "id": "Universal_Category_Test_59",
+                    "parents": {}
+                },
+                {
+                    "id": "Universal_Category_Test_60",
+                    "parents": {}
+                },
+                {
+                    "id": "Universal_Category_Test_61",
+                    "parents": {}
+                },
+                {
+                    "id": "Universal_Category_Test_62",
+                    "parents": {}
+                },
+                {
+                    "id": "Universal_Category_Test_63",
+                    "parents": {}
+                },
+                {
+                    "id": "Universal_Category_Test_64",
+                    "parents": {}
+                },
+                {
+                    "id": "Universal_Category_Test_65",
+                    "parents": {}
+                },
+                {
+                    "id": "Universal_Category_Test_66",
+                    "parents": {}
+                },
+                {
+                    "id": "Universal_Category_Test_67",
+                    "parents": {}
+                },
+                {
+                    "id": "Universal_Category_Test_68",
+                    "parents": {}
+                },
+                {
+                    "id": "Universal_Category_Test_69",
+                    "parents": {}
+                },
+                {
+                    "id": "Universal_Category_Test_70",
+                    "parents": {}
+                },
+                {
+                    "id": "Universal_Category_Test_71",
+                    "parents": {}
+                },
+                {
+                    "id": "Universal_Category_Test_72",
+                    "parents": {}
+                },
+                {
+                    "id": "Universal_Category_Test_73",
+                    "parents": {}
+                },
+                {
+                    "id": "Universal_Category_Test_74",
+                    "parents": {}
+                },
+                {
+                    "id": "Universal_Category_Test_75",
+                    "parents": {}
+                },
+                {
+                    "id": "Universal_Category_Test_76",
+                    "parents": {}
+                },
+                {
+                    "id": "Universal_Category_Test_77",
+                    "parents": {}
+                },
+                {
+                    "id": "Universal_Category_Test_78",
+                    "parents": {}
+                },
+                {
+                    "id": "Universal_Category_Test_79",
+                    "parents": {}
+                },
+                {
+                    "id": "Universal_Category_Test_80",
+                    "parents": {}
+                },
+                {
+                    "id": "Universal_Category_Test_81",
+                    "parents": {}
+                },
+                {
+                    "id": "Universal_Category_Test_82",
+                    "parents": {}
+                },
+                {
+                    "id": "Universal_Category_Test_83",
+                    "parents": {}
+                },
+                {
+                    "id": "Universal_Category_Test_84",
+                    "parents": {}
+                },
+                {
+                    "id": "Universal_Category_Test_85",
+                    "parents": {}
+                },
+                {
+                    "id": "Universal_Category_Test_86",
+                    "parents": {}
+                },
+                {
+                    "id": "Universal_Category_Test_87",
+                    "parents": {}
+                },
+                {
+                    "id": "Universal_Category_Test_88",
+                    "parents": {}
+                },
+                {
+                    "id": "Universal_Category_Test_89",
+                    "parents": {}
+                },
+                {
+                    "id": "Universal_Category_Test_90",
+                    "parents": {}
+                },
+                {
+                    "id": "Universal_Category_Test_91",
+                    "parents": {}
+                },
+                {
+                    "id": "Universal_Category_Test_92",
+                    "parents": {}
+                },
+                {
+                    "id": "Universal_Category_Test_93",
+                    "parents": {}
+                },
+                {
+                    "id": "Universal_Category_Test_94",
+                    "parents": {}
+                },
+                {
+                    "id": "Universal_Category_Test_95",
+                    "parents": {}
+                },
+                {
+                    "id": "Universal_Category_Test_96",
+                    "parents": {}
+                },
+                {
+                    "id": "Universal_Category_Test_97",
+                    "parents": {}
+                },
+                {
+                    "id": "Universal_Category_Test_98",
+                    "parents": {}
+                },
+                {
+                    "id": "Universal_Category_Test_99",
+                    "parents": {}
+                }
+            ],
+            "dependencies": []
+        },
+        "Expected_Mapping": {
+            "entity": "Expected_Mapping",
+            "planned_records": 100,
+            "instances": [
+                {
+                    "id": "Expected_Mapping_0",
+                    "parents": {}
+                },
+                {
+                    "id": "Expected_Mapping_1",
+                    "parents": {}
+                },
+                {
+                    "id": "Expected_Mapping_2",
+                    "parents": {}
+                },
+                {
+                    "id": "Expected_Mapping_3",
+                    "parents": {}
+                },
+                {
+                    "id": "Expected_Mapping_4",
+                    "parents": {}
+                },
+                {
+                    "id": "Expected_Mapping_5",
+                    "parents": {}
+                },
+                {
+                    "id": "Expected_Mapping_6",
+                    "parents": {}
+                },
+                {
+                    "id": "Expected_Mapping_7",
+                    "parents": {}
+                },
+                {
+                    "id": "Expected_Mapping_8",
+                    "parents": {}
+                },
+                {
+                    "id": "Expected_Mapping_9",
+                    "parents": {}
+                },
+                {
+                    "id": "Expected_Mapping_10",
+                    "parents": {}
+                },
+                {
+                    "id": "Expected_Mapping_11",
+                    "parents": {}
+                },
+                {
+                    "id": "Expected_Mapping_12",
+                    "parents": {}
+                },
+                {
+                    "id": "Expected_Mapping_13",
+                    "parents": {}
+                },
+                {
+                    "id": "Expected_Mapping_14",
+                    "parents": {}
+                },
+                {
+                    "id": "Expected_Mapping_15",
+                    "parents": {}
+                },
+                {
+                    "id": "Expected_Mapping_16",
+                    "parents": {}
+                },
+                {
+                    "id": "Expected_Mapping_17",
+                    "parents": {}
+                },
+                {
+                    "id": "Expected_Mapping_18",
+                    "parents": {}
+                },
+                {
+                    "id": "Expected_Mapping_19",
+                    "parents": {}
+                },
+                {
+                    "id": "Expected_Mapping_20",
+                    "parents": {}
+                },
+                {
+                    "id": "Expected_Mapping_21",
+                    "parents": {}
+                },
+                {
+                    "id": "Expected_Mapping_22",
+                    "parents": {}
+                },
+                {
+                    "id": "Expected_Mapping_23",
+                    "parents": {}
+                },
+                {
+                    "id": "Expected_Mapping_24",
+                    "parents": {}
+                },
+                {
+                    "id": "Expected_Mapping_25",
+                    "parents": {}
+                },
+                {
+                    "id": "Expected_Mapping_26",
+                    "parents": {}
+                },
+                {
+                    "id": "Expected_Mapping_27",
+                    "parents": {}
+                },
+                {
+                    "id": "Expected_Mapping_28",
+                    "parents": {}
+                },
+                {
+                    "id": "Expected_Mapping_29",
+                    "parents": {}
+                },
+                {
+                    "id": "Expected_Mapping_30",
+                    "parents": {}
+                },
+                {
+                    "id": "Expected_Mapping_31",
+                    "parents": {}
+                },
+                {
+                    "id": "Expected_Mapping_32",
+                    "parents": {}
+                },
+                {
+                    "id": "Expected_Mapping_33",
+                    "parents": {}
+                },
+                {
+                    "id": "Expected_Mapping_34",
+                    "parents": {}
+                },
+                {
+                    "id": "Expected_Mapping_35",
+                    "parents": {}
+                },
+                {
+                    "id": "Expected_Mapping_36",
+                    "parents": {}
+                },
+                {
+                    "id": "Expected_Mapping_37",
+                    "parents": {}
+                },
+                {
+                    "id": "Expected_Mapping_38",
+                    "parents": {}
+                },
+                {
+                    "id": "Expected_Mapping_39",
+                    "parents": {}
+                },
+                {
+                    "id": "Expected_Mapping_40",
+                    "parents": {}
+                },
+                {
+                    "id": "Expected_Mapping_41",
+                    "parents": {}
+                },
+                {
+                    "id": "Expected_Mapping_42",
+                    "parents": {}
+                },
+                {
+                    "id": "Expected_Mapping_43",
+                    "parents": {}
+                },
+                {
+                    "id": "Expected_Mapping_44",
+                    "parents": {}
+                },
+                {
+                    "id": "Expected_Mapping_45",
+                    "parents": {}
+                },
+                {
+                    "id": "Expected_Mapping_46",
+                    "parents": {}
+                },
+                {
+                    "id": "Expected_Mapping_47",
+                    "parents": {}
+                },
+                {
+                    "id": "Expected_Mapping_48",
+                    "parents": {}
+                },
+                {
+                    "id": "Expected_Mapping_49",
+                    "parents": {}
+                },
+                {
+                    "id": "Expected_Mapping_50",
+                    "parents": {}
+                },
+                {
+                    "id": "Expected_Mapping_51",
+                    "parents": {}
+                },
+                {
+                    "id": "Expected_Mapping_52",
+                    "parents": {}
+                },
+                {
+                    "id": "Expected_Mapping_53",
+                    "parents": {}
+                },
+                {
+                    "id": "Expected_Mapping_54",
+                    "parents": {}
+                },
+                {
+                    "id": "Expected_Mapping_55",
+                    "parents": {}
+                },
+                {
+                    "id": "Expected_Mapping_56",
+                    "parents": {}
+                },
+                {
+                    "id": "Expected_Mapping_57",
+                    "parents": {}
+                },
+                {
+                    "id": "Expected_Mapping_58",
+                    "parents": {}
+                },
+                {
+                    "id": "Expected_Mapping_59",
+                    "parents": {}
+                },
+                {
+                    "id": "Expected_Mapping_60",
+                    "parents": {}
+                },
+                {
+                    "id": "Expected_Mapping_61",
+                    "parents": {}
+                },
+                {
+                    "id": "Expected_Mapping_62",
+                    "parents": {}
+                },
+                {
+                    "id": "Expected_Mapping_63",
+                    "parents": {}
+                },
+                {
+                    "id": "Expected_Mapping_64",
+                    "parents": {}
+                },
+                {
+                    "id": "Expected_Mapping_65",
+                    "parents": {}
+                },
+                {
+                    "id": "Expected_Mapping_66",
+                    "parents": {}
+                },
+                {
+                    "id": "Expected_Mapping_67",
+                    "parents": {}
+                },
+                {
+                    "id": "Expected_Mapping_68",
+                    "parents": {}
+                },
+                {
+                    "id": "Expected_Mapping_69",
+                    "parents": {}
+                },
+                {
+                    "id": "Expected_Mapping_70",
+                    "parents": {}
+                },
+                {
+                    "id": "Expected_Mapping_71",
+                    "parents": {}
+                },
+                {
+                    "id": "Expected_Mapping_72",
+                    "parents": {}
+                },
+                {
+                    "id": "Expected_Mapping_73",
+                    "parents": {}
+                },
+                {
+                    "id": "Expected_Mapping_74",
+                    "parents": {}
+                },
+                {
+                    "id": "Expected_Mapping_75",
+                    "parents": {}
+                },
+                {
+                    "id": "Expected_Mapping_76",
+                    "parents": {}
+                },
+                {
+                    "id": "Expected_Mapping_77",
+                    "parents": {}
+                },
+                {
+                    "id": "Expected_Mapping_78",
+                    "parents": {}
+                },
+                {
+                    "id": "Expected_Mapping_79",
+                    "parents": {}
+                },
+                {
+                    "id": "Expected_Mapping_80",
+                    "parents": {}
+                },
+                {
+                    "id": "Expected_Mapping_81",
+                    "parents": {}
+                },
+                {
+                    "id": "Expected_Mapping_82",
+                    "parents": {}
+                },
+                {
+                    "id": "Expected_Mapping_83",
+                    "parents": {}
+                },
+                {
+                    "id": "Expected_Mapping_84",
+                    "parents": {}
+                },
+                {
+                    "id": "Expected_Mapping_85",
+                    "parents": {}
+                },
+                {
+                    "id": "Expected_Mapping_86",
+                    "parents": {}
+                },
+                {
+                    "id": "Expected_Mapping_87",
+                    "parents": {}
+                },
+                {
+                    "id": "Expected_Mapping_88",
+                    "parents": {}
+                },
+                {
+                    "id": "Expected_Mapping_89",
+                    "parents": {}
+                },
+                {
+                    "id": "Expected_Mapping_90",
+                    "parents": {}
+                },
+                {
+                    "id": "Expected_Mapping_91",
+                    "parents": {}
+                },
+                {
+                    "id": "Expected_Mapping_92",
+                    "parents": {}
+                },
+                {
+                    "id": "Expected_Mapping_93",
+                    "parents": {}
+                },
+                {
+                    "id": "Expected_Mapping_94",
+                    "parents": {}
+                },
+                {
+                    "id": "Expected_Mapping_95",
+                    "parents": {}
+                },
+                {
+                    "id": "Expected_Mapping_96",
+                    "parents": {}
+                },
+                {
+                    "id": "Expected_Mapping_97",
+                    "parents": {}
+                },
+                {
+                    "id": "Expected_Mapping_98",
+                    "parents": {}
+                },
+                {
+                    "id": "Expected_Mapping_99",
+                    "parents": {}
+                }
+            ],
+            "dependencies": []
+        }
+    },
+    "strategy": "Uniform",
+    "plan_id": "f40c6614-2ab8-4652-bf34-5fe99dc5357f"
+}

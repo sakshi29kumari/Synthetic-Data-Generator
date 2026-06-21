@@ -1,0 +1,458 @@
+{
+    "filename": "Retail_Ecommerce_DD.xlsx",
+    "file_type": "excel_specification",
+    "workbook_structure": {
+        "data_model_sheet": "Table-Relationship",
+        "relationships_sheet": null,
+        "table_definition_sheets": [
+            "Order_Items",
+            "Stores",
+            "Payments"
+        ],
+        "master_table_sheets": [],
+        "ignored_sheets": []
+    },
+    "table_metadata": {},
+    "relationships": [],
+    "master_data": {},
+    "sheets": [
+        {
+            "sheet_name": "Order_Items",
+            "is_empty": false,
+            "row_count": 100,
+            "columns": [
+                {
+                    "name": "Order_Items_ID",
+                    "datatype": "integer",
+                    "order": 0,
+                    "sample_values": [],
+                    "description": "Unique identifier for each order items record.",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": true,
+                        "min": 1,
+                        "max": 100
+                    },
+                    "semantic_type": "order_items_id",
+                    "generator_hint": "order_items_id_generator",
+                    "confidence": 0.68
+                },
+                {
+                    "name": "Discount_Pct",
+                    "datatype": "float",
+                    "order": 1,
+                    "sample_values": [],
+                    "description": "Reference value indicating discount pct for the given record.",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "min": 0.0,
+                        "max": 100.0
+                    },
+                    "semantic_type": "count",
+                    "generator_hint": "int",
+                    "confidence": 0.66
+                },
+                {
+                    "name": "Carrier_Name",
+                    "datatype": "string",
+                    "order": 2,
+                    "sample_values": [],
+                    "description": "Reference value indicating carrier name for the given record.",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "min_length": 1,
+                        "max_length": 10
+                    },
+                    "semantic_type": "full_name",
+                    "generator_hint": "name",
+                    "confidence": 0.64
+                },
+                {
+                    "name": "Refund_Reason",
+                    "datatype": "string",
+                    "order": 3,
+                    "sample_values": [],
+                    "description": "Identifies the refund reason for the corresponding order items entry.",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "min_length": 1,
+                        "max_length": 5,
+                        "categories": [
+                            "value1",
+                            "value2"
+                        ]
+                    },
+                    "semantic_type": "generic_string",
+                    "generator_hint": "string_generator",
+                    "confidence": 0.5
+                },
+                {
+                    "name": "Total_Amount",
+                    "datatype": "boolean",
+                    "order": 4,
+                    "sample_values": [],
+                    "description": "Stores total amount information linked to the order items table.",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false
+                    },
+                    "semantic_type": "generic_flag",
+                    "generator_hint": "category_generator",
+                    "confidence": 0.5
+                },
+                {
+                    "name": "Quantity",
+                    "datatype": "float",
+                    "order": 5,
+                    "sample_values": [],
+                    "description": "Captures the quantity associated with each order items record.",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "min": 0.0,
+                        "max": 100.0
+                    },
+                    "semantic_type": "count",
+                    "generator_hint": "int",
+                    "confidence": 0.66
+                },
+                {
+                    "name": "Stores_ID",
+                    "datatype": "integer",
+                    "order": 6,
+                    "sample_values": [],
+                    "description": "Injected foreign key referencing Stores",
+                    "constraints": {
+                        "nullable": false,
+                        "unique": false,
+                        "parent_table": "stores",
+                        "parent_field": "Stores_ID"
+                    },
+                    "semantic_type": "store_id",
+                    "generator_hint": "store_id_generator",
+                    "confidence": 0.68
+                }
+            ]
+        },
+        {
+            "sheet_name": "Stores",
+            "is_empty": false,
+            "row_count": 100,
+            "columns": [
+                {
+                    "name": "Stores_ID",
+                    "datatype": "integer",
+                    "order": 0,
+                    "sample_values": [],
+                    "description": "Unique identifier for each stores record.",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": true,
+                        "min": 1,
+                        "max": 100
+                    },
+                    "semantic_type": "store_id",
+                    "generator_hint": "store_id_generator",
+                    "confidence": 0.68
+                },
+                {
+                    "name": "Refund_Reason",
+                    "datatype": "string",
+                    "order": 1,
+                    "sample_values": [],
+                    "description": "Captures the refund reason associated with each stores record.",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "min_length": 1,
+                        "max_length": 2,
+                        "categories": [
+                            "value1",
+                            "value2"
+                        ]
+                    },
+                    "semantic_type": "generic_string",
+                    "generator_hint": "string_generator",
+                    "confidence": 0.5
+                },
+                {
+                    "name": "Shipping_Address",
+                    "datatype": "string",
+                    "order": 2,
+                    "sample_values": [],
+                    "description": "Stores shipping address information linked to the stores table.",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "min_length": 1,
+                        "max_length": 1
+                    },
+                    "semantic_type": "address",
+                    "generator_hint": "address",
+                    "confidence": 0.76
+                },
+                {
+                    "name": "Product_Category",
+                    "datatype": "string",
+                    "order": 3,
+                    "sample_values": [],
+                    "description": "Reference value indicating product category for the given record.",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "min_length": 1,
+                        "max_length": 5,
+                        "categories": [
+                            "value1",
+                            "value2"
+                        ]
+                    },
+                    "semantic_type": "generic_string",
+                    "generator_hint": "string_generator",
+                    "confidence": 0.5
+                },
+                {
+                    "name": "Customer_Name",
+                    "datatype": "string",
+                    "order": 4,
+                    "sample_values": [],
+                    "description": "Stores customer name information linked to the stores table.",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "min_length": 1,
+                        "max_length": 19
+                    },
+                    "semantic_type": "full_name",
+                    "generator_hint": "name",
+                    "confidence": 0.68
+                },
+                {
+                    "name": "Warehouse_Code",
+                    "datatype": "string",
+                    "order": 5,
+                    "sample_values": [],
+                    "description": "Reference value indicating warehouse code for the given record.",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "min_length": 1,
+                        "max_length": 19,
+                        "categories": [
+                            "value1",
+                            "value2"
+                        ]
+                    },
+                    "semantic_type": "generic_code",
+                    "generator_hint": "code_generator",
+                    "confidence": 0.95
+                },
+                {
+                    "name": "Loyalty_Tier",
+                    "datatype": "boolean",
+                    "order": 6,
+                    "sample_values": [],
+                    "description": "Identifies the loyalty tier for the corresponding stores entry.",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false
+                    },
+                    "semantic_type": "generic_flag",
+                    "generator_hint": "category_generator",
+                    "confidence": 0.5
+                },
+                {
+                    "name": "Payment_Method",
+                    "datatype": "string",
+                    "order": 7,
+                    "sample_values": [],
+                    "description": "Reference value indicating payment method for the given record.",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "min_length": 1,
+                        "max_length": 2,
+                        "categories": [
+                            "value1",
+                            "value2"
+                        ]
+                    },
+                    "semantic_type": "salary",
+                    "generator_hint": "float",
+                    "confidence": 0.64
+                },
+                {
+                    "name": "Currency_Code",
+                    "datatype": "string",
+                    "order": 8,
+                    "sample_values": [],
+                    "description": "Stores currency code information linked to the stores table.",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "min_length": 1,
+                        "max_length": 50,
+                        "categories": [
+                            "value1",
+                            "value2"
+                        ]
+                    },
+                    "semantic_type": "generic_code",
+                    "generator_hint": "code_generator",
+                    "confidence": 0.95
+                }
+            ]
+        },
+        {
+            "sheet_name": "Payments",
+            "is_empty": false,
+            "row_count": 100,
+            "columns": [
+                {
+                    "name": "Payments_ID",
+                    "datatype": "integer",
+                    "order": 0,
+                    "sample_values": [],
+                    "description": "Unique identifier for each payments record.",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": true,
+                        "min": 1,
+                        "max": 100
+                    },
+                    "semantic_type": "payment_id",
+                    "generator_hint": "payment_id_generator",
+                    "confidence": 0.68
+                },
+                {
+                    "name": "Email_Address",
+                    "datatype": "string",
+                    "order": 1,
+                    "sample_values": [],
+                    "description": "Stores email address information linked to the payments table.",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "min_length": 1,
+                        "max_length": 10
+                    },
+                    "semantic_type": "email",
+                    "generator_hint": "email",
+                    "confidence": 0.8
+                },
+                {
+                    "name": "Store_Region",
+                    "datatype": "integer",
+                    "order": 2,
+                    "sample_values": [],
+                    "description": "Stores store region information linked to the payments table.",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "min": 1,
+                        "max": 100
+                    },
+                    "semantic_type": "integer",
+                    "generator_hint": "int",
+                    "confidence": 0.5
+                },
+                {
+                    "name": "Discount_Pct",
+                    "datatype": "string",
+                    "order": 3,
+                    "sample_values": [],
+                    "description": "Captures the discount pct associated with each payments record.",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "min_length": 1,
+                        "max_length": 100,
+                        "categories": [
+                            "value1",
+                            "value2"
+                        ]
+                    },
+                    "semantic_type": "count",
+                    "generator_hint": "int",
+                    "confidence": 0.66
+                },
+                {
+                    "name": "Quantity",
+                    "datatype": "date",
+                    "order": 4,
+                    "sample_values": [],
+                    "description": "Reference value indicating quantity for the given record.",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "start_date": "2020-01-01T00:00:00",
+                        "end_date": "2025-12-31T00:00:00",
+                        "categories": [
+                            "2020-01-01",
+                            "2021-01-01"
+                        ]
+                    },
+                    "semantic_type": "generic_date",
+                    "generator_hint": "date_generator",
+                    "confidence": 0.5
+                },
+                {
+                    "name": "Unit_Price",
+                    "datatype": "string",
+                    "order": 5,
+                    "sample_values": [],
+                    "description": "Captures the unit price associated with each payments record.",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "min_length": 1,
+                        "max_length": 75,
+                        "categories": [
+                            "value1",
+                            "value2"
+                        ]
+                    },
+                    "semantic_type": "amount",
+                    "generator_hint": "float",
+                    "confidence": 0.64
+                },
+                {
+                    "name": "Stores_ID",
+                    "datatype": "integer",
+                    "order": 6,
+                    "sample_values": [],
+                    "description": "Injected foreign key referencing Stores",
+                    "constraints": {
+                        "nullable": false,
+                        "unique": false,
+                        "parent_table": "stores",
+                        "parent_field": "Stores_ID"
+                    },
+                    "semantic_type": "store_id",
+                    "generator_hint": "store_id_generator",
+                    "confidence": 0.68
+                },
+                {
+                    "name": "Order_Items_ID",
+                    "datatype": "integer",
+                    "order": 7,
+                    "sample_values": [],
+                    "description": "Injected foreign key referencing Order_Items",
+                    "constraints": {
+                        "nullable": false,
+                        "unique": true,
+                        "parent_table": "order_items",
+                        "parent_field": "Order_Items_ID"
+                    },
+                    "semantic_type": "order_items_id",
+                    "generator_hint": "order_items_id_generator",
+                    "confidence": 0.68
+                }
+            ]
+        }
+    ],
+    "schema_id": "bb78c734-7481-4b19-b709-7cb8797437e9"
+}

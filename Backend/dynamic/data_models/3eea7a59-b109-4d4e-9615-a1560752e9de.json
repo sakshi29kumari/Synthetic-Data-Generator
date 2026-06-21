@@ -1,0 +1,2783 @@
+{
+    "source_blueprint_id": "c2b8fd85-67e5-47fc-ada6-c0c6667eb840",
+    "filename": "Retail_Ecommerce_DD (1).xlsx",
+    "entities": {
+        "Customers": {
+            "entity_name": "Customers",
+            "primary_key": "Customer_ID",
+            "relationships": [
+                {
+                    "parent": "Customers",
+                    "child": "Orders",
+                    "pk": "Customer_ID",
+                    "fk": "Order_ID",
+                    "cardinality": "1:M",
+                    "confidence": 0.85
+                },
+                {
+                    "parent": "Customers",
+                    "child": "Orders",
+                    "pk": "Customer_ID",
+                    "fk": "Customer_ID",
+                    "cardinality": "1:M",
+                    "confidence": 0.9
+                },
+                {
+                    "parent": "Customers",
+                    "child": "Orders",
+                    "pk": "Customer_ID",
+                    "fk": "Discount_Code",
+                    "cardinality": "1:M",
+                    "confidence": 0.85
+                },
+                {
+                    "parent": "Customers",
+                    "child": "Order_Items",
+                    "pk": "Customer_ID",
+                    "fk": "Order_Item_ID",
+                    "cardinality": "1:M",
+                    "confidence": 0.85
+                },
+                {
+                    "parent": "Customers",
+                    "child": "Order_Items",
+                    "pk": "Customer_ID",
+                    "fk": "Product_ID",
+                    "cardinality": "1:M",
+                    "confidence": 0.85
+                },
+                {
+                    "parent": "Customers",
+                    "child": "Products",
+                    "pk": "Customer_ID",
+                    "fk": "Product_ID",
+                    "cardinality": "1:M",
+                    "confidence": 0.85
+                },
+                {
+                    "parent": "Customers",
+                    "child": "Inventory",
+                    "pk": "Customer_ID",
+                    "fk": "Inventory_ID",
+                    "cardinality": "M:M",
+                    "confidence": 0.85
+                },
+                {
+                    "parent": "Customers",
+                    "child": "Inventory",
+                    "pk": "Customer_ID",
+                    "fk": "Warehouse_Code",
+                    "cardinality": "M:M",
+                    "confidence": 0.85
+                },
+                {
+                    "parent": "Customers",
+                    "child": "Shipping",
+                    "pk": "Customer_ID",
+                    "fk": "Shipping_ID",
+                    "cardinality": "1:M",
+                    "confidence": 0.85
+                },
+                {
+                    "parent": "Customers",
+                    "child": "Returns",
+                    "pk": "Customer_ID",
+                    "fk": "Return_ID",
+                    "cardinality": "1:M",
+                    "confidence": 0.85
+                },
+                {
+                    "parent": "Customers",
+                    "child": "Reviews",
+                    "pk": "Customer_ID",
+                    "fk": "Review_ID",
+                    "cardinality": "M:M",
+                    "confidence": 0.85
+                },
+                {
+                    "parent": "Customers",
+                    "child": "Reviews",
+                    "pk": "Customer_ID",
+                    "fk": "Customer_ID",
+                    "cardinality": "M:M",
+                    "confidence": 0.9
+                },
+                {
+                    "parent": "Customers",
+                    "child": "Promotions",
+                    "pk": "Customer_ID",
+                    "fk": "Promotion_ID",
+                    "cardinality": "1:M",
+                    "confidence": 0.85
+                },
+                {
+                    "parent": "Customers",
+                    "child": "Promotions",
+                    "pk": "Customer_ID",
+                    "fk": "Discount_Code",
+                    "cardinality": "1:M",
+                    "confidence": 0.85
+                },
+                {
+                    "parent": "Customers",
+                    "child": "Stores",
+                    "pk": "Customer_ID",
+                    "fk": "Store_ID",
+                    "cardinality": "1:M",
+                    "confidence": 0.85
+                },
+                {
+                    "parent": "Order_Items",
+                    "child": "Customers",
+                    "pk": "Order_Item_ID",
+                    "fk": "Customer_ID",
+                    "cardinality": "1:M",
+                    "confidence": 0.85
+                }
+            ],
+            "estimated_count": 100,
+            "dependencies": [
+                "Order_Items"
+            ],
+            "distribution": {
+                "type": "Uniform",
+                "parameters": {}
+            },
+            "columns": [
+                {
+                    "name": "Customer_ID",
+                    "semantic_type": "identifier",
+                    "generator": "pattern_generator",
+                    "generator_hint": "pattern_generator",
+                    "unique": true,
+                    "nullable": true,
+                    "pattern": null,
+                    "enum": null,
+                    "dependencies": [],
+                    "relationships": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 1,
+                        "max": 100,
+                        "length": null,
+                        "unique": true,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null
+                    },
+                    "description": "Unique identifier for each customer.",
+                    "confidence": 0.85,
+                    "source": "Generic"
+                },
+                {
+                    "name": "Customer_Name",
+                    "semantic_type": "human_name",
+                    "generator": "string_generator",
+                    "generator_hint": "faker_name",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "enum": null,
+                    "dependencies": [],
+                    "relationships": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 100,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null,
+                        "min_length": 1
+                    },
+                    "description": "Full name of the customer.",
+                    "confidence": 0.95,
+                    "source": "Generic"
+                },
+                {
+                    "name": "Email_Address",
+                    "semantic_type": "email",
+                    "generator": "email_generator",
+                    "generator_hint": "faker_email",
+                    "unique": true,
+                    "nullable": true,
+                    "pattern": null,
+                    "enum": null,
+                    "dependencies": [],
+                    "relationships": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 100,
+                        "unique": true,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null,
+                        "min_length": 1
+                    },
+                    "description": "Customer's registered email address.",
+                    "confidence": 0.95,
+                    "source": "Generic"
+                },
+                {
+                    "name": "Phone_Number",
+                    "semantic_type": "phone",
+                    "generator": "phone_generator",
+                    "generator_hint": "faker_phone",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "enum": null,
+                    "dependencies": [],
+                    "relationships": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 15,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null,
+                        "min_length": 1
+                    },
+                    "description": "Customer's contact phone number.",
+                    "confidence": 0.9,
+                    "source": "Generic"
+                },
+                {
+                    "name": "Billing_Address",
+                    "semantic_type": "address",
+                    "generator": "address_generator",
+                    "generator_hint": "faker_address",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "enum": null,
+                    "dependencies": [],
+                    "relationships": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 150,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null,
+                        "min_length": 1
+                    },
+                    "description": "Customer's billing address.",
+                    "confidence": 0.9,
+                    "source": "Generic"
+                },
+                {
+                    "name": "Shipping_Address",
+                    "semantic_type": "address",
+                    "generator": "address_generator",
+                    "generator_hint": "faker_address",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "enum": null,
+                    "dependencies": [],
+                    "relationships": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 150,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null,
+                        "min_length": 1
+                    },
+                    "description": "Customer's default shipping address.",
+                    "confidence": 0.9,
+                    "source": "Generic"
+                },
+                {
+                    "name": "Loyalty_Tier",
+                    "semantic_type": "free_text",
+                    "generator": "string_generator",
+                    "generator_hint": "string_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "enum": [
+                        "1",
+                        "2",
+                        "3",
+                        "4"
+                    ],
+                    "dependencies": [],
+                    "relationships": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 1,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": [
+                            "1",
+                            "2",
+                            "3",
+                            "4"
+                        ],
+                        "regex": null,
+                        "min_length": 1,
+                        "categories": [
+                            "1",
+                            "2",
+                            "3",
+                            "4"
+                        ]
+                    },
+                    "description": "Customer loyalty tier. 1=Bronze, 2=Silver, 3=Gold, 4=Platinum.",
+                    "confidence": 0.8,
+                    "source": "Generic"
+                },
+                {
+                    "name": "Registration_Date",
+                    "semantic_type": "date",
+                    "generator": "date_generator",
+                    "generator_hint": "date_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "enum": null,
+                    "dependencies": [],
+                    "relationships": [],
+                    "default_value": null,
+                    "constraints": {
+                        "length": null,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null,
+                        "start_date": "2020-01-01T00:00:00",
+                        "end_date": "2025-12-31T00:00:00"
+                    },
+                    "description": "Date the customer registered on the platform.",
+                    "confidence": 0.9,
+                    "source": "Generic"
+                }
+            ]
+        },
+        "Orders": {
+            "entity_name": "Orders",
+            "primary_key": "Order_ID",
+            "relationships": [
+                {
+                    "parent": "Customers",
+                    "child": "Orders",
+                    "pk": "Customer_ID",
+                    "fk": "Order_ID",
+                    "cardinality": "1:M",
+                    "confidence": 0.85
+                },
+                {
+                    "parent": "Customers",
+                    "child": "Orders",
+                    "pk": "Customer_ID",
+                    "fk": "Customer_ID",
+                    "cardinality": "1:M",
+                    "confidence": 0.9
+                },
+                {
+                    "parent": "Customers",
+                    "child": "Orders",
+                    "pk": "Customer_ID",
+                    "fk": "Discount_Code",
+                    "cardinality": "1:M",
+                    "confidence": 0.85
+                },
+                {
+                    "parent": "Orders",
+                    "child": "Order_Items",
+                    "pk": "Order_ID",
+                    "fk": "Order_ID",
+                    "cardinality": "1:M",
+                    "confidence": 0.9
+                },
+                {
+                    "parent": "Orders",
+                    "child": "Payments",
+                    "pk": "Order_ID",
+                    "fk": "Order_ID",
+                    "cardinality": "1:M",
+                    "confidence": 0.9
+                },
+                {
+                    "parent": "Orders",
+                    "child": "Shipping",
+                    "pk": "Order_ID",
+                    "fk": "Order_ID",
+                    "cardinality": "1:M",
+                    "confidence": 0.9
+                }
+            ],
+            "estimated_count": 100,
+            "dependencies": [
+                "Customers",
+                "Customers",
+                "Customers"
+            ],
+            "distribution": {
+                "type": "Uniform",
+                "parameters": {}
+            },
+            "columns": [
+                {
+                    "name": "Order_ID",
+                    "semantic_type": "identifier",
+                    "generator": "pattern_generator",
+                    "generator_hint": "pattern_generator",
+                    "unique": true,
+                    "nullable": true,
+                    "pattern": null,
+                    "enum": null,
+                    "dependencies": [],
+                    "relationships": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 1,
+                        "max": 100,
+                        "length": null,
+                        "unique": true,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null
+                    },
+                    "description": "Unique identifier for each order.",
+                    "confidence": 0.85,
+                    "source": "Generic"
+                },
+                {
+                    "name": "Customer_ID",
+                    "semantic_type": "identifier",
+                    "generator": "pattern_generator",
+                    "generator_hint": "pattern_generator",
+                    "unique": true,
+                    "nullable": true,
+                    "pattern": null,
+                    "enum": null,
+                    "dependencies": [],
+                    "relationships": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 1,
+                        "max": 100,
+                        "length": null,
+                        "unique": true,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null
+                    },
+                    "description": "Foreign key referencing the Customers table.",
+                    "confidence": 0.85,
+                    "source": "Generic"
+                },
+                {
+                    "name": "Order_Date",
+                    "semantic_type": "date",
+                    "generator": "date_generator",
+                    "generator_hint": "date_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "enum": null,
+                    "dependencies": [],
+                    "relationships": [],
+                    "default_value": null,
+                    "constraints": {
+                        "length": null,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null,
+                        "start_date": "2020-01-01T00:00:00",
+                        "end_date": "2025-12-31T00:00:00"
+                    },
+                    "description": "Date the order was placed.",
+                    "confidence": 0.9,
+                    "source": "Generic"
+                },
+                {
+                    "name": "Order_Status",
+                    "semantic_type": "status",
+                    "generator": "enum_generator",
+                    "generator_hint": "enum_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "enum": [
+                        "1",
+                        "2",
+                        "3",
+                        "4",
+                        "5"
+                    ],
+                    "dependencies": [],
+                    "relationships": [],
+                    "default_value": "active",
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 1,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": [
+                            "1",
+                            "2",
+                            "3",
+                            "4",
+                            "5"
+                        ],
+                        "regex": null,
+                        "min_length": 1,
+                        "categories": [
+                            "1",
+                            "2",
+                            "3",
+                            "4",
+                            "5"
+                        ]
+                    },
+                    "description": "Status of the order. 1=Pending, 2=Shipped, 3=Delivered, 4=Cancelled, 5=Returned.",
+                    "confidence": 0.8,
+                    "source": "Generic"
+                },
+                {
+                    "name": "Payment_Method",
+                    "semantic_type": "financial_amount",
+                    "generator": "numeric_generator",
+                    "generator_hint": "numeric_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "enum": [
+                        "1",
+                        "2",
+                        "3",
+                        "4",
+                        "5"
+                    ],
+                    "dependencies": [],
+                    "relationships": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 1,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": [
+                            "1",
+                            "2",
+                            "3",
+                            "4",
+                            "5"
+                        ],
+                        "regex": null,
+                        "min_length": 1,
+                        "categories": [
+                            "1",
+                            "2",
+                            "3",
+                            "4",
+                            "5"
+                        ]
+                    },
+                    "description": "Method used for payment. 1=Credit Card, 2=Debit Card, 3=UPI, 4=Net Banking, 5=COD.",
+                    "confidence": 0.95,
+                    "source": "Generic"
+                },
+                {
+                    "name": "Discount_Code",
+                    "semantic_type": "identifier",
+                    "generator": "pattern_generator",
+                    "generator_hint": "pattern_generator",
+                    "unique": true,
+                    "nullable": true,
+                    "pattern": null,
+                    "enum": null,
+                    "dependencies": [],
+                    "relationships": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 15,
+                        "unique": true,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null,
+                        "min_length": 1
+                    },
+                    "description": "Promo or discount code applied to the order, if any.",
+                    "confidence": 0.85,
+                    "source": "Generic"
+                },
+                {
+                    "name": "Tax_Amount",
+                    "semantic_type": "financial_amount",
+                    "generator": "numeric_generator",
+                    "generator_hint": "numeric_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "enum": null,
+                    "dependencies": [],
+                    "relationships": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 0.0,
+                        "max": 100.0,
+                        "length": null,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null
+                    },
+                    "description": "Tax amount applied to the order.",
+                    "confidence": 0.9,
+                    "source": "Generic"
+                },
+                {
+                    "name": "Total_Amount",
+                    "semantic_type": "financial_amount",
+                    "generator": "numeric_generator",
+                    "generator_hint": "numeric_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "enum": null,
+                    "dependencies": [],
+                    "relationships": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 0.0,
+                        "max": 100.0,
+                        "length": null,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null
+                    },
+                    "description": "Final total amount charged for the order, including tax.",
+                    "confidence": 0.9,
+                    "source": "Generic"
+                },
+                {
+                    "name": "Currency_Code",
+                    "semantic_type": "currency",
+                    "generator": "string_generator",
+                    "generator_hint": "string_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "enum": [
+                        "USD",
+                        "INR",
+                        "EUR",
+                        "GBP"
+                    ],
+                    "dependencies": [],
+                    "relationships": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 3,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": [
+                            "USD",
+                            "INR",
+                            "EUR",
+                            "GBP"
+                        ],
+                        "regex": null,
+                        "min_length": 1,
+                        "categories": [
+                            "USD",
+                            "INR",
+                            "EUR",
+                            "GBP"
+                        ]
+                    },
+                    "description": "Currency of the transaction, e.g. USD, INR, EUR, GBP.",
+                    "confidence": 0.9,
+                    "source": "Generic"
+                }
+            ]
+        },
+        "Order_Items": {
+            "entity_name": "Order_Items",
+            "primary_key": "Order_Item_ID",
+            "relationships": [
+                {
+                    "parent": "Customers",
+                    "child": "Order_Items",
+                    "pk": "Customer_ID",
+                    "fk": "Order_Item_ID",
+                    "cardinality": "1:M",
+                    "confidence": 0.85
+                },
+                {
+                    "parent": "Customers",
+                    "child": "Order_Items",
+                    "pk": "Customer_ID",
+                    "fk": "Product_ID",
+                    "cardinality": "1:M",
+                    "confidence": 0.85
+                },
+                {
+                    "parent": "Orders",
+                    "child": "Order_Items",
+                    "pk": "Order_ID",
+                    "fk": "Order_ID",
+                    "cardinality": "1:M",
+                    "confidence": 0.9
+                },
+                {
+                    "parent": "Order_Items",
+                    "child": "Customers",
+                    "pk": "Order_Item_ID",
+                    "fk": "Customer_ID",
+                    "cardinality": "1:M",
+                    "confidence": 0.85
+                },
+                {
+                    "parent": "Order_Items",
+                    "child": "Returns",
+                    "pk": "Order_Item_ID",
+                    "fk": "Order_Item_ID",
+                    "cardinality": "1:M",
+                    "confidence": 0.9
+                }
+            ],
+            "estimated_count": 100,
+            "dependencies": [
+                "Customers",
+                "Customers",
+                "Orders"
+            ],
+            "distribution": {
+                "type": "Uniform",
+                "parameters": {}
+            },
+            "columns": [
+                {
+                    "name": "Order_Item_ID",
+                    "semantic_type": "identifier",
+                    "generator": "pattern_generator",
+                    "generator_hint": "pattern_generator",
+                    "unique": true,
+                    "nullable": true,
+                    "pattern": null,
+                    "enum": null,
+                    "dependencies": [],
+                    "relationships": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 1,
+                        "max": 100,
+                        "length": null,
+                        "unique": true,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null
+                    },
+                    "description": "Unique identifier for each order line item.",
+                    "confidence": 0.85,
+                    "source": "Generic"
+                },
+                {
+                    "name": "Order_ID",
+                    "semantic_type": "identifier",
+                    "generator": "pattern_generator",
+                    "generator_hint": "pattern_generator",
+                    "unique": true,
+                    "nullable": true,
+                    "pattern": null,
+                    "enum": null,
+                    "dependencies": [],
+                    "relationships": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 1,
+                        "max": 100,
+                        "length": null,
+                        "unique": true,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null
+                    },
+                    "description": "Foreign key referencing the Orders table.",
+                    "confidence": 0.85,
+                    "source": "Generic"
+                },
+                {
+                    "name": "Product_ID",
+                    "semantic_type": "identifier",
+                    "generator": "pattern_generator",
+                    "generator_hint": "pattern_generator",
+                    "unique": true,
+                    "nullable": true,
+                    "pattern": null,
+                    "enum": null,
+                    "dependencies": [],
+                    "relationships": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 1,
+                        "max": 100,
+                        "length": null,
+                        "unique": true,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null
+                    },
+                    "description": "Foreign key referencing the Products table.",
+                    "confidence": 0.85,
+                    "source": "Generic"
+                },
+                {
+                    "name": "Quantity",
+                    "semantic_type": "free_text",
+                    "generator": "string_generator",
+                    "generator_hint": "string_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "enum": null,
+                    "dependencies": [],
+                    "relationships": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 1,
+                        "max": 100,
+                        "length": null,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null
+                    },
+                    "description": "Number of units ordered for this line item.",
+                    "confidence": 0.9,
+                    "source": "Generic"
+                },
+                {
+                    "name": "Unit_Price",
+                    "semantic_type": "financial_amount",
+                    "generator": "numeric_generator",
+                    "generator_hint": "numeric_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "enum": null,
+                    "dependencies": [],
+                    "relationships": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 0.0,
+                        "max": 100.0,
+                        "length": null,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null
+                    },
+                    "description": "Price per unit at the time of order.",
+                    "confidence": 0.9,
+                    "source": "Generic"
+                },
+                {
+                    "name": "Discount_Pct",
+                    "semantic_type": "percentage",
+                    "generator": "numeric_generator",
+                    "generator_hint": "numeric_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "enum": null,
+                    "dependencies": [],
+                    "relationships": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 0,
+                        "max": 100,
+                        "length": null,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null
+                    },
+                    "description": "Discount percentage applied to this line item, range 0-100.",
+                    "confidence": 0.85,
+                    "source": "Generic"
+                },
+                {
+                    "name": "Line_Total",
+                    "semantic_type": "free_text",
+                    "generator": "string_generator",
+                    "generator_hint": "string_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "enum": null,
+                    "dependencies": [
+                        {
+                            "target": "Quantity",
+                            "rule": "MULTIPLY"
+                        }
+                    ],
+                    "relationships": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 0.0,
+                        "max": 100.0,
+                        "length": null,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null
+                    },
+                    "description": "Quantity multiplied by unit price after discount.",
+                    "confidence": 0.9,
+                    "source": "Generic"
+                }
+            ]
+        },
+        "Products": {
+            "entity_name": "Products",
+            "primary_key": "Product_ID",
+            "relationships": [
+                {
+                    "parent": "Customers",
+                    "child": "Products",
+                    "pk": "Customer_ID",
+                    "fk": "Product_ID",
+                    "cardinality": "1:M",
+                    "confidence": 0.85
+                },
+                {
+                    "parent": "Products",
+                    "child": "Inventory",
+                    "pk": "Product_ID",
+                    "fk": "Product_ID",
+                    "cardinality": "M:M",
+                    "confidence": 0.9
+                },
+                {
+                    "parent": "Products",
+                    "child": "Reviews",
+                    "pk": "Product_ID",
+                    "fk": "Product_ID",
+                    "cardinality": "M:M",
+                    "confidence": 0.9
+                }
+            ],
+            "estimated_count": 100,
+            "dependencies": [
+                "Customers"
+            ],
+            "distribution": {
+                "type": "Uniform",
+                "parameters": {}
+            },
+            "columns": [
+                {
+                    "name": "Product_ID",
+                    "semantic_type": "identifier",
+                    "generator": "pattern_generator",
+                    "generator_hint": "pattern_generator",
+                    "unique": true,
+                    "nullable": true,
+                    "pattern": null,
+                    "enum": null,
+                    "dependencies": [],
+                    "relationships": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 1,
+                        "max": 100,
+                        "length": null,
+                        "unique": true,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null
+                    },
+                    "description": "Unique identifier for each product.",
+                    "confidence": 0.85,
+                    "source": "Generic"
+                },
+                {
+                    "name": "Product_SKU",
+                    "semantic_type": "free_text",
+                    "generator": "string_generator",
+                    "generator_hint": "string_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "enum": null,
+                    "dependencies": [],
+                    "relationships": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 20,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null,
+                        "min_length": 1
+                    },
+                    "description": "Stock keeping unit code for the product.",
+                    "confidence": 0.9,
+                    "source": "Generic"
+                },
+                {
+                    "name": "Product_Name",
+                    "semantic_type": "free_text",
+                    "generator": "string_generator",
+                    "generator_hint": "string_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "enum": null,
+                    "dependencies": [],
+                    "relationships": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 100,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null,
+                        "min_length": 1
+                    },
+                    "description": "Display name of the product.",
+                    "confidence": 0.9,
+                    "source": "Generic"
+                },
+                {
+                    "name": "Product_Category",
+                    "semantic_type": "free_text",
+                    "generator": "string_generator",
+                    "generator_hint": "string_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "enum": [
+                        "1",
+                        "2",
+                        "3",
+                        "4",
+                        "5"
+                    ],
+                    "dependencies": [],
+                    "relationships": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 1,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": [
+                            "1",
+                            "2",
+                            "3",
+                            "4",
+                            "5"
+                        ],
+                        "regex": null,
+                        "min_length": 1,
+                        "categories": [
+                            "1",
+                            "2",
+                            "3",
+                            "4",
+                            "5"
+                        ]
+                    },
+                    "description": "Category code. 1=Electronics, 2=Apparel, 3=Home & Kitchen, 4=Beauty, 5=Sports & Outdoors.",
+                    "confidence": 0.9,
+                    "source": "Generic"
+                },
+                {
+                    "name": "Unit_Price",
+                    "semantic_type": "financial_amount",
+                    "generator": "numeric_generator",
+                    "generator_hint": "numeric_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "enum": null,
+                    "dependencies": [],
+                    "relationships": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 0.0,
+                        "max": 100.0,
+                        "length": null,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null
+                    },
+                    "description": "Standard listed price for the product.",
+                    "confidence": 0.9,
+                    "source": "Generic"
+                },
+                {
+                    "name": "Supplier_ID",
+                    "semantic_type": "organization",
+                    "generator": "supplier_id_generator",
+                    "generator_hint": "faker_company",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "enum": null,
+                    "dependencies": [],
+                    "relationships": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 1,
+                        "max": 100,
+                        "length": null,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null
+                    },
+                    "description": "Foreign key referencing the Suppliers table.",
+                    "confidence": 0.95,
+                    "source": "Generic"
+                }
+            ]
+        },
+        "Inventory": {
+            "entity_name": "Inventory",
+            "primary_key": "Inventory_ID",
+            "relationships": [
+                {
+                    "parent": "Customers",
+                    "child": "Inventory",
+                    "pk": "Customer_ID",
+                    "fk": "Inventory_ID",
+                    "cardinality": "M:M",
+                    "confidence": 0.85
+                },
+                {
+                    "parent": "Customers",
+                    "child": "Inventory",
+                    "pk": "Customer_ID",
+                    "fk": "Warehouse_Code",
+                    "cardinality": "M:M",
+                    "confidence": 0.85
+                },
+                {
+                    "parent": "Products",
+                    "child": "Inventory",
+                    "pk": "Product_ID",
+                    "fk": "Product_ID",
+                    "cardinality": "M:M",
+                    "confidence": 0.9
+                }
+            ],
+            "estimated_count": 100,
+            "dependencies": [
+                "Customers",
+                "Customers",
+                "Products"
+            ],
+            "distribution": {
+                "type": "Uniform",
+                "parameters": {}
+            },
+            "columns": [
+                {
+                    "name": "Inventory_ID",
+                    "semantic_type": "identifier",
+                    "generator": "pattern_generator",
+                    "generator_hint": "pattern_generator",
+                    "unique": true,
+                    "nullable": true,
+                    "pattern": "INVE{seq:3}",
+                    "enum": null,
+                    "dependencies": [],
+                    "relationships": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 1,
+                        "max": 100,
+                        "length": null,
+                        "unique": true,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": "^INVE\\d{3}$"
+                    },
+                    "description": "Unique identifier for each inventory record.",
+                    "confidence": 0.85,
+                    "source": "Generic"
+                },
+                {
+                    "name": "Product_ID",
+                    "semantic_type": "identifier",
+                    "generator": "pattern_generator",
+                    "generator_hint": "pattern_generator",
+                    "unique": true,
+                    "nullable": true,
+                    "pattern": null,
+                    "enum": null,
+                    "dependencies": [],
+                    "relationships": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 1,
+                        "max": 100,
+                        "length": null,
+                        "unique": true,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null
+                    },
+                    "description": "Foreign key referencing the Products table.",
+                    "confidence": 0.85,
+                    "source": "Generic"
+                },
+                {
+                    "name": "Warehouse_Code",
+                    "semantic_type": "identifier",
+                    "generator": "pattern_generator",
+                    "generator_hint": "pattern_generator",
+                    "unique": true,
+                    "nullable": true,
+                    "pattern": null,
+                    "enum": null,
+                    "dependencies": [],
+                    "relationships": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 10,
+                        "unique": true,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null,
+                        "min_length": 1
+                    },
+                    "description": "Code identifying the warehouse holding the stock.",
+                    "confidence": 0.85,
+                    "source": "Generic"
+                },
+                {
+                    "name": "Quantity_On_Hand",
+                    "semantic_type": "quantity",
+                    "generator": "numeric_generator",
+                    "generator_hint": "numeric_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "enum": null,
+                    "dependencies": [],
+                    "relationships": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 1,
+                        "max": 100,
+                        "length": null,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null
+                    },
+                    "description": "Current available stock quantity.",
+                    "confidence": 0.9,
+                    "source": "Generic"
+                },
+                {
+                    "name": "Reorder_Level",
+                    "semantic_type": "numeric_value",
+                    "generator": "numeric_generator",
+                    "generator_hint": "numeric_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "enum": null,
+                    "dependencies": [],
+                    "relationships": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 1,
+                        "max": 100,
+                        "length": null,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null
+                    },
+                    "description": "Stock threshold at which reordering is triggered.",
+                    "confidence": 0.9,
+                    "source": "Generic"
+                }
+            ]
+        },
+        "Payments": {
+            "entity_name": "Payments",
+            "primary_key": "Order_ID",
+            "relationships": [
+                {
+                    "parent": "Orders",
+                    "child": "Payments",
+                    "pk": "Order_ID",
+                    "fk": "Order_ID",
+                    "cardinality": "1:M",
+                    "confidence": 0.9
+                }
+            ],
+            "estimated_count": 100,
+            "dependencies": [
+                "Orders"
+            ],
+            "distribution": {
+                "type": "Uniform",
+                "parameters": {}
+            },
+            "columns": [
+                {
+                    "name": "Payment_ID",
+                    "semantic_type": "financial_amount",
+                    "generator": "numeric_generator",
+                    "generator_hint": "numeric_generator",
+                    "unique": true,
+                    "nullable": true,
+                    "pattern": null,
+                    "enum": null,
+                    "dependencies": [],
+                    "relationships": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 1,
+                        "max": 100,
+                        "length": null,
+                        "unique": true,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null
+                    },
+                    "description": "Unique identifier for each payment transaction.",
+                    "confidence": 0.95,
+                    "source": "Generic"
+                },
+                {
+                    "name": "Order_ID",
+                    "semantic_type": "identifier",
+                    "generator": "pattern_generator",
+                    "generator_hint": "pattern_generator",
+                    "unique": true,
+                    "nullable": true,
+                    "pattern": null,
+                    "enum": null,
+                    "dependencies": [],
+                    "relationships": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 1,
+                        "max": 100,
+                        "length": null,
+                        "unique": true,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null
+                    },
+                    "description": "Foreign key referencing the Orders table.",
+                    "confidence": 0.85,
+                    "source": "Generic"
+                },
+                {
+                    "name": "Payment_Method",
+                    "semantic_type": "financial_amount",
+                    "generator": "numeric_generator",
+                    "generator_hint": "numeric_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "enum": [
+                        "1",
+                        "2",
+                        "3",
+                        "4",
+                        "5"
+                    ],
+                    "dependencies": [],
+                    "relationships": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 1,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": [
+                            "1",
+                            "2",
+                            "3",
+                            "4",
+                            "5"
+                        ],
+                        "regex": null,
+                        "min_length": 1,
+                        "categories": [
+                            "1",
+                            "2",
+                            "3",
+                            "4",
+                            "5"
+                        ]
+                    },
+                    "description": "Method used for payment. 1=Credit Card, 2=Debit Card, 3=UPI, 4=Net Banking, 5=COD.",
+                    "confidence": 0.95,
+                    "source": "Generic"
+                },
+                {
+                    "name": "Payment_Status",
+                    "semantic_type": "financial_amount",
+                    "generator": "numeric_generator",
+                    "generator_hint": "numeric_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "enum": [
+                        "1",
+                        "2",
+                        "3",
+                        "4"
+                    ],
+                    "dependencies": [],
+                    "relationships": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 1,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": [
+                            "1",
+                            "2",
+                            "3",
+                            "4"
+                        ],
+                        "regex": null,
+                        "min_length": 1,
+                        "categories": [
+                            "1",
+                            "2",
+                            "3",
+                            "4"
+                        ]
+                    },
+                    "description": "Status of payment. 1=Success, 2=Failed, 3=Refunded, 4=Pending.",
+                    "confidence": 0.95,
+                    "source": "Generic"
+                },
+                {
+                    "name": "Amount_Paid",
+                    "semantic_type": "financial_amount",
+                    "generator": "numeric_generator",
+                    "generator_hint": "numeric_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "enum": null,
+                    "dependencies": [],
+                    "relationships": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 0.0,
+                        "max": 100.0,
+                        "length": null,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null
+                    },
+                    "description": "Amount paid in this transaction.",
+                    "confidence": 0.9,
+                    "source": "Generic"
+                },
+                {
+                    "name": "Payment_Date",
+                    "semantic_type": "financial_amount",
+                    "generator": "numeric_generator",
+                    "generator_hint": "numeric_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "enum": null,
+                    "dependencies": [],
+                    "relationships": [],
+                    "default_value": null,
+                    "constraints": {
+                        "length": null,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null,
+                        "start_date": "2020-01-01T00:00:00",
+                        "end_date": "2025-12-31T00:00:00"
+                    },
+                    "description": "Date the payment was processed.",
+                    "confidence": 0.95,
+                    "source": "Generic"
+                }
+            ]
+        },
+        "Shipping": {
+            "entity_name": "Shipping",
+            "primary_key": "Shipping_ID",
+            "relationships": [
+                {
+                    "parent": "Customers",
+                    "child": "Shipping",
+                    "pk": "Customer_ID",
+                    "fk": "Shipping_ID",
+                    "cardinality": "1:M",
+                    "confidence": 0.85
+                },
+                {
+                    "parent": "Orders",
+                    "child": "Shipping",
+                    "pk": "Order_ID",
+                    "fk": "Order_ID",
+                    "cardinality": "1:M",
+                    "confidence": 0.9
+                }
+            ],
+            "estimated_count": 100,
+            "dependencies": [
+                "Customers",
+                "Orders"
+            ],
+            "distribution": {
+                "type": "Uniform",
+                "parameters": {}
+            },
+            "columns": [
+                {
+                    "name": "Shipping_ID",
+                    "semantic_type": "identifier",
+                    "generator": "pattern_generator",
+                    "generator_hint": "pattern_generator",
+                    "unique": true,
+                    "nullable": true,
+                    "pattern": "SHIP{seq:3}",
+                    "enum": null,
+                    "dependencies": [],
+                    "relationships": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 1,
+                        "max": 100,
+                        "length": null,
+                        "unique": true,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": "^SHIP\\d{3}$"
+                    },
+                    "description": "Unique identifier for each shipment.",
+                    "confidence": 0.85,
+                    "source": "Generic"
+                },
+                {
+                    "name": "Order_ID",
+                    "semantic_type": "identifier",
+                    "generator": "pattern_generator",
+                    "generator_hint": "pattern_generator",
+                    "unique": true,
+                    "nullable": true,
+                    "pattern": null,
+                    "enum": null,
+                    "dependencies": [],
+                    "relationships": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 1,
+                        "max": 100,
+                        "length": null,
+                        "unique": true,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null
+                    },
+                    "description": "Foreign key referencing the Orders table.",
+                    "confidence": 0.85,
+                    "source": "Generic"
+                },
+                {
+                    "name": "Carrier_Name",
+                    "semantic_type": "organization",
+                    "generator": "string_generator",
+                    "generator_hint": "faker_company",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "enum": [
+                        "FedEx",
+                        "DHL",
+                        "BlueDart",
+                        "Delhivery",
+                        "UPS"
+                    ],
+                    "dependencies": [],
+                    "relationships": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 30,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": [
+                            "FedEx",
+                            "DHL",
+                            "BlueDart",
+                            "Delhivery",
+                            "UPS"
+                        ],
+                        "regex": null,
+                        "min_length": 1,
+                        "categories": [
+                            "FedEx",
+                            "DHL",
+                            "BlueDart",
+                            "Delhivery",
+                            "UPS"
+                        ]
+                    },
+                    "description": "Logistics carrier handling delivery, e.g. FedEx, DHL, BlueDart, Delhivery, UPS.",
+                    "confidence": 0.9,
+                    "source": "Generic"
+                },
+                {
+                    "name": "Tracking_Number",
+                    "semantic_type": "free_text",
+                    "generator": "string_generator",
+                    "generator_hint": "string_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "enum": null,
+                    "dependencies": [],
+                    "relationships": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 20,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null,
+                        "min_length": 1,
+                        "formula": "Carrier-issued tracking number for the shipment"
+                    },
+                    "description": "Carrier-issued tracking number for the shipment.",
+                    "confidence": 0.9,
+                    "source": "Generic"
+                },
+                {
+                    "name": "Shipped_Date",
+                    "semantic_type": "date",
+                    "generator": "date_generator",
+                    "generator_hint": "date_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "enum": null,
+                    "dependencies": [],
+                    "relationships": [],
+                    "default_value": null,
+                    "constraints": {
+                        "length": null,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null,
+                        "start_date": "2020-01-01T00:00:00",
+                        "end_date": "2025-12-31T00:00:00"
+                    },
+                    "description": "Date the order was shipped.",
+                    "confidence": 0.9,
+                    "source": "Generic"
+                },
+                {
+                    "name": "Delivered_Date",
+                    "semantic_type": "date",
+                    "generator": "date_generator",
+                    "generator_hint": "date_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "enum": null,
+                    "dependencies": [],
+                    "relationships": [],
+                    "default_value": null,
+                    "constraints": {
+                        "length": null,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null,
+                        "start_date": "2020-01-01T00:00:00",
+                        "end_date": "2025-12-31T00:00:00"
+                    },
+                    "description": "Date the order was delivered.",
+                    "confidence": 0.9,
+                    "source": "Generic"
+                },
+                {
+                    "name": "Delivery_Status",
+                    "semantic_type": "free_text",
+                    "generator": "string_generator",
+                    "generator_hint": "string_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "enum": [
+                        "1",
+                        "2",
+                        "3",
+                        "4"
+                    ],
+                    "dependencies": [],
+                    "relationships": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 1,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": [
+                            "1",
+                            "2",
+                            "3",
+                            "4"
+                        ],
+                        "regex": null,
+                        "min_length": 1,
+                        "categories": [
+                            "1",
+                            "2",
+                            "3",
+                            "4"
+                        ]
+                    },
+                    "description": "Status of delivery. 1=In Transit, 2=Delivered, 3=Delayed, 4=Returned to Sender.",
+                    "confidence": 0.9,
+                    "source": "Generic"
+                }
+            ]
+        },
+        "Returns": {
+            "entity_name": "Returns",
+            "primary_key": "Return_ID",
+            "relationships": [
+                {
+                    "parent": "Customers",
+                    "child": "Returns",
+                    "pk": "Customer_ID",
+                    "fk": "Return_ID",
+                    "cardinality": "1:M",
+                    "confidence": 0.85
+                },
+                {
+                    "parent": "Order_Items",
+                    "child": "Returns",
+                    "pk": "Order_Item_ID",
+                    "fk": "Order_Item_ID",
+                    "cardinality": "1:M",
+                    "confidence": 0.9
+                }
+            ],
+            "estimated_count": 100,
+            "dependencies": [
+                "Customers",
+                "Order_Items"
+            ],
+            "distribution": {
+                "type": "Uniform",
+                "parameters": {}
+            },
+            "columns": [
+                {
+                    "name": "Return_ID",
+                    "semantic_type": "identifier",
+                    "generator": "pattern_generator",
+                    "generator_hint": "pattern_generator",
+                    "unique": true,
+                    "nullable": true,
+                    "pattern": null,
+                    "enum": null,
+                    "dependencies": [],
+                    "relationships": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 1,
+                        "max": 100,
+                        "length": null,
+                        "unique": true,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null
+                    },
+                    "description": "Unique identifier for each return record.",
+                    "confidence": 0.85,
+                    "source": "Generic"
+                },
+                {
+                    "name": "Order_Item_ID",
+                    "semantic_type": "identifier",
+                    "generator": "pattern_generator",
+                    "generator_hint": "pattern_generator",
+                    "unique": true,
+                    "nullable": true,
+                    "pattern": null,
+                    "enum": null,
+                    "dependencies": [],
+                    "relationships": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 1,
+                        "max": 100,
+                        "length": null,
+                        "unique": true,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null
+                    },
+                    "description": "Foreign key referencing the Order_Items table.",
+                    "confidence": 0.85,
+                    "source": "Generic"
+                },
+                {
+                    "name": "Refund_Reason",
+                    "semantic_type": "free_text",
+                    "generator": "string_generator",
+                    "generator_hint": "string_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "enum": [
+                        "1",
+                        "2",
+                        "3",
+                        "4",
+                        "5"
+                    ],
+                    "dependencies": [],
+                    "relationships": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 1,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": [
+                            "1",
+                            "2",
+                            "3",
+                            "4",
+                            "5"
+                        ],
+                        "regex": null,
+                        "min_length": 1,
+                        "categories": [
+                            "1",
+                            "2",
+                            "3",
+                            "4",
+                            "5"
+                        ]
+                    },
+                    "description": "Reason for return. 1=Defective, 2=Wrong Item, 3=Size Issue, 4=Changed Mind, 5=Late Delivery.",
+                    "confidence": 0.8,
+                    "source": "Generic"
+                },
+                {
+                    "name": "Refund_Amount",
+                    "semantic_type": "financial_amount",
+                    "generator": "numeric_generator",
+                    "generator_hint": "numeric_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "enum": null,
+                    "dependencies": [],
+                    "relationships": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 0.0,
+                        "max": 100.0,
+                        "length": null,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null
+                    },
+                    "description": "Amount refunded to the customer.",
+                    "confidence": 0.9,
+                    "source": "Generic"
+                },
+                {
+                    "name": "Return_Date",
+                    "semantic_type": "date",
+                    "generator": "date_generator",
+                    "generator_hint": "date_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "enum": null,
+                    "dependencies": [],
+                    "relationships": [],
+                    "default_value": null,
+                    "constraints": {
+                        "length": null,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null,
+                        "start_date": "2020-01-01T00:00:00",
+                        "end_date": "2025-12-31T00:00:00"
+                    },
+                    "description": "Date the return was processed.",
+                    "confidence": 0.9,
+                    "source": "Generic"
+                }
+            ]
+        },
+        "Reviews": {
+            "entity_name": "Reviews",
+            "primary_key": "Review_ID",
+            "relationships": [
+                {
+                    "parent": "Customers",
+                    "child": "Reviews",
+                    "pk": "Customer_ID",
+                    "fk": "Review_ID",
+                    "cardinality": "M:M",
+                    "confidence": 0.85
+                },
+                {
+                    "parent": "Customers",
+                    "child": "Reviews",
+                    "pk": "Customer_ID",
+                    "fk": "Customer_ID",
+                    "cardinality": "M:M",
+                    "confidence": 0.9
+                },
+                {
+                    "parent": "Products",
+                    "child": "Reviews",
+                    "pk": "Product_ID",
+                    "fk": "Product_ID",
+                    "cardinality": "M:M",
+                    "confidence": 0.9
+                }
+            ],
+            "estimated_count": 100,
+            "dependencies": [
+                "Customers",
+                "Customers",
+                "Products"
+            ],
+            "distribution": {
+                "type": "Uniform",
+                "parameters": {}
+            },
+            "columns": [
+                {
+                    "name": "Review_ID",
+                    "semantic_type": "identifier",
+                    "generator": "pattern_generator",
+                    "generator_hint": "pattern_generator",
+                    "unique": true,
+                    "nullable": true,
+                    "pattern": null,
+                    "enum": null,
+                    "dependencies": [],
+                    "relationships": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 1,
+                        "max": 100,
+                        "length": null,
+                        "unique": true,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null
+                    },
+                    "description": "Unique identifier for each review.",
+                    "confidence": 0.85,
+                    "source": "Generic"
+                },
+                {
+                    "name": "Customer_ID",
+                    "semantic_type": "identifier",
+                    "generator": "pattern_generator",
+                    "generator_hint": "pattern_generator",
+                    "unique": true,
+                    "nullable": true,
+                    "pattern": null,
+                    "enum": null,
+                    "dependencies": [],
+                    "relationships": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 1,
+                        "max": 100,
+                        "length": null,
+                        "unique": true,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null
+                    },
+                    "description": "Foreign key referencing the Customers table.",
+                    "confidence": 0.85,
+                    "source": "Generic"
+                },
+                {
+                    "name": "Product_ID",
+                    "semantic_type": "identifier",
+                    "generator": "pattern_generator",
+                    "generator_hint": "pattern_generator",
+                    "unique": true,
+                    "nullable": true,
+                    "pattern": null,
+                    "enum": null,
+                    "dependencies": [],
+                    "relationships": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 1,
+                        "max": 100,
+                        "length": null,
+                        "unique": true,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null
+                    },
+                    "description": "Foreign key referencing the Products table.",
+                    "confidence": 0.85,
+                    "source": "Generic"
+                },
+                {
+                    "name": "Rating",
+                    "semantic_type": "numeric",
+                    "generator": "numeric_generator",
+                    "generator_hint": "numeric_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "enum": null,
+                    "dependencies": [],
+                    "relationships": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 1,
+                        "max": 5,
+                        "length": null,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null
+                    },
+                    "description": "Star rating given by the customer, ranging from 1 to 5.",
+                    "confidence": 1.0,
+                    "source": "Generic"
+                },
+                {
+                    "name": "Review_Text",
+                    "semantic_type": "free_text",
+                    "generator": "string_generator",
+                    "generator_hint": "string_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "enum": null,
+                    "dependencies": [],
+                    "relationships": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 255,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null,
+                        "min_length": 1,
+                        "formula": "Free-text review comments left by the customer"
+                    },
+                    "description": "Free-text review comments left by the customer.",
+                    "confidence": 0.9,
+                    "source": "Generic"
+                }
+            ]
+        },
+        "Promotions": {
+            "entity_name": "Promotions",
+            "primary_key": "Promotion_ID",
+            "relationships": [
+                {
+                    "parent": "Customers",
+                    "child": "Promotions",
+                    "pk": "Customer_ID",
+                    "fk": "Promotion_ID",
+                    "cardinality": "1:M",
+                    "confidence": 0.85
+                },
+                {
+                    "parent": "Customers",
+                    "child": "Promotions",
+                    "pk": "Customer_ID",
+                    "fk": "Discount_Code",
+                    "cardinality": "1:M",
+                    "confidence": 0.85
+                }
+            ],
+            "estimated_count": 100,
+            "dependencies": [
+                "Customers",
+                "Customers"
+            ],
+            "distribution": {
+                "type": "Uniform",
+                "parameters": {}
+            },
+            "columns": [
+                {
+                    "name": "Promotion_ID",
+                    "semantic_type": "identifier",
+                    "generator": "pattern_generator",
+                    "generator_hint": "pattern_generator",
+                    "unique": true,
+                    "nullable": true,
+                    "pattern": null,
+                    "enum": null,
+                    "dependencies": [],
+                    "relationships": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 1,
+                        "max": 100,
+                        "length": null,
+                        "unique": true,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null
+                    },
+                    "description": "Unique identifier for each promotion.",
+                    "confidence": 0.85,
+                    "source": "Generic"
+                },
+                {
+                    "name": "Discount_Code",
+                    "semantic_type": "identifier",
+                    "generator": "pattern_generator",
+                    "generator_hint": "pattern_generator",
+                    "unique": true,
+                    "nullable": true,
+                    "pattern": null,
+                    "enum": null,
+                    "dependencies": [],
+                    "relationships": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 15,
+                        "unique": true,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null,
+                        "min_length": 1
+                    },
+                    "description": "Code customers enter to redeem the promotion.",
+                    "confidence": 0.85,
+                    "source": "Generic"
+                },
+                {
+                    "name": "Discount_Pct",
+                    "semantic_type": "percentage",
+                    "generator": "numeric_generator",
+                    "generator_hint": "numeric_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "enum": null,
+                    "dependencies": [],
+                    "relationships": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 0,
+                        "max": 100,
+                        "length": null,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null
+                    },
+                    "description": "Discount percentage offered, range 0-100.",
+                    "confidence": 0.85,
+                    "source": "Generic"
+                },
+                {
+                    "name": "Start_Date",
+                    "semantic_type": "date",
+                    "generator": "date_generator",
+                    "generator_hint": "date_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "enum": null,
+                    "dependencies": [],
+                    "relationships": [],
+                    "default_value": null,
+                    "constraints": {
+                        "length": null,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null,
+                        "start_date": "2020-01-01T00:00:00",
+                        "end_date": "2025-12-31T00:00:00"
+                    },
+                    "description": "Date the promotion becomes active.",
+                    "confidence": 0.9,
+                    "source": "Generic"
+                },
+                {
+                    "name": "End_Date",
+                    "semantic_type": "date",
+                    "generator": "date_generator",
+                    "generator_hint": "date_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "enum": null,
+                    "dependencies": [],
+                    "relationships": [],
+                    "default_value": null,
+                    "constraints": {
+                        "length": null,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null,
+                        "start_date": "2020-01-01T00:00:00",
+                        "end_date": "2025-12-31T00:00:00"
+                    },
+                    "description": "Date the promotion expires.",
+                    "confidence": 0.9,
+                    "source": "Generic"
+                }
+            ]
+        },
+        "Stores": {
+            "entity_name": "Stores",
+            "primary_key": "Store_ID",
+            "relationships": [
+                {
+                    "parent": "Customers",
+                    "child": "Stores",
+                    "pk": "Customer_ID",
+                    "fk": "Store_ID",
+                    "cardinality": "1:M",
+                    "confidence": 0.85
+                }
+            ],
+            "estimated_count": 100,
+            "dependencies": [
+                "Customers"
+            ],
+            "distribution": {
+                "type": "Uniform",
+                "parameters": {}
+            },
+            "columns": [
+                {
+                    "name": "Store_ID",
+                    "semantic_type": "identifier",
+                    "generator": "pattern_generator",
+                    "generator_hint": "pattern_generator",
+                    "unique": true,
+                    "nullable": true,
+                    "pattern": null,
+                    "enum": null,
+                    "dependencies": [],
+                    "relationships": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 1,
+                        "max": 100,
+                        "length": null,
+                        "unique": true,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null
+                    },
+                    "description": "Unique identifier for each store.",
+                    "confidence": 0.85,
+                    "source": "Generic"
+                },
+                {
+                    "name": "Store_Region",
+                    "semantic_type": "location",
+                    "generator": "string_generator",
+                    "generator_hint": "faker_address",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "enum": [
+                        "1",
+                        "2",
+                        "3",
+                        "4",
+                        "5"
+                    ],
+                    "dependencies": [],
+                    "relationships": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 1,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": [
+                            "1",
+                            "2",
+                            "3",
+                            "4",
+                            "5"
+                        ],
+                        "regex": null,
+                        "min_length": 1,
+                        "categories": [
+                            "1",
+                            "2",
+                            "3",
+                            "4",
+                            "5"
+                        ]
+                    },
+                    "description": "Region code. 1=North, 2=South, 3=East, 4=West, 5=Central.",
+                    "confidence": 0.9,
+                    "source": "Generic"
+                },
+                {
+                    "name": "Store_Manager",
+                    "semantic_type": "human_name",
+                    "generator": "string_generator",
+                    "generator_hint": "faker_name",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "enum": null,
+                    "dependencies": [],
+                    "relationships": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 100,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null,
+                        "min_length": 1
+                    },
+                    "description": "Full name of the store manager.",
+                    "confidence": 0.95,
+                    "source": "Generic"
+                },
+                {
+                    "name": "Store_Opened_Date",
+                    "semantic_type": "date",
+                    "generator": "date_generator",
+                    "generator_hint": "date_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "enum": null,
+                    "dependencies": [],
+                    "relationships": [],
+                    "default_value": null,
+                    "constraints": {
+                        "length": null,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null,
+                        "start_date": "2020-01-01T00:00:00",
+                        "end_date": "2025-12-31T00:00:00"
+                    },
+                    "description": "Date the store became operational.",
+                    "confidence": 0.9,
+                    "source": "Generic"
+                }
+            ]
+        },
+        "Suppliers": {
+            "entity_name": "Suppliers",
+            "primary_key": "Supplier_ID",
+            "relationships": [],
+            "estimated_count": 100,
+            "dependencies": [],
+            "distribution": {
+                "type": "Uniform",
+                "parameters": {}
+            },
+            "columns": [
+                {
+                    "name": "Supplier_ID",
+                    "semantic_type": "organization",
+                    "generator": "supplier_id_generator",
+                    "generator_hint": "faker_company",
+                    "unique": true,
+                    "nullable": true,
+                    "pattern": null,
+                    "enum": null,
+                    "dependencies": [],
+                    "relationships": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 1,
+                        "max": 100,
+                        "length": null,
+                        "unique": true,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null
+                    },
+                    "description": "Unique identifier for each supplier.",
+                    "confidence": 0.95,
+                    "source": "Generic"
+                },
+                {
+                    "name": "Supplier_Name",
+                    "semantic_type": "organization",
+                    "generator": "string_generator",
+                    "generator_hint": "faker_company",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "enum": null,
+                    "dependencies": [],
+                    "relationships": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 100,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null,
+                        "min_length": 1
+                    },
+                    "description": "Registered business name of the supplier.",
+                    "confidence": 0.95,
+                    "source": "Generic"
+                },
+                {
+                    "name": "Supplier_Contact_Email",
+                    "semantic_type": "email",
+                    "generator": "email_generator",
+                    "generator_hint": "faker_email",
+                    "unique": true,
+                    "nullable": true,
+                    "pattern": null,
+                    "enum": null,
+                    "dependencies": [],
+                    "relationships": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 100,
+                        "unique": true,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null,
+                        "min_length": 1
+                    },
+                    "description": "Primary contact email for the supplier.",
+                    "confidence": 0.95,
+                    "source": "Generic"
+                },
+                {
+                    "name": "Supplier_Country",
+                    "semantic_type": "organization",
+                    "generator": "string_generator",
+                    "generator_hint": "faker_company",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "enum": null,
+                    "dependencies": [],
+                    "relationships": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 50,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null,
+                        "min_length": 1
+                    },
+                    "description": "Country where the supplier is based.",
+                    "confidence": 0.95,
+                    "source": "Generic"
+                }
+            ]
+        }
+    },
+    "relationships": [
+        {
+            "parent": "Customers",
+            "child": "Orders",
+            "pk": "Customer_ID",
+            "fk": "Order_ID",
+            "cardinality": "1:M",
+            "confidence": 0.85
+        },
+        {
+            "parent": "Customers",
+            "child": "Orders",
+            "pk": "Customer_ID",
+            "fk": "Customer_ID",
+            "cardinality": "1:M",
+            "confidence": 0.9
+        },
+        {
+            "parent": "Customers",
+            "child": "Orders",
+            "pk": "Customer_ID",
+            "fk": "Discount_Code",
+            "cardinality": "1:M",
+            "confidence": 0.85
+        },
+        {
+            "parent": "Customers",
+            "child": "Order_Items",
+            "pk": "Customer_ID",
+            "fk": "Order_Item_ID",
+            "cardinality": "1:M",
+            "confidence": 0.85
+        },
+        {
+            "parent": "Customers",
+            "child": "Order_Items",
+            "pk": "Customer_ID",
+            "fk": "Product_ID",
+            "cardinality": "1:M",
+            "confidence": 0.85
+        },
+        {
+            "parent": "Customers",
+            "child": "Products",
+            "pk": "Customer_ID",
+            "fk": "Product_ID",
+            "cardinality": "1:M",
+            "confidence": 0.85
+        },
+        {
+            "parent": "Customers",
+            "child": "Inventory",
+            "pk": "Customer_ID",
+            "fk": "Inventory_ID",
+            "cardinality": "M:M",
+            "confidence": 0.85
+        },
+        {
+            "parent": "Customers",
+            "child": "Inventory",
+            "pk": "Customer_ID",
+            "fk": "Warehouse_Code",
+            "cardinality": "M:M",
+            "confidence": 0.85
+        },
+        {
+            "parent": "Customers",
+            "child": "Shipping",
+            "pk": "Customer_ID",
+            "fk": "Shipping_ID",
+            "cardinality": "1:M",
+            "confidence": 0.85
+        },
+        {
+            "parent": "Customers",
+            "child": "Returns",
+            "pk": "Customer_ID",
+            "fk": "Return_ID",
+            "cardinality": "1:M",
+            "confidence": 0.85
+        },
+        {
+            "parent": "Customers",
+            "child": "Reviews",
+            "pk": "Customer_ID",
+            "fk": "Review_ID",
+            "cardinality": "M:M",
+            "confidence": 0.85
+        },
+        {
+            "parent": "Customers",
+            "child": "Reviews",
+            "pk": "Customer_ID",
+            "fk": "Customer_ID",
+            "cardinality": "M:M",
+            "confidence": 0.9
+        },
+        {
+            "parent": "Customers",
+            "child": "Promotions",
+            "pk": "Customer_ID",
+            "fk": "Promotion_ID",
+            "cardinality": "1:M",
+            "confidence": 0.85
+        },
+        {
+            "parent": "Customers",
+            "child": "Promotions",
+            "pk": "Customer_ID",
+            "fk": "Discount_Code",
+            "cardinality": "1:M",
+            "confidence": 0.85
+        },
+        {
+            "parent": "Customers",
+            "child": "Stores",
+            "pk": "Customer_ID",
+            "fk": "Store_ID",
+            "cardinality": "1:M",
+            "confidence": 0.85
+        },
+        {
+            "parent": "Orders",
+            "child": "Order_Items",
+            "pk": "Order_ID",
+            "fk": "Order_ID",
+            "cardinality": "1:M",
+            "confidence": 0.9
+        },
+        {
+            "parent": "Orders",
+            "child": "Payments",
+            "pk": "Order_ID",
+            "fk": "Order_ID",
+            "cardinality": "1:M",
+            "confidence": 0.9
+        },
+        {
+            "parent": "Orders",
+            "child": "Shipping",
+            "pk": "Order_ID",
+            "fk": "Order_ID",
+            "cardinality": "1:M",
+            "confidence": 0.9
+        },
+        {
+            "parent": "Order_Items",
+            "child": "Customers",
+            "pk": "Order_Item_ID",
+            "fk": "Customer_ID",
+            "cardinality": "1:M",
+            "confidence": 0.85
+        },
+        {
+            "parent": "Order_Items",
+            "child": "Returns",
+            "pk": "Order_Item_ID",
+            "fk": "Order_Item_ID",
+            "cardinality": "1:M",
+            "confidence": 0.9
+        },
+        {
+            "parent": "Products",
+            "child": "Inventory",
+            "pk": "Product_ID",
+            "fk": "Product_ID",
+            "cardinality": "M:M",
+            "confidence": 0.9
+        },
+        {
+            "parent": "Products",
+            "child": "Reviews",
+            "pk": "Product_ID",
+            "fk": "Product_ID",
+            "cardinality": "M:M",
+            "confidence": 0.9
+        }
+    ],
+    "parent_child_mappings": {
+        "Customers": [
+            "Orders",
+            "Orders",
+            "Orders",
+            "Order_Items",
+            "Order_Items",
+            "Products",
+            "Inventory",
+            "Inventory",
+            "Shipping",
+            "Returns",
+            "Reviews",
+            "Reviews",
+            "Promotions",
+            "Promotions",
+            "Stores"
+        ],
+        "Orders": [
+            "Order_Items",
+            "Payments",
+            "Shipping"
+        ],
+        "Order_Items": [
+            "Customers",
+            "Returns"
+        ],
+        "Products": [
+            "Inventory",
+            "Reviews"
+        ],
+        "Inventory": [],
+        "Payments": [],
+        "Shipping": [],
+        "Returns": [],
+        "Reviews": [],
+        "Promotions": [],
+        "Stores": [],
+        "Suppliers": []
+    },
+    "model_id": "3eea7a59-b109-4d4e-9615-a1560752e9de"
+}

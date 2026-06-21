@@ -1,0 +1,1243 @@
+{
+    "source_blueprint_id": "cfd11979-ea30-4377-849d-653fcbad8d54",
+    "filename": "Finthrive DD.xlsx",
+    "file_type": "excel_specification",
+    "sheets": [
+        {
+            "sheet_name": "Episodes",
+            "is_empty": false,
+            "plan": [
+                {
+                    "column": "Admission_source",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "string_generator"
+                },
+                {
+                    "column": "Admission_type",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "string_generator"
+                },
+                {
+                    "column": "Admit_Date",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "date_generator"
+                },
+                {
+                    "column": "Admit_source_desc",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "string_generator"
+                },
+                {
+                    "column": "Admit_type_desc",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "string_generator"
+                },
+                {
+                    "column": "AdmittingPhysicianNpi",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "string_generator"
+                },
+                {
+                    "column": "Age",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "integer_generator"
+                },
+                {
+                    "column": "Age_days",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "integer_generator"
+                },
+                {
+                    "column": "AttendingPhysicianNpi",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "string_generator"
+                },
+                {
+                    "column": "Bill_Type",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "integer_generator"
+                },
+                {
+                    "column": "Days_to_nxt_visit",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "integer_generator"
+                },
+                {
+                    "column": "Discharge_Date",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "date_generator"
+                },
+                {
+                    "column": "Discharge_stat_desc",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "string_generator"
+                },
+                {
+                    "column": "Discharge_status",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "category_generator"
+                },
+                {
+                    "column": "Gender",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "category_generator"
+                },
+                {
+                    "column": "LOS",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "integer_generator"
+                },
+                {
+                    "column": "Los_adm_pri_proc",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "integer_generator"
+                },
+                {
+                    "column": "Los_in_hrs",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "integer_generator"
+                },
+                {
+                    "column": "Los_pri_proc_disch",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "integer_generator"
+                },
+                {
+                    "column": "Mortality",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "integer_generator"
+                },
+                {
+                    "column": "Ms_drg_Code",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "code_generator"
+                },
+                {
+                    "column": "OperatingPhysicianNpi",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "category_generator"
+                },
+                {
+                    "column": "Pat_mar_stat",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "string_generator"
+                },
+                {
+                    "column": "Patient_Type",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "string_generator"
+                },
+                {
+                    "column": "Payment_actual",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "currency_generator"
+                },
+                {
+                    "column": "Payment_expected",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "currency_generator"
+                },
+                {
+                    "column": "Provider_ID",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "customer_id_generator"
+                },
+                {
+                    "column": "Record_ID",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "customer_id_generator"
+                },
+                {
+                    "column": "ReferringPhysicianNpi",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "string_generator"
+                },
+                {
+                    "column": "ServingPhysicianNpi",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "string_generator"
+                },
+                {
+                    "column": "Total_charges",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "float_generator"
+                },
+                {
+                    "column": "Total_cost",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "currency_generator"
+                },
+                {
+                    "column": "Unique_Patient_ID",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "patient_id_generator"
+                },
+                {
+                    "column": "Visit_order",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "integer_generator"
+                },
+                {
+                    "column": "Zip_code",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "code_generator"
+                },
+                {
+                    "column": "account_balance",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "currency_generator"
+                },
+                {
+                    "column": "amount_copay",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "currency_generator"
+                },
+                {
+                    "column": "amount_deductible",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "currency_generator"
+                },
+                {
+                    "column": "amount_denied",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "currency_generator"
+                },
+                {
+                    "column": "contractual_adjustment",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "float_generator"
+                },
+                {
+                    "column": "days_to_readmit",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "integer_generator"
+                },
+                {
+                    "column": "discount_amount",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "currency_generator"
+                },
+                {
+                    "column": "drg_id",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "customer_id_generator"
+                },
+                {
+                    "column": "eob_writeoff",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "float_generator"
+                },
+                {
+                    "column": "icu_ccu_days",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "integer_generator"
+                },
+                {
+                    "column": "nxt_visit_record_id",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "customer_id_generator"
+                },
+                {
+                    "column": "other_adjustment",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "float_generator"
+                },
+                {
+                    "column": "other_payment",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "currency_generator"
+                },
+                {
+                    "column": "pat_liability_amount",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "currency_generator"
+                },
+                {
+                    "column": "pat_payment",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "currency_generator"
+                },
+                {
+                    "column": "readmit_record_id",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "customer_id_generator"
+                },
+                {
+                    "column": "revised_Pay_Amount",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "currency_generator"
+                },
+                {
+                    "column": "revised_Pay_Amount_indicator",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "currency_generator"
+                },
+                {
+                    "column": "sec_insurance_payment",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "currency_generator"
+                },
+                {
+                    "column": "time_or",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "string_generator"
+                }
+            ]
+        },
+        {
+            "sheet_name": "CPT",
+            "is_empty": false,
+            "plan": [
+                {
+                    "column": "CPT_code",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "string_generator"
+                },
+                {
+                    "column": "CPT_modifier1",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "string_generator"
+                },
+                {
+                    "column": "CPT_modifier2",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "string_generator"
+                },
+                {
+                    "column": "CPT_modifier3",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "string_generator"
+                },
+                {
+                    "column": "Record_ID",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "customer_id_generator"
+                },
+                {
+                    "column": "procedure_day",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "integer_generator"
+                },
+                {
+                    "column": "procedure_order",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "string_generator"
+                }
+            ]
+        },
+        {
+            "sheet_name": "procedures ",
+            "is_empty": false,
+            "plan": [
+                {
+                    "column": "AHRQ_Version",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "integer_generator"
+                },
+                {
+                    "column": "Icd_procedure_code",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "code_generator"
+                },
+                {
+                    "column": "Icd_procedure_desc",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "category_generator"
+                },
+                {
+                    "column": "Proc_Class",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "integer_generator"
+                },
+                {
+                    "column": "Proc_Class_Desc",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "string_generator"
+                },
+                {
+                    "column": "Record_ID",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "customer_id_generator"
+                },
+                {
+                    "column": "procedure_day",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "integer_generator"
+                },
+                {
+                    "column": "procedure_order",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "string_generator"
+                }
+            ]
+        },
+        {
+            "sheet_name": "diagnoses",
+            "is_empty": false,
+            "plan": [
+                {
+                    "column": "AHRQ_version",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "integer_generator"
+                },
+                {
+                    "column": "Record_ID",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "customer_id_generator"
+                },
+                {
+                    "column": "body_system",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "integer_generator"
+                },
+                {
+                    "column": "body_system_desc",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "string_generator"
+                },
+                {
+                    "column": "chronic_condition_ind",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "string_generator"
+                },
+                {
+                    "column": "chronic_condition_ind_desc",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "string_generator"
+                },
+                {
+                    "column": "code_type",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "string_generator"
+                },
+                {
+                    "column": "diagnosis_order",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "category_generator"
+                },
+                {
+                    "column": "icd_diag_cc",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "category_generator"
+                },
+                {
+                    "column": "icd_diag_mcc",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "category_generator"
+                },
+                {
+                    "column": "icd_diagnosis_code",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "category_generator"
+                },
+                {
+                    "column": "icd_diagnosis_desc",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "category_generator"
+                },
+                {
+                    "column": "present_on_admit",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "string_generator"
+                }
+            ]
+        },
+        {
+            "sheet_name": "payers",
+            "is_empty": false,
+            "plan": [
+                {
+                    "column": "Emp_St_Code",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "code_generator"
+                },
+                {
+                    "column": "Ins_Plan_Desc",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "string_generator"
+                },
+                {
+                    "column": "Pat_Rel_Code",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "code_generator"
+                },
+                {
+                    "column": "Payer_Desc",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "currency_generator"
+                },
+                {
+                    "column": "Payer_cat",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "currency_generator"
+                },
+                {
+                    "column": "Payer_order",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "currency_generator"
+                },
+                {
+                    "column": "Record_ID",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "customer_id_generator"
+                }
+            ]
+        },
+        {
+            "sheet_name": "cpt_code",
+            "is_empty": false,
+            "plan": [
+                {
+                    "column": "CPT_code",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "string_generator"
+                },
+                {
+                    "column": "CPT_desc",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "string_generator"
+                }
+            ]
+        },
+        {
+            "sheet_name": "cpt_modifier",
+            "is_empty": false,
+            "plan": [
+                {
+                    "column": "CPT_modifier_code",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "string_generator"
+                },
+                {
+                    "column": "CPT_modifier_desc",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "string_generator"
+                }
+            ]
+        },
+        {
+            "sheet_name": "employment_status",
+            "is_empty": false,
+            "plan": [
+                {
+                    "column": "Emp_St_Code",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "code_generator"
+                },
+                {
+                    "column": "Emp_St_Desc",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "string_generator"
+                }
+            ]
+        },
+        {
+            "sheet_name": "dtl_charges",
+            "is_empty": false,
+            "plan": [
+                {
+                    "column": "Charge",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "float_generator"
+                },
+                {
+                    "column": "Charge_ID",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "customer_id_generator"
+                },
+                {
+                    "column": "Cpt_code",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "string_generator"
+                },
+                {
+                    "column": "Cpt_modifier",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "string_generator"
+                },
+                {
+                    "column": "Record_ID",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "customer_id_generator"
+                },
+                {
+                    "column": "Service_day",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "integer_generator"
+                },
+                {
+                    "column": "Units",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "float_generator"
+                }
+            ]
+        },
+        {
+            "sheet_name": "charge_master ",
+            "is_empty": false,
+            "plan": [
+                {
+                    "column": "Cdm_Dept_Code",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "code_generator"
+                },
+                {
+                    "column": "Cdm_Std_ID",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "customer_id_generator"
+                },
+                {
+                    "column": "Cdm_Version",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "integer_generator"
+                },
+                {
+                    "column": "Cdm_to_std_conv_factor",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "float_generator"
+                },
+                {
+                    "column": "Charge_Code",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "code_generator"
+                },
+                {
+                    "column": "Charge_Desc",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "string_generator"
+                },
+                {
+                    "column": "Charge_ID",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "customer_id_generator"
+                },
+                {
+                    "column": "Chg_in_time",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "integer_generator"
+                },
+                {
+                    "column": "Effective_Date",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "date_generator"
+                },
+                {
+                    "column": "End_Date",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "date_generator"
+                },
+                {
+                    "column": "ICUIndicator",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "string_generator"
+                }
+            ]
+        },
+        {
+            "sheet_name": "Standard_Charge_Master",
+            "is_empty": false,
+            "plan": [
+                {
+                    "column": "CPM_Code",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "code_generator"
+                },
+                {
+                    "column": "CPM_Desc",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "string_generator"
+                },
+                {
+                    "column": "Cdm_Std_Code",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "code_generator"
+                },
+                {
+                    "column": "Cdm_Std_Desc",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "string_generator"
+                },
+                {
+                    "column": "Cdm_Std_ID",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "customer_id_generator"
+                },
+                {
+                    "column": "Cdm_Std_Short_Desc",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "string_generator"
+                },
+                {
+                    "column": "Cpt_code",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "string_generator"
+                },
+                {
+                    "column": "HCPCS_code",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "code_generator"
+                },
+                {
+                    "column": "HCPCS_modifier",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "string_generator"
+                },
+                {
+                    "column": "Manuf_cat_num",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "string_generator"
+                },
+                {
+                    "column": "Manuf_descr",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "string_generator"
+                },
+                {
+                    "column": "Manuf_name",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "name_generator"
+                },
+                {
+                    "column": "Std_dept_code",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "code_generator"
+                },
+                {
+                    "column": "Std_dept_desc",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "category_generator"
+                },
+                {
+                    "column": "Std_to_CPM_conv_factor",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "float_generator"
+                }
+            ]
+        },
+        {
+            "sheet_name": "marital_status",
+            "is_empty": false,
+            "plan": [
+                {
+                    "column": "Pat_Mar_Stat",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "string_generator"
+                },
+                {
+                    "column": "Pat_Mar_Stat_Desc",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "string_generator"
+                }
+            ]
+        },
+        {
+            "sheet_name": "provider",
+            "is_empty": false,
+            "plan": [
+                {
+                    "column": "Bed_Grp",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "integer_generator"
+                },
+                {
+                    "column": "Bed_Grp_Desc",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "string_generator"
+                },
+                {
+                    "column": "FacilityNPI",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "integer_generator"
+                },
+                {
+                    "column": "Geo_Division",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "integer_generator"
+                },
+                {
+                    "column": "Geo_Division_Desc",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "string_generator"
+                },
+                {
+                    "column": "Provider_ID",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "customer_id_generator"
+                },
+                {
+                    "column": "Provider_Zip",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "zip_code_generator"
+                },
+                {
+                    "column": "RCC",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "float_generator"
+                },
+                {
+                    "column": "Region",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "integer_generator"
+                },
+                {
+                    "column": "Region_Desc",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "category_generator"
+                },
+                {
+                    "column": "State",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "category_generator"
+                },
+                {
+                    "column": "Teaching",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "string_generator"
+                },
+                {
+                    "column": "Urban_Rural",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "string_generator"
+                }
+            ]
+        },
+        {
+            "sheet_name": "provider_cbsa",
+            "is_empty": false,
+            "plan": [
+                {
+                    "column": "Provider_ID",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "customer_id_generator"
+                },
+                {
+                    "column": "cbsa",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "string_generator"
+                },
+                {
+                    "column": "cbsa_res_ratio",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "float_generator"
+                }
+            ]
+        },
+        {
+            "sheet_name": "provider_county",
+            "is_empty": false,
+            "plan": [
+                {
+                    "column": "County",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "integer_generator"
+                },
+                {
+                    "column": "Provider_ID",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "customer_id_generator"
+                },
+                {
+                    "column": "county_res_ratio",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "integer_generator"
+                }
+            ]
+        },
+        {
+            "sheet_name": "ms_drg",
+            "is_empty": false,
+            "plan": [
+                {
+                    "column": "Effective_date",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "date_generator"
+                },
+                {
+                    "column": "Expiration_date",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "date_generator"
+                },
+                {
+                    "column": "MS_DRG_MDC_code",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "code_generator"
+                },
+                {
+                    "column": "MS_DRG_MDC_desc",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "string_generator"
+                },
+                {
+                    "column": "MS_DRG_code",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "code_generator"
+                },
+                {
+                    "column": "MS_DRG_desc",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "string_generator"
+                },
+                {
+                    "column": "MS_DRG_id",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "customer_id_generator"
+                }
+            ]
+        },
+        {
+            "sheet_name": "patient_relation",
+            "is_empty": false,
+            "plan": [
+                {
+                    "column": "Pat_Rel_Code",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "code_generator"
+                },
+                {
+                    "column": "Pat_Rel_Desc",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "string_generator"
+                }
+            ]
+        },
+        {
+            "sheet_name": "File Counts",
+            "is_empty": false,
+            "plan": [
+                {
+                    "column": "Filename",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "name_generator"
+                },
+                {
+                    "column": "Record Count",
+                    "step": 1,
+                    "priority": 1,
+                    "dependencies": [],
+                    "generator": "integer_generator"
+                }
+            ]
+        }
+    ],
+    "plan_id": "1480a522-5c71-40d5-8902-e1bdc7c845b5"
+}

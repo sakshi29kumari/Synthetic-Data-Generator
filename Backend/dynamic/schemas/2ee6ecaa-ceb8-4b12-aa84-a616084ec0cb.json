@@ -1,0 +1,1077 @@
+{
+    "filename": "HR_Employee_DD.xlsx",
+    "file_type": "excel_specification",
+    "workbook_structure": {
+        "data_model_sheet": "Table-Relationship",
+        "relationships_sheet": null,
+        "table_definition_sheets": [
+            "Departments",
+            "Employees",
+            "Bank_Details",
+            "Payroll",
+            "Attendance",
+            "Leave_Requests",
+            "Performance_Reviews",
+            "Training_Records",
+            "Recruitment"
+        ],
+        "master_table_sheets": [],
+        "ignored_sheets": []
+    },
+    "table_metadata": {},
+    "relationships": [],
+    "master_data": {},
+    "sheets": [
+        {
+            "sheet_name": "Departments",
+            "is_empty": false,
+            "row_count": 100,
+            "columns": [
+                {
+                    "name": "department_id",
+                    "datatype": "integer",
+                    "order": 0,
+                    "sample_values": [],
+                    "description": "Unique identifier for each department.",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": true,
+                        "min": 1,
+                        "max": 100,
+                        "categories": [
+                            "1",
+                            "2",
+                            "3"
+                        ]
+                    },
+                    "semantic_type": "category",
+                    "generator_hint": "category_generator",
+                    "confidence": 1.0
+                },
+                {
+                    "name": "department_name",
+                    "datatype": "category",
+                    "order": 1,
+                    "sample_values": [],
+                    "description": "Name of the department, e.g. Engineering, Sales, HR, Finance, Marketing.",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "min_length": 1,
+                        "max_length": 50,
+                        "categories": [
+                            "Engineering",
+                            "Sales",
+                            "HR",
+                            "Finance",
+                            "Marketing"
+                        ]
+                    },
+                    "semantic_type": "category",
+                    "generator_hint": "category_generator",
+                    "confidence": 1.0
+                },
+                {
+                    "name": "department_head_name",
+                    "datatype": "string",
+                    "order": 2,
+                    "sample_values": [],
+                    "description": "Full name of the person heading the department.",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "min_length": 1,
+                        "max_length": 100
+                    },
+                    "semantic_type": "PERSON_NAME",
+                    "generator_hint": "name_generator",
+                    "confidence": 1.0
+                },
+                {
+                    "name": "location",
+                    "datatype": "string",
+                    "order": 3,
+                    "sample_values": [],
+                    "description": "City where the department is based.",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "min_length": 1,
+                        "max_length": 50
+                    },
+                    "semantic_type": "category",
+                    "generator_hint": "category",
+                    "confidence": 1.0
+                }
+            ]
+        },
+        {
+            "sheet_name": "Employees",
+            "is_empty": false,
+            "row_count": 100,
+            "columns": [
+                {
+                    "name": "employee_id",
+                    "datatype": "integer",
+                    "order": 0,
+                    "sample_values": [],
+                    "description": "Unique identifier for each employee.",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": true,
+                        "min": 1,
+                        "max": 100
+                    },
+                    "semantic_type": "INTEGER",
+                    "generator_hint": "integer_generator",
+                    "confidence": 1.0
+                },
+                {
+                    "name": "employee_code",
+                    "datatype": "string",
+                    "order": 1,
+                    "sample_values": [],
+                    "description": "Internal employee code in the format EMP-XXXXX.",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "min_length": 1,
+                        "max_length": 15,
+                        "pattern_value": "EMP-XXXXX",
+                        "seq_start": 1001
+                    },
+                    "semantic_type": "pattern",
+                    "generator_hint": "pattern_generator",
+                    "confidence": 1.0
+                },
+                {
+                    "name": "employee_name",
+                    "datatype": "string",
+                    "order": 2,
+                    "sample_values": [],
+                    "description": "Full name of the employee.",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "min_length": 1,
+                        "max_length": 100
+                    },
+                    "semantic_type": "PERSON_NAME",
+                    "generator_hint": "name_generator",
+                    "confidence": 1.0
+                },
+                {
+                    "name": "email_address",
+                    "datatype": "string",
+                    "order": 3,
+                    "sample_values": [],
+                    "description": "Employee's official email address.",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": true,
+                        "min_length": 1,
+                        "max_length": 100
+                    },
+                    "semantic_type": "EMAIL",
+                    "generator_hint": "email_generator",
+                    "confidence": 1.0
+                },
+                {
+                    "name": "phone_number",
+                    "datatype": "string",
+                    "order": 4,
+                    "sample_values": [],
+                    "description": "Employee's contact phone number.",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "min_length": 1,
+                        "max_length": 15
+                    },
+                    "semantic_type": "PHONE",
+                    "generator_hint": "phone_generator",
+                    "confidence": 1.0
+                },
+                {
+                    "name": "department_id",
+                    "datatype": "integer",
+                    "order": 5,
+                    "sample_values": [],
+                    "description": "Foreign key referencing the Departments table.",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "min": 1,
+                        "max": 100,
+                        "categories": [
+                            "1",
+                            "2",
+                            "3"
+                        ]
+                    },
+                    "semantic_type": "category",
+                    "generator_hint": "category_generator",
+                    "confidence": 1.0
+                },
+                {
+                    "name": "job_title",
+                    "datatype": "string",
+                    "order": 6,
+                    "sample_values": [],
+                    "description": "Employee's current job title.",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "min_length": 1,
+                        "max_length": 100
+                    },
+                    "semantic_type": "category",
+                    "generator_hint": "category",
+                    "confidence": 1.0
+                },
+                {
+                    "name": "employment_type",
+                    "datatype": "category",
+                    "order": 7,
+                    "sample_values": [],
+                    "description": "Type of employment. 1=Full-time, 2=Part-time, 3=Contract, 4=Intern.",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "min_length": 1,
+                        "max_length": 1,
+                        "categories": [
+                            "1",
+                            "2",
+                            "3",
+                            "4"
+                        ]
+                    },
+                    "semantic_type": "category",
+                    "generator_hint": "category_generator",
+                    "confidence": 1.0
+                },
+                {
+                    "name": "date_of_joining",
+                    "datatype": "date",
+                    "order": 8,
+                    "sample_values": [],
+                    "description": "Date the employee joined the company.",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "start_date": "2020-01-01T00:00:00",
+                        "end_date": "2025-12-31T00:00:00"
+                    },
+                    "semantic_type": "DATE",
+                    "generator_hint": "date_generator",
+                    "confidence": 1.0
+                },
+                {
+                    "name": "date_of_exit",
+                    "datatype": "date",
+                    "order": 9,
+                    "sample_values": [],
+                    "description": "Date the employee left the company, if applicable.",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "start_date": "2020-01-01T00:00:00",
+                        "end_date": "2025-12-31T00:00:00"
+                    },
+                    "semantic_type": "DATE",
+                    "generator_hint": "date_generator",
+                    "confidence": 1.0
+                }
+            ]
+        },
+        {
+            "sheet_name": "Bank_Details",
+            "is_empty": false,
+            "row_count": 100,
+            "columns": [
+                {
+                    "name": "bank_detail_id",
+                    "datatype": "integer",
+                    "order": 0,
+                    "sample_values": [],
+                    "description": "Unique identifier for each bank detail record.",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": true,
+                        "min": 1,
+                        "max": 100
+                    },
+                    "semantic_type": "INTEGER",
+                    "generator_hint": "integer_generator",
+                    "confidence": 1.0
+                },
+                {
+                    "name": "employee_id",
+                    "datatype": "integer",
+                    "order": 1,
+                    "sample_values": [],
+                    "description": "Foreign key referencing the Employees table. Each employee has exactly one bank detail record.",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "min": 1,
+                        "max": 100
+                    },
+                    "semantic_type": "INTEGER",
+                    "generator_hint": "integer_generator",
+                    "confidence": 1.0
+                },
+                {
+                    "name": "bank_name",
+                    "datatype": "category",
+                    "order": 2,
+                    "sample_values": [],
+                    "description": "Name of the employee's bank, e.g. HDFC Bank, ICICI Bank, State Bank of India, Axis Bank, Kotak Mahindra Bank.",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "min_length": 1,
+                        "max_length": 100,
+                        "categories": [
+                            "HDFC Bank",
+                            "ICICI Bank",
+                            "State Bank of India",
+                            "Axis Bank",
+                            "Kotak Mahindra Bank"
+                        ]
+                    },
+                    "semantic_type": "category",
+                    "generator_hint": "category_generator",
+                    "confidence": 1.0
+                },
+                {
+                    "name": "account_number_masked",
+                    "datatype": "string",
+                    "order": 3,
+                    "sample_values": [],
+                    "description": "Masked bank account number on file.",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "min_length": 1,
+                        "max_length": 20
+                    },
+                    "semantic_type": "category",
+                    "generator_hint": "category",
+                    "confidence": 1.0
+                },
+                {
+                    "name": "ifsc_code",
+                    "datatype": "string",
+                    "order": 4,
+                    "sample_values": [],
+                    "description": "Bank branch IFSC code.",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "min_length": 1,
+                        "max_length": 11
+                    },
+                    "semantic_type": "SYSTEM_CODE",
+                    "generator_hint": "string_generator",
+                    "confidence": 1.0
+                }
+            ]
+        },
+        {
+            "sheet_name": "Payroll",
+            "is_empty": false,
+            "row_count": 100,
+            "columns": [
+                {
+                    "name": "payroll_id",
+                    "datatype": "integer",
+                    "order": 0,
+                    "sample_values": [],
+                    "description": "Unique identifier for each payroll record.",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": true,
+                        "min": 1,
+                        "max": 100
+                    },
+                    "semantic_type": "INTEGER",
+                    "generator_hint": "integer_generator",
+                    "confidence": 1.0
+                },
+                {
+                    "name": "employee_id",
+                    "datatype": "integer",
+                    "order": 1,
+                    "sample_values": [],
+                    "description": "Foreign key referencing the Employees table.",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "min": 1,
+                        "max": 100
+                    },
+                    "semantic_type": "INTEGER",
+                    "generator_hint": "integer_generator",
+                    "confidence": 1.0
+                },
+                {
+                    "name": "pay_period",
+                    "datatype": "string",
+                    "order": 2,
+                    "sample_values": [],
+                    "description": "The month and year this payroll run covers, e.g. 2025-06.",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "min_length": 1,
+                        "max_length": 10
+                    },
+                    "semantic_type": "AMOUNT",
+                    "generator_hint": "currency_generator",
+                    "confidence": 0.9
+                },
+                {
+                    "name": "basic_salary",
+                    "datatype": "float",
+                    "order": 3,
+                    "sample_values": [],
+                    "description": "Employee's basic salary for the pay period.",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "min": 0.0,
+                        "max": 100.0
+                    },
+                    "semantic_type": "AMOUNT",
+                    "generator_hint": "currency_generator",
+                    "confidence": 1.0
+                },
+                {
+                    "name": "tax_deduction",
+                    "datatype": "float",
+                    "order": 4,
+                    "sample_values": [],
+                    "description": "Tax amount deducted for the pay period.",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "min": 0.0,
+                        "max": 100.0
+                    },
+                    "semantic_type": "AMOUNT",
+                    "generator_hint": "currency_generator",
+                    "confidence": 1.0
+                },
+                {
+                    "name": "bonus_amount",
+                    "datatype": "float",
+                    "order": 5,
+                    "sample_values": [],
+                    "description": "Bonus amount paid for the pay period, if any.",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "min": 0.0,
+                        "max": 100.0
+                    },
+                    "semantic_type": "AMOUNT",
+                    "generator_hint": "currency_generator",
+                    "confidence": 1.0
+                },
+                {
+                    "name": "net_salary",
+                    "datatype": "float",
+                    "order": 6,
+                    "sample_values": [],
+                    "description": "Basic salary minus tax deduction plus bonus amount.",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "min": 0.0,
+                        "max": 100.0
+                    },
+                    "semantic_type": "AMOUNT",
+                    "generator_hint": "currency_generator",
+                    "confidence": 1.0
+                }
+            ]
+        },
+        {
+            "sheet_name": "Attendance",
+            "is_empty": false,
+            "row_count": 100,
+            "columns": [
+                {
+                    "name": "attendance_id",
+                    "datatype": "integer",
+                    "order": 0,
+                    "sample_values": [],
+                    "description": "Unique identifier for each attendance record.",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": true,
+                        "min": 1,
+                        "max": 100
+                    },
+                    "semantic_type": "INTEGER",
+                    "generator_hint": "integer_generator",
+                    "confidence": 1.0
+                },
+                {
+                    "name": "employee_id",
+                    "datatype": "integer",
+                    "order": 1,
+                    "sample_values": [],
+                    "description": "Foreign key referencing the Employees table.",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "min": 1,
+                        "max": 100
+                    },
+                    "semantic_type": "INTEGER",
+                    "generator_hint": "integer_generator",
+                    "confidence": 1.0
+                },
+                {
+                    "name": "attendance_date",
+                    "datatype": "date",
+                    "order": 2,
+                    "sample_values": [],
+                    "description": "Date of the attendance record.",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "start_date": "2020-01-01T00:00:00",
+                        "end_date": "2025-12-31T00:00:00"
+                    },
+                    "semantic_type": "DATE",
+                    "generator_hint": "date_generator",
+                    "confidence": 1.0
+                },
+                {
+                    "name": "status",
+                    "datatype": "category",
+                    "order": 3,
+                    "sample_values": [],
+                    "description": "Attendance status. 1=Present, 2=Absent, 3=Half-day, 4=On Leave.",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "min_length": 1,
+                        "max_length": 1,
+                        "categories": [
+                            "1",
+                            "2",
+                            "3",
+                            "4"
+                        ]
+                    },
+                    "semantic_type": "category",
+                    "generator_hint": "category_generator",
+                    "confidence": 1.0
+                }
+            ]
+        },
+        {
+            "sheet_name": "Leave_Requests",
+            "is_empty": false,
+            "row_count": 100,
+            "columns": [
+                {
+                    "name": "leave_id",
+                    "datatype": "integer",
+                    "order": 0,
+                    "sample_values": [],
+                    "description": "Unique identifier for each leave request.",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": true,
+                        "min": 1,
+                        "max": 100
+                    },
+                    "semantic_type": "INTEGER",
+                    "generator_hint": "integer_generator",
+                    "confidence": 1.0
+                },
+                {
+                    "name": "employee_id",
+                    "datatype": "integer",
+                    "order": 1,
+                    "sample_values": [],
+                    "description": "Foreign key referencing the Employees table.",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "min": 1,
+                        "max": 100
+                    },
+                    "semantic_type": "INTEGER",
+                    "generator_hint": "integer_generator",
+                    "confidence": 1.0
+                },
+                {
+                    "name": "leave_type",
+                    "datatype": "category",
+                    "order": 2,
+                    "sample_values": [],
+                    "description": "Type of leave. 1=Sick, 2=Casual, 3=Earned, 4=Maternity, 5=Paternity.",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "min_length": 1,
+                        "max_length": 1,
+                        "categories": [
+                            "1",
+                            "2",
+                            "3",
+                            "4",
+                            "5"
+                        ]
+                    },
+                    "semantic_type": "category",
+                    "generator_hint": "category_generator",
+                    "confidence": 1.0
+                },
+                {
+                    "name": "start_date",
+                    "datatype": "date",
+                    "order": 3,
+                    "sample_values": [],
+                    "description": "First date of the leave period.",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "start_date": "2020-01-01T00:00:00",
+                        "end_date": "2025-12-31T00:00:00"
+                    },
+                    "semantic_type": "DATE",
+                    "generator_hint": "date_generator",
+                    "confidence": 1.0
+                },
+                {
+                    "name": "end_date",
+                    "datatype": "date",
+                    "order": 4,
+                    "sample_values": [],
+                    "description": "Last date of the leave period.",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "start_date": "2020-01-01T00:00:00",
+                        "end_date": "2025-12-31T00:00:00"
+                    },
+                    "semantic_type": "DATE",
+                    "generator_hint": "date_generator",
+                    "confidence": 1.0
+                },
+                {
+                    "name": "leave_status",
+                    "datatype": "category",
+                    "order": 5,
+                    "sample_values": [],
+                    "description": "Status of the leave request. 1=Pending, 2=Approved, 3=Rejected.",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "min_length": 1,
+                        "max_length": 1,
+                        "categories": [
+                            "1",
+                            "2",
+                            "3"
+                        ]
+                    },
+                    "semantic_type": "category",
+                    "generator_hint": "category_generator",
+                    "confidence": 1.0
+                },
+                {
+                    "name": "approved_by_name",
+                    "datatype": "string",
+                    "order": 6,
+                    "sample_values": [],
+                    "description": "Full name of the manager who approved or rejected the request.",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "min_length": 1,
+                        "max_length": 100
+                    },
+                    "semantic_type": "PERSON_NAME",
+                    "generator_hint": "name_generator",
+                    "confidence": 1.0
+                }
+            ]
+        },
+        {
+            "sheet_name": "Performance_Reviews",
+            "is_empty": false,
+            "row_count": 100,
+            "columns": [
+                {
+                    "name": "review_id",
+                    "datatype": "integer",
+                    "order": 0,
+                    "sample_values": [],
+                    "description": "Unique identifier for each performance review.",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": true,
+                        "min": 1,
+                        "max": 100
+                    },
+                    "semantic_type": "INTEGER",
+                    "generator_hint": "integer_generator",
+                    "confidence": 1.0
+                },
+                {
+                    "name": "employee_id",
+                    "datatype": "integer",
+                    "order": 1,
+                    "sample_values": [],
+                    "description": "Foreign key referencing the Employees table.",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "min": 1,
+                        "max": 100
+                    },
+                    "semantic_type": "INTEGER",
+                    "generator_hint": "integer_generator",
+                    "confidence": 1.0
+                },
+                {
+                    "name": "review_period",
+                    "datatype": "string",
+                    "order": 2,
+                    "sample_values": [],
+                    "description": "The quarter this review covers, e.g. 2025-Q2.",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "min_length": 1,
+                        "max_length": 10
+                    },
+                    "semantic_type": "category",
+                    "generator_hint": "category",
+                    "confidence": 1.0
+                },
+                {
+                    "name": "reviewer_name",
+                    "datatype": "string",
+                    "order": 3,
+                    "sample_values": [],
+                    "description": "Full name of the manager conducting the review.",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "min_length": 1,
+                        "max_length": 100
+                    },
+                    "semantic_type": "PERSON_NAME",
+                    "generator_hint": "name_generator",
+                    "confidence": 1.0
+                },
+                {
+                    "name": "review_score",
+                    "datatype": "integer",
+                    "order": 4,
+                    "sample_values": [],
+                    "description": "Overall performance score, ranging from 1 to 5.",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "min": 1,
+                        "max": 5
+                    },
+                    "semantic_type": "INTEGER",
+                    "generator_hint": "integer_generator",
+                    "confidence": 1.0
+                },
+                {
+                    "name": "review_comments",
+                    "datatype": "calculated",
+                    "order": 5,
+                    "sample_values": [],
+                    "description": "Free-text comments left by the reviewer.",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "min_length": 1,
+                        "max_length": 255,
+                        "formula": "Free-text comments left by the reviewer"
+                    },
+                    "semantic_type": "PERSON_NAME",
+                    "generator_hint": "name_generator",
+                    "confidence": 1.0
+                }
+            ]
+        },
+        {
+            "sheet_name": "Training_Records",
+            "is_empty": false,
+            "row_count": 100,
+            "columns": [
+                {
+                    "name": "training_id",
+                    "datatype": "integer",
+                    "order": 0,
+                    "sample_values": [],
+                    "description": "Unique identifier for each training record.",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": true,
+                        "min": 1,
+                        "max": 100
+                    },
+                    "semantic_type": "INTEGER",
+                    "generator_hint": "integer_generator",
+                    "confidence": 1.0
+                },
+                {
+                    "name": "employee_id",
+                    "datatype": "integer",
+                    "order": 1,
+                    "sample_values": [],
+                    "description": "Foreign key referencing the Employees table.",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "min": 1,
+                        "max": 100
+                    },
+                    "semantic_type": "INTEGER",
+                    "generator_hint": "integer_generator",
+                    "confidence": 1.0
+                },
+                {
+                    "name": "course_name",
+                    "datatype": "string",
+                    "order": 2,
+                    "sample_values": [],
+                    "description": "Name of the training course taken.",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "min_length": 1,
+                        "max_length": 100
+                    },
+                    "semantic_type": "PERSON_NAME",
+                    "generator_hint": "name_generator",
+                    "confidence": 1.0
+                },
+                {
+                    "name": "training_provider",
+                    "datatype": "category",
+                    "order": 3,
+                    "sample_values": [],
+                    "description": "Organization providing the training, e.g. Coursera, Udemy, LinkedIn Learning, internal L&D team.",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "min_length": 1,
+                        "max_length": 100,
+                        "categories": [
+                            "Coursera",
+                            "Udemy",
+                            "LinkedIn Learning",
+                            "internal L&D team"
+                        ]
+                    },
+                    "semantic_type": "category",
+                    "generator_hint": "category_generator",
+                    "confidence": 1.0
+                },
+                {
+                    "name": "start_date",
+                    "datatype": "date",
+                    "order": 4,
+                    "sample_values": [],
+                    "description": "Date the training started.",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "start_date": "2020-01-01T00:00:00",
+                        "end_date": "2025-12-31T00:00:00"
+                    },
+                    "semantic_type": "DATE",
+                    "generator_hint": "date_generator",
+                    "confidence": 1.0
+                },
+                {
+                    "name": "completion_date",
+                    "datatype": "date",
+                    "order": 5,
+                    "sample_values": [],
+                    "description": "Date the training was completed.",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "start_date": "2020-01-01T00:00:00",
+                        "end_date": "2025-12-31T00:00:00"
+                    },
+                    "semantic_type": "DATE",
+                    "generator_hint": "date_generator",
+                    "confidence": 1.0
+                },
+                {
+                    "name": "certification_status",
+                    "datatype": "category",
+                    "order": 6,
+                    "sample_values": [],
+                    "description": "Status of certification. 1=Completed, 2=In Progress, 3=Not Started.",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "min_length": 1,
+                        "max_length": 1,
+                        "categories": [
+                            "1",
+                            "2",
+                            "3"
+                        ]
+                    },
+                    "semantic_type": "category",
+                    "generator_hint": "category_generator",
+                    "confidence": 1.0
+                }
+            ]
+        },
+        {
+            "sheet_name": "Recruitment",
+            "is_empty": false,
+            "row_count": 100,
+            "columns": [
+                {
+                    "name": "application_id",
+                    "datatype": "integer",
+                    "order": 0,
+                    "sample_values": [],
+                    "description": "Unique identifier for each job application.",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": true,
+                        "min": 1,
+                        "max": 100
+                    },
+                    "semantic_type": "INTEGER",
+                    "generator_hint": "integer_generator",
+                    "confidence": 1.0
+                },
+                {
+                    "name": "candidate_name",
+                    "datatype": "string",
+                    "order": 1,
+                    "sample_values": [],
+                    "description": "Full name of the job candidate.",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "min_length": 1,
+                        "max_length": 100
+                    },
+                    "semantic_type": "DATE",
+                    "generator_hint": "date_generator",
+                    "confidence": 1.0
+                },
+                {
+                    "name": "position_applied",
+                    "datatype": "string",
+                    "order": 2,
+                    "sample_values": [],
+                    "description": "Job title the candidate applied for.",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "min_length": 1,
+                        "max_length": 100
+                    },
+                    "semantic_type": "PERSON_NAME",
+                    "generator_hint": "name_generator",
+                    "confidence": 1.0
+                },
+                {
+                    "name": "department_id",
+                    "datatype": "integer",
+                    "order": 3,
+                    "sample_values": [],
+                    "description": "Foreign key referencing the Departments table.",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "min": 1,
+                        "max": 100,
+                        "categories": [
+                            "1",
+                            "2",
+                            "3"
+                        ]
+                    },
+                    "semantic_type": "category",
+                    "generator_hint": "category_generator",
+                    "confidence": 1.0
+                },
+                {
+                    "name": "application_date",
+                    "datatype": "date",
+                    "order": 4,
+                    "sample_values": [],
+                    "description": "Date the application was submitted.",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "start_date": "2020-01-01T00:00:00",
+                        "end_date": "2025-12-31T00:00:00"
+                    },
+                    "semantic_type": "DATE",
+                    "generator_hint": "date_generator",
+                    "confidence": 1.0
+                },
+                {
+                    "name": "interview_date",
+                    "datatype": "date",
+                    "order": 5,
+                    "sample_values": [],
+                    "description": "Date the candidate was interviewed.",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "start_date": "2020-01-01T00:00:00",
+                        "end_date": "2025-12-31T00:00:00"
+                    },
+                    "semantic_type": "DATE",
+                    "generator_hint": "date_generator",
+                    "confidence": 1.0
+                },
+                {
+                    "name": "application_status",
+                    "datatype": "category",
+                    "order": 6,
+                    "sample_values": [],
+                    "description": "Status of the application. 1=Applied, 2=Shortlisted, 3=Interviewed, 4=Offered, 5=Rejected, 6=Hired.",
+                    "constraints": {
+                        "nullable": true,
+                        "unique": false,
+                        "min_length": 1,
+                        "max_length": 1,
+                        "categories": [
+                            "1",
+                            "2",
+                            "3",
+                            "4",
+                            "5",
+                            "6"
+                        ]
+                    },
+                    "semantic_type": "category",
+                    "generator_hint": "category_generator",
+                    "confidence": 1.0
+                }
+            ]
+        }
+    ],
+    "schema_id": "2ee6ecaa-ceb8-4b12-aa84-a616084ec0cb"
+}

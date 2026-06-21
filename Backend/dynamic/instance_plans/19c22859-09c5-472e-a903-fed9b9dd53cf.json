@@ -1,0 +1,1229 @@
+{
+    "source_model_id": "3cc4b3a9-2801-41eb-a2c3-b7493d78185e",
+    "filename": "Retail_Ecommerce_DD.xlsx",
+    "entities": {
+        "Order_Items": {
+            "entity": "Order_Items",
+            "planned_records": 100,
+            "instances": [
+                {
+                    "id": "Order_Items_0",
+                    "parents": {}
+                },
+                {
+                    "id": "Order_Items_1",
+                    "parents": {}
+                },
+                {
+                    "id": "Order_Items_2",
+                    "parents": {}
+                },
+                {
+                    "id": "Order_Items_3",
+                    "parents": {}
+                },
+                {
+                    "id": "Order_Items_4",
+                    "parents": {}
+                },
+                {
+                    "id": "Order_Items_5",
+                    "parents": {}
+                },
+                {
+                    "id": "Order_Items_6",
+                    "parents": {}
+                },
+                {
+                    "id": "Order_Items_7",
+                    "parents": {}
+                },
+                {
+                    "id": "Order_Items_8",
+                    "parents": {}
+                },
+                {
+                    "id": "Order_Items_9",
+                    "parents": {}
+                },
+                {
+                    "id": "Order_Items_10",
+                    "parents": {}
+                },
+                {
+                    "id": "Order_Items_11",
+                    "parents": {}
+                },
+                {
+                    "id": "Order_Items_12",
+                    "parents": {}
+                },
+                {
+                    "id": "Order_Items_13",
+                    "parents": {}
+                },
+                {
+                    "id": "Order_Items_14",
+                    "parents": {}
+                },
+                {
+                    "id": "Order_Items_15",
+                    "parents": {}
+                },
+                {
+                    "id": "Order_Items_16",
+                    "parents": {}
+                },
+                {
+                    "id": "Order_Items_17",
+                    "parents": {}
+                },
+                {
+                    "id": "Order_Items_18",
+                    "parents": {}
+                },
+                {
+                    "id": "Order_Items_19",
+                    "parents": {}
+                },
+                {
+                    "id": "Order_Items_20",
+                    "parents": {}
+                },
+                {
+                    "id": "Order_Items_21",
+                    "parents": {}
+                },
+                {
+                    "id": "Order_Items_22",
+                    "parents": {}
+                },
+                {
+                    "id": "Order_Items_23",
+                    "parents": {}
+                },
+                {
+                    "id": "Order_Items_24",
+                    "parents": {}
+                },
+                {
+                    "id": "Order_Items_25",
+                    "parents": {}
+                },
+                {
+                    "id": "Order_Items_26",
+                    "parents": {}
+                },
+                {
+                    "id": "Order_Items_27",
+                    "parents": {}
+                },
+                {
+                    "id": "Order_Items_28",
+                    "parents": {}
+                },
+                {
+                    "id": "Order_Items_29",
+                    "parents": {}
+                },
+                {
+                    "id": "Order_Items_30",
+                    "parents": {}
+                },
+                {
+                    "id": "Order_Items_31",
+                    "parents": {}
+                },
+                {
+                    "id": "Order_Items_32",
+                    "parents": {}
+                },
+                {
+                    "id": "Order_Items_33",
+                    "parents": {}
+                },
+                {
+                    "id": "Order_Items_34",
+                    "parents": {}
+                },
+                {
+                    "id": "Order_Items_35",
+                    "parents": {}
+                },
+                {
+                    "id": "Order_Items_36",
+                    "parents": {}
+                },
+                {
+                    "id": "Order_Items_37",
+                    "parents": {}
+                },
+                {
+                    "id": "Order_Items_38",
+                    "parents": {}
+                },
+                {
+                    "id": "Order_Items_39",
+                    "parents": {}
+                },
+                {
+                    "id": "Order_Items_40",
+                    "parents": {}
+                },
+                {
+                    "id": "Order_Items_41",
+                    "parents": {}
+                },
+                {
+                    "id": "Order_Items_42",
+                    "parents": {}
+                },
+                {
+                    "id": "Order_Items_43",
+                    "parents": {}
+                },
+                {
+                    "id": "Order_Items_44",
+                    "parents": {}
+                },
+                {
+                    "id": "Order_Items_45",
+                    "parents": {}
+                },
+                {
+                    "id": "Order_Items_46",
+                    "parents": {}
+                },
+                {
+                    "id": "Order_Items_47",
+                    "parents": {}
+                },
+                {
+                    "id": "Order_Items_48",
+                    "parents": {}
+                },
+                {
+                    "id": "Order_Items_49",
+                    "parents": {}
+                },
+                {
+                    "id": "Order_Items_50",
+                    "parents": {}
+                },
+                {
+                    "id": "Order_Items_51",
+                    "parents": {}
+                },
+                {
+                    "id": "Order_Items_52",
+                    "parents": {}
+                },
+                {
+                    "id": "Order_Items_53",
+                    "parents": {}
+                },
+                {
+                    "id": "Order_Items_54",
+                    "parents": {}
+                },
+                {
+                    "id": "Order_Items_55",
+                    "parents": {}
+                },
+                {
+                    "id": "Order_Items_56",
+                    "parents": {}
+                },
+                {
+                    "id": "Order_Items_57",
+                    "parents": {}
+                },
+                {
+                    "id": "Order_Items_58",
+                    "parents": {}
+                },
+                {
+                    "id": "Order_Items_59",
+                    "parents": {}
+                },
+                {
+                    "id": "Order_Items_60",
+                    "parents": {}
+                },
+                {
+                    "id": "Order_Items_61",
+                    "parents": {}
+                },
+                {
+                    "id": "Order_Items_62",
+                    "parents": {}
+                },
+                {
+                    "id": "Order_Items_63",
+                    "parents": {}
+                },
+                {
+                    "id": "Order_Items_64",
+                    "parents": {}
+                },
+                {
+                    "id": "Order_Items_65",
+                    "parents": {}
+                },
+                {
+                    "id": "Order_Items_66",
+                    "parents": {}
+                },
+                {
+                    "id": "Order_Items_67",
+                    "parents": {}
+                },
+                {
+                    "id": "Order_Items_68",
+                    "parents": {}
+                },
+                {
+                    "id": "Order_Items_69",
+                    "parents": {}
+                },
+                {
+                    "id": "Order_Items_70",
+                    "parents": {}
+                },
+                {
+                    "id": "Order_Items_71",
+                    "parents": {}
+                },
+                {
+                    "id": "Order_Items_72",
+                    "parents": {}
+                },
+                {
+                    "id": "Order_Items_73",
+                    "parents": {}
+                },
+                {
+                    "id": "Order_Items_74",
+                    "parents": {}
+                },
+                {
+                    "id": "Order_Items_75",
+                    "parents": {}
+                },
+                {
+                    "id": "Order_Items_76",
+                    "parents": {}
+                },
+                {
+                    "id": "Order_Items_77",
+                    "parents": {}
+                },
+                {
+                    "id": "Order_Items_78",
+                    "parents": {}
+                },
+                {
+                    "id": "Order_Items_79",
+                    "parents": {}
+                },
+                {
+                    "id": "Order_Items_80",
+                    "parents": {}
+                },
+                {
+                    "id": "Order_Items_81",
+                    "parents": {}
+                },
+                {
+                    "id": "Order_Items_82",
+                    "parents": {}
+                },
+                {
+                    "id": "Order_Items_83",
+                    "parents": {}
+                },
+                {
+                    "id": "Order_Items_84",
+                    "parents": {}
+                },
+                {
+                    "id": "Order_Items_85",
+                    "parents": {}
+                },
+                {
+                    "id": "Order_Items_86",
+                    "parents": {}
+                },
+                {
+                    "id": "Order_Items_87",
+                    "parents": {}
+                },
+                {
+                    "id": "Order_Items_88",
+                    "parents": {}
+                },
+                {
+                    "id": "Order_Items_89",
+                    "parents": {}
+                },
+                {
+                    "id": "Order_Items_90",
+                    "parents": {}
+                },
+                {
+                    "id": "Order_Items_91",
+                    "parents": {}
+                },
+                {
+                    "id": "Order_Items_92",
+                    "parents": {}
+                },
+                {
+                    "id": "Order_Items_93",
+                    "parents": {}
+                },
+                {
+                    "id": "Order_Items_94",
+                    "parents": {}
+                },
+                {
+                    "id": "Order_Items_95",
+                    "parents": {}
+                },
+                {
+                    "id": "Order_Items_96",
+                    "parents": {}
+                },
+                {
+                    "id": "Order_Items_97",
+                    "parents": {}
+                },
+                {
+                    "id": "Order_Items_98",
+                    "parents": {}
+                },
+                {
+                    "id": "Order_Items_99",
+                    "parents": {}
+                }
+            ],
+            "dependencies": []
+        },
+        "Stores": {
+            "entity": "Stores",
+            "planned_records": 100,
+            "instances": [
+                {
+                    "id": "Stores_0",
+                    "parents": {}
+                },
+                {
+                    "id": "Stores_1",
+                    "parents": {}
+                },
+                {
+                    "id": "Stores_2",
+                    "parents": {}
+                },
+                {
+                    "id": "Stores_3",
+                    "parents": {}
+                },
+                {
+                    "id": "Stores_4",
+                    "parents": {}
+                },
+                {
+                    "id": "Stores_5",
+                    "parents": {}
+                },
+                {
+                    "id": "Stores_6",
+                    "parents": {}
+                },
+                {
+                    "id": "Stores_7",
+                    "parents": {}
+                },
+                {
+                    "id": "Stores_8",
+                    "parents": {}
+                },
+                {
+                    "id": "Stores_9",
+                    "parents": {}
+                },
+                {
+                    "id": "Stores_10",
+                    "parents": {}
+                },
+                {
+                    "id": "Stores_11",
+                    "parents": {}
+                },
+                {
+                    "id": "Stores_12",
+                    "parents": {}
+                },
+                {
+                    "id": "Stores_13",
+                    "parents": {}
+                },
+                {
+                    "id": "Stores_14",
+                    "parents": {}
+                },
+                {
+                    "id": "Stores_15",
+                    "parents": {}
+                },
+                {
+                    "id": "Stores_16",
+                    "parents": {}
+                },
+                {
+                    "id": "Stores_17",
+                    "parents": {}
+                },
+                {
+                    "id": "Stores_18",
+                    "parents": {}
+                },
+                {
+                    "id": "Stores_19",
+                    "parents": {}
+                },
+                {
+                    "id": "Stores_20",
+                    "parents": {}
+                },
+                {
+                    "id": "Stores_21",
+                    "parents": {}
+                },
+                {
+                    "id": "Stores_22",
+                    "parents": {}
+                },
+                {
+                    "id": "Stores_23",
+                    "parents": {}
+                },
+                {
+                    "id": "Stores_24",
+                    "parents": {}
+                },
+                {
+                    "id": "Stores_25",
+                    "parents": {}
+                },
+                {
+                    "id": "Stores_26",
+                    "parents": {}
+                },
+                {
+                    "id": "Stores_27",
+                    "parents": {}
+                },
+                {
+                    "id": "Stores_28",
+                    "parents": {}
+                },
+                {
+                    "id": "Stores_29",
+                    "parents": {}
+                },
+                {
+                    "id": "Stores_30",
+                    "parents": {}
+                },
+                {
+                    "id": "Stores_31",
+                    "parents": {}
+                },
+                {
+                    "id": "Stores_32",
+                    "parents": {}
+                },
+                {
+                    "id": "Stores_33",
+                    "parents": {}
+                },
+                {
+                    "id": "Stores_34",
+                    "parents": {}
+                },
+                {
+                    "id": "Stores_35",
+                    "parents": {}
+                },
+                {
+                    "id": "Stores_36",
+                    "parents": {}
+                },
+                {
+                    "id": "Stores_37",
+                    "parents": {}
+                },
+                {
+                    "id": "Stores_38",
+                    "parents": {}
+                },
+                {
+                    "id": "Stores_39",
+                    "parents": {}
+                },
+                {
+                    "id": "Stores_40",
+                    "parents": {}
+                },
+                {
+                    "id": "Stores_41",
+                    "parents": {}
+                },
+                {
+                    "id": "Stores_42",
+                    "parents": {}
+                },
+                {
+                    "id": "Stores_43",
+                    "parents": {}
+                },
+                {
+                    "id": "Stores_44",
+                    "parents": {}
+                },
+                {
+                    "id": "Stores_45",
+                    "parents": {}
+                },
+                {
+                    "id": "Stores_46",
+                    "parents": {}
+                },
+                {
+                    "id": "Stores_47",
+                    "parents": {}
+                },
+                {
+                    "id": "Stores_48",
+                    "parents": {}
+                },
+                {
+                    "id": "Stores_49",
+                    "parents": {}
+                },
+                {
+                    "id": "Stores_50",
+                    "parents": {}
+                },
+                {
+                    "id": "Stores_51",
+                    "parents": {}
+                },
+                {
+                    "id": "Stores_52",
+                    "parents": {}
+                },
+                {
+                    "id": "Stores_53",
+                    "parents": {}
+                },
+                {
+                    "id": "Stores_54",
+                    "parents": {}
+                },
+                {
+                    "id": "Stores_55",
+                    "parents": {}
+                },
+                {
+                    "id": "Stores_56",
+                    "parents": {}
+                },
+                {
+                    "id": "Stores_57",
+                    "parents": {}
+                },
+                {
+                    "id": "Stores_58",
+                    "parents": {}
+                },
+                {
+                    "id": "Stores_59",
+                    "parents": {}
+                },
+                {
+                    "id": "Stores_60",
+                    "parents": {}
+                },
+                {
+                    "id": "Stores_61",
+                    "parents": {}
+                },
+                {
+                    "id": "Stores_62",
+                    "parents": {}
+                },
+                {
+                    "id": "Stores_63",
+                    "parents": {}
+                },
+                {
+                    "id": "Stores_64",
+                    "parents": {}
+                },
+                {
+                    "id": "Stores_65",
+                    "parents": {}
+                },
+                {
+                    "id": "Stores_66",
+                    "parents": {}
+                },
+                {
+                    "id": "Stores_67",
+                    "parents": {}
+                },
+                {
+                    "id": "Stores_68",
+                    "parents": {}
+                },
+                {
+                    "id": "Stores_69",
+                    "parents": {}
+                },
+                {
+                    "id": "Stores_70",
+                    "parents": {}
+                },
+                {
+                    "id": "Stores_71",
+                    "parents": {}
+                },
+                {
+                    "id": "Stores_72",
+                    "parents": {}
+                },
+                {
+                    "id": "Stores_73",
+                    "parents": {}
+                },
+                {
+                    "id": "Stores_74",
+                    "parents": {}
+                },
+                {
+                    "id": "Stores_75",
+                    "parents": {}
+                },
+                {
+                    "id": "Stores_76",
+                    "parents": {}
+                },
+                {
+                    "id": "Stores_77",
+                    "parents": {}
+                },
+                {
+                    "id": "Stores_78",
+                    "parents": {}
+                },
+                {
+                    "id": "Stores_79",
+                    "parents": {}
+                },
+                {
+                    "id": "Stores_80",
+                    "parents": {}
+                },
+                {
+                    "id": "Stores_81",
+                    "parents": {}
+                },
+                {
+                    "id": "Stores_82",
+                    "parents": {}
+                },
+                {
+                    "id": "Stores_83",
+                    "parents": {}
+                },
+                {
+                    "id": "Stores_84",
+                    "parents": {}
+                },
+                {
+                    "id": "Stores_85",
+                    "parents": {}
+                },
+                {
+                    "id": "Stores_86",
+                    "parents": {}
+                },
+                {
+                    "id": "Stores_87",
+                    "parents": {}
+                },
+                {
+                    "id": "Stores_88",
+                    "parents": {}
+                },
+                {
+                    "id": "Stores_89",
+                    "parents": {}
+                },
+                {
+                    "id": "Stores_90",
+                    "parents": {}
+                },
+                {
+                    "id": "Stores_91",
+                    "parents": {}
+                },
+                {
+                    "id": "Stores_92",
+                    "parents": {}
+                },
+                {
+                    "id": "Stores_93",
+                    "parents": {}
+                },
+                {
+                    "id": "Stores_94",
+                    "parents": {}
+                },
+                {
+                    "id": "Stores_95",
+                    "parents": {}
+                },
+                {
+                    "id": "Stores_96",
+                    "parents": {}
+                },
+                {
+                    "id": "Stores_97",
+                    "parents": {}
+                },
+                {
+                    "id": "Stores_98",
+                    "parents": {}
+                },
+                {
+                    "id": "Stores_99",
+                    "parents": {}
+                }
+            ],
+            "dependencies": []
+        },
+        "Payments": {
+            "entity": "Payments",
+            "planned_records": 100,
+            "instances": [
+                {
+                    "id": "Payments_0",
+                    "parents": {}
+                },
+                {
+                    "id": "Payments_1",
+                    "parents": {}
+                },
+                {
+                    "id": "Payments_2",
+                    "parents": {}
+                },
+                {
+                    "id": "Payments_3",
+                    "parents": {}
+                },
+                {
+                    "id": "Payments_4",
+                    "parents": {}
+                },
+                {
+                    "id": "Payments_5",
+                    "parents": {}
+                },
+                {
+                    "id": "Payments_6",
+                    "parents": {}
+                },
+                {
+                    "id": "Payments_7",
+                    "parents": {}
+                },
+                {
+                    "id": "Payments_8",
+                    "parents": {}
+                },
+                {
+                    "id": "Payments_9",
+                    "parents": {}
+                },
+                {
+                    "id": "Payments_10",
+                    "parents": {}
+                },
+                {
+                    "id": "Payments_11",
+                    "parents": {}
+                },
+                {
+                    "id": "Payments_12",
+                    "parents": {}
+                },
+                {
+                    "id": "Payments_13",
+                    "parents": {}
+                },
+                {
+                    "id": "Payments_14",
+                    "parents": {}
+                },
+                {
+                    "id": "Payments_15",
+                    "parents": {}
+                },
+                {
+                    "id": "Payments_16",
+                    "parents": {}
+                },
+                {
+                    "id": "Payments_17",
+                    "parents": {}
+                },
+                {
+                    "id": "Payments_18",
+                    "parents": {}
+                },
+                {
+                    "id": "Payments_19",
+                    "parents": {}
+                },
+                {
+                    "id": "Payments_20",
+                    "parents": {}
+                },
+                {
+                    "id": "Payments_21",
+                    "parents": {}
+                },
+                {
+                    "id": "Payments_22",
+                    "parents": {}
+                },
+                {
+                    "id": "Payments_23",
+                    "parents": {}
+                },
+                {
+                    "id": "Payments_24",
+                    "parents": {}
+                },
+                {
+                    "id": "Payments_25",
+                    "parents": {}
+                },
+                {
+                    "id": "Payments_26",
+                    "parents": {}
+                },
+                {
+                    "id": "Payments_27",
+                    "parents": {}
+                },
+                {
+                    "id": "Payments_28",
+                    "parents": {}
+                },
+                {
+                    "id": "Payments_29",
+                    "parents": {}
+                },
+                {
+                    "id": "Payments_30",
+                    "parents": {}
+                },
+                {
+                    "id": "Payments_31",
+                    "parents": {}
+                },
+                {
+                    "id": "Payments_32",
+                    "parents": {}
+                },
+                {
+                    "id": "Payments_33",
+                    "parents": {}
+                },
+                {
+                    "id": "Payments_34",
+                    "parents": {}
+                },
+                {
+                    "id": "Payments_35",
+                    "parents": {}
+                },
+                {
+                    "id": "Payments_36",
+                    "parents": {}
+                },
+                {
+                    "id": "Payments_37",
+                    "parents": {}
+                },
+                {
+                    "id": "Payments_38",
+                    "parents": {}
+                },
+                {
+                    "id": "Payments_39",
+                    "parents": {}
+                },
+                {
+                    "id": "Payments_40",
+                    "parents": {}
+                },
+                {
+                    "id": "Payments_41",
+                    "parents": {}
+                },
+                {
+                    "id": "Payments_42",
+                    "parents": {}
+                },
+                {
+                    "id": "Payments_43",
+                    "parents": {}
+                },
+                {
+                    "id": "Payments_44",
+                    "parents": {}
+                },
+                {
+                    "id": "Payments_45",
+                    "parents": {}
+                },
+                {
+                    "id": "Payments_46",
+                    "parents": {}
+                },
+                {
+                    "id": "Payments_47",
+                    "parents": {}
+                },
+                {
+                    "id": "Payments_48",
+                    "parents": {}
+                },
+                {
+                    "id": "Payments_49",
+                    "parents": {}
+                },
+                {
+                    "id": "Payments_50",
+                    "parents": {}
+                },
+                {
+                    "id": "Payments_51",
+                    "parents": {}
+                },
+                {
+                    "id": "Payments_52",
+                    "parents": {}
+                },
+                {
+                    "id": "Payments_53",
+                    "parents": {}
+                },
+                {
+                    "id": "Payments_54",
+                    "parents": {}
+                },
+                {
+                    "id": "Payments_55",
+                    "parents": {}
+                },
+                {
+                    "id": "Payments_56",
+                    "parents": {}
+                },
+                {
+                    "id": "Payments_57",
+                    "parents": {}
+                },
+                {
+                    "id": "Payments_58",
+                    "parents": {}
+                },
+                {
+                    "id": "Payments_59",
+                    "parents": {}
+                },
+                {
+                    "id": "Payments_60",
+                    "parents": {}
+                },
+                {
+                    "id": "Payments_61",
+                    "parents": {}
+                },
+                {
+                    "id": "Payments_62",
+                    "parents": {}
+                },
+                {
+                    "id": "Payments_63",
+                    "parents": {}
+                },
+                {
+                    "id": "Payments_64",
+                    "parents": {}
+                },
+                {
+                    "id": "Payments_65",
+                    "parents": {}
+                },
+                {
+                    "id": "Payments_66",
+                    "parents": {}
+                },
+                {
+                    "id": "Payments_67",
+                    "parents": {}
+                },
+                {
+                    "id": "Payments_68",
+                    "parents": {}
+                },
+                {
+                    "id": "Payments_69",
+                    "parents": {}
+                },
+                {
+                    "id": "Payments_70",
+                    "parents": {}
+                },
+                {
+                    "id": "Payments_71",
+                    "parents": {}
+                },
+                {
+                    "id": "Payments_72",
+                    "parents": {}
+                },
+                {
+                    "id": "Payments_73",
+                    "parents": {}
+                },
+                {
+                    "id": "Payments_74",
+                    "parents": {}
+                },
+                {
+                    "id": "Payments_75",
+                    "parents": {}
+                },
+                {
+                    "id": "Payments_76",
+                    "parents": {}
+                },
+                {
+                    "id": "Payments_77",
+                    "parents": {}
+                },
+                {
+                    "id": "Payments_78",
+                    "parents": {}
+                },
+                {
+                    "id": "Payments_79",
+                    "parents": {}
+                },
+                {
+                    "id": "Payments_80",
+                    "parents": {}
+                },
+                {
+                    "id": "Payments_81",
+                    "parents": {}
+                },
+                {
+                    "id": "Payments_82",
+                    "parents": {}
+                },
+                {
+                    "id": "Payments_83",
+                    "parents": {}
+                },
+                {
+                    "id": "Payments_84",
+                    "parents": {}
+                },
+                {
+                    "id": "Payments_85",
+                    "parents": {}
+                },
+                {
+                    "id": "Payments_86",
+                    "parents": {}
+                },
+                {
+                    "id": "Payments_87",
+                    "parents": {}
+                },
+                {
+                    "id": "Payments_88",
+                    "parents": {}
+                },
+                {
+                    "id": "Payments_89",
+                    "parents": {}
+                },
+                {
+                    "id": "Payments_90",
+                    "parents": {}
+                },
+                {
+                    "id": "Payments_91",
+                    "parents": {}
+                },
+                {
+                    "id": "Payments_92",
+                    "parents": {}
+                },
+                {
+                    "id": "Payments_93",
+                    "parents": {}
+                },
+                {
+                    "id": "Payments_94",
+                    "parents": {}
+                },
+                {
+                    "id": "Payments_95",
+                    "parents": {}
+                },
+                {
+                    "id": "Payments_96",
+                    "parents": {}
+                },
+                {
+                    "id": "Payments_97",
+                    "parents": {}
+                },
+                {
+                    "id": "Payments_98",
+                    "parents": {}
+                },
+                {
+                    "id": "Payments_99",
+                    "parents": {}
+                }
+            ],
+            "dependencies": []
+        }
+    },
+    "strategy": "Uniform",
+    "plan_id": "19c22859-09c5-472e-a903-fed9b9dd53cf"
+}

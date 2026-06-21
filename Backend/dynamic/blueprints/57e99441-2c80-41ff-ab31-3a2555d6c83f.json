@@ -1,0 +1,3892 @@
+{
+    "source_schema_id": "7db70fe3-5410-420d-b072-fd8f23c3d944",
+    "filename": "Finthrive DD.xlsx",
+    "file_type": "excel_specification",
+    "sheets": [
+        {
+            "sheet_name": "Episodes",
+            "is_empty": false,
+            "columns": [
+                {
+                    "name": "record_id",
+                    "semantic_type": "PERSON_NAME",
+                    "generator": "name_generator",
+                    "unique": true,
+                    "nullable": false,
+                    "pattern": "REC{seq:5}",
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 1,
+                        "max": 100,
+                        "length": null,
+                        "unique": true,
+                        "nullable": false,
+                        "allowed_values": null,
+                        "regex": "^REC\\d{5}$"
+                    },
+                    "description": "Unique blinded patient identifier for visit.  This field is not derived from or related to the individual and is compliant with CFR 45 Sec 164.514 (c )(1).",
+                    "confidence": 1.0,
+                    "source": "Generic"
+                },
+                {
+                    "name": "provider_id",
+                    "semantic_type": "INTEGER",
+                    "generator": "integer_generator",
+                    "unique": true,
+                    "nullable": true,
+                    "pattern": "PRO{seq:5}",
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 1,
+                        "max": 100,
+                        "length": null,
+                        "unique": true,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": "^PRO\\d{5}$"
+                    },
+                    "description": "Unique blinded hospital identifier",
+                    "confidence": 1.0,
+                    "source": "Generic"
+                },
+                {
+                    "name": "unique_patient_id",
+                    "semantic_type": "PERSON_NAME",
+                    "generator": "name_generator",
+                    "unique": true,
+                    "nullable": false,
+                    "pattern": "UNI{seq:5}",
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 1,
+                        "max": 100,
+                        "length": null,
+                        "unique": true,
+                        "nullable": false,
+                        "allowed_values": null,
+                        "regex": "^UNI\\d{5}$"
+                    },
+                    "description": "Unique blinded identifier for patient across multiple visits within the same facility. This field is not derived from or related to the individual and is compliant with CFR 45 Sec 164.514 (c )(1).",
+                    "confidence": 1.0,
+                    "source": "Generic"
+                },
+                {
+                    "name": "drg_id",
+                    "semantic_type": "SYSTEM_CODE",
+                    "generator": "drg_id_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": "DRG{seq:5}",
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 1,
+                        "max": 100,
+                        "length": null,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": "^DRG\\d{5}$",
+                        "formula": "DRG ID for every ms-drg code"
+                    },
+                    "description": "DRG ID for every ms-drg code.",
+                    "confidence": 1.0,
+                    "source": "Generic"
+                },
+                {
+                    "name": "ms_drg_code",
+                    "semantic_type": "SYSTEM_CODE",
+                    "generator": "string_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 7,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null,
+                        "min_length": 1,
+                        "parent_table": "MS_DRG master table for code and description"
+                    },
+                    "description": "Identifier for Medicare Severity DRG (MS-DRG) assigned to inpatient upon discharge. Join to MS_DRG master table for code and description.",
+                    "confidence": 1.0,
+                    "source": "Generic"
+                },
+                {
+                    "name": "bill_type",
+                    "semantic_type": "category",
+                    "generator": "string_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 1,
+                        "max": 100,
+                        "length": null,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null,
+                        "formula": "digit bill type as submitted in the UB92/UB04 form"
+                    },
+                    "description": "3 digit bill type as submitted in the UB92/UB04 form.  A reference regarding the bill types can be found in Appendix A.",
+                    "confidence": 1.0,
+                    "source": "Generic"
+                },
+                {
+                    "name": "patient_type",
+                    "semantic_type": "category",
+                    "generator": "category_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 1,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": [
+                            "I",
+                            "O"
+                        ],
+                        "regex": null,
+                        "min_length": 1,
+                        "categories": [
+                            "I",
+                            "O"
+                        ]
+                    },
+                    "description": "I=Inpatient, O=Outpatient",
+                    "confidence": 1.0,
+                    "source": "Generic"
+                },
+                {
+                    "name": "gender",
+                    "semantic_type": "category",
+                    "generator": "category_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 1,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": [
+                            "M",
+                            "F",
+                            "U"
+                        ],
+                        "regex": null,
+                        "min_length": 1,
+                        "categories": [
+                            "M",
+                            "F",
+                            "U"
+                        ]
+                    },
+                    "description": "Patient gender:  M=Male,  F=Female, U=Unknown.",
+                    "confidence": 1.0,
+                    "source": "Generic"
+                },
+                {
+                    "name": "age",
+                    "semantic_type": "INTEGER",
+                    "generator": "integer_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 1,
+                        "max": 100,
+                        "length": null,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null
+                    },
+                    "description": "Patient age.  Ages over 89 will be truncated to 90 per HIPAA regulations.",
+                    "confidence": 1.0,
+                    "source": "Generic"
+                },
+                {
+                    "name": "age_days",
+                    "semantic_type": "INTEGER",
+                    "generator": "integer_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [
+                        {
+                            "target": "age",
+                            "rule": "MULTIPLY"
+                        }
+                    ],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 1,
+                        "max": 100,
+                        "length": null,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null
+                    },
+                    "description": "Age in days where age in years is less than one.",
+                    "confidence": 1.0,
+                    "source": "Generic"
+                },
+                {
+                    "name": "pat_mar_stat",
+                    "semantic_type": "PERSON_NAME",
+                    "generator": "name_generator",
+                    "unique": false,
+                    "nullable": false,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 1,
+                        "unique": false,
+                        "nullable": false,
+                        "allowed_values": null,
+                        "regex": null,
+                        "min_length": 1,
+                        "parent_table": "Marital Status master table for description"
+                    },
+                    "description": "Patient marital status code.  Join to Marital Status master table for description.",
+                    "confidence": 1.0,
+                    "source": "Generic"
+                },
+                {
+                    "name": "admit_date",
+                    "semantic_type": "DATE",
+                    "generator": "date_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "length": null,
+                        "unique": false,
+                        "nullable": true,
+                        "regex": null,
+                        "start_date": "2020-01-01T00:00:00",
+                        "end_date": "2025-12-31T00:00:00"
+                    },
+                    "description": "Full date patient admitted. (YYYY-MM-DD)",
+                    "confidence": 1.0,
+                    "source": "Generic"
+                },
+                {
+                    "name": "discharge_date",
+                    "semantic_type": "DATE",
+                    "generator": "date_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "length": null,
+                        "unique": false,
+                        "nullable": true,
+                        "regex": null,
+                        "start_date": "2020-01-01T00:00:00",
+                        "end_date": "2025-12-31T00:00:00"
+                    },
+                    "description": "Full date patient discharged. (YYYY-MM-DD)",
+                    "confidence": 1.0,
+                    "source": "Generic"
+                },
+                {
+                    "name": "admission_source",
+                    "semantic_type": "category",
+                    "generator": "string_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 4,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null,
+                        "min_length": 1,
+                        "formula": "Source of Admission as submitted in the UB92/UB billing form"
+                    },
+                    "description": "Source of Admission as submitted in the UB92/UB billing form.",
+                    "confidence": 1.0,
+                    "source": "Generic"
+                },
+                {
+                    "name": "admit_source_desc",
+                    "semantic_type": "category",
+                    "generator": "string_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 80,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null,
+                        "min_length": 1
+                    },
+                    "description": "Description of admission source.",
+                    "confidence": 1.0,
+                    "source": "Generic"
+                },
+                {
+                    "name": "admission_type",
+                    "semantic_type": "category",
+                    "generator": "string_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 1,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null,
+                        "min_length": 1,
+                        "formula": "Type of Admission as submitted in the UB92/UB04 billing form"
+                    },
+                    "description": "Type of Admission as submitted in the UB92/UB04 billing form.",
+                    "confidence": 1.0,
+                    "source": "Generic"
+                },
+                {
+                    "name": "admit_type_desc",
+                    "semantic_type": "category",
+                    "generator": "string_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 25,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null,
+                        "min_length": 1
+                    },
+                    "description": "Description of admission type.",
+                    "confidence": 1.0,
+                    "source": "Generic"
+                },
+                {
+                    "name": "discharge_status",
+                    "semantic_type": "PERSON_NAME",
+                    "generator": "name_generator",
+                    "unique": false,
+                    "nullable": false,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 2,
+                        "unique": false,
+                        "nullable": false,
+                        "allowed_values": null,
+                        "regex": null,
+                        "min_length": 1,
+                        "formula": "Patient Discharge Status as submitted in the UB92/UB04 billing form"
+                    },
+                    "description": "Patient Discharge Status as submitted in the UB92/UB04 billing form.",
+                    "confidence": 1.0,
+                    "source": "Generic"
+                },
+                {
+                    "name": "discharge_stat_desc",
+                    "semantic_type": "AMOUNT",
+                    "generator": "currency_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 300,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null,
+                        "min_length": 1
+                    },
+                    "description": "Description of discharge status.",
+                    "confidence": 1.0,
+                    "source": "Generic"
+                },
+                {
+                    "name": "zip_code",
+                    "semantic_type": "PERSON_NAME",
+                    "generator": "name_generator",
+                    "unique": false,
+                    "nullable": false,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 5,
+                        "unique": false,
+                        "nullable": false,
+                        "allowed_values": null,
+                        "regex": null,
+                        "min_length": 1
+                    },
+                    "description": "Patient Zip Code.  Any zip codes containing less than 20,000 people will be set to a three digit default value per HIPAA regulations.",
+                    "confidence": 1.0,
+                    "source": "Generic"
+                },
+                {
+                    "name": "los",
+                    "semantic_type": "DATE",
+                    "generator": "date_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "length": null,
+                        "unique": false,
+                        "nullable": true,
+                        "regex": null
+                    },
+                    "description": "Length of stay calculated as discharge date – admit date.",
+                    "confidence": 1.0,
+                    "source": "Generic"
+                },
+                {
+                    "name": "los_adm_pri_proc",
+                    "semantic_type": "INTEGER",
+                    "generator": "integer_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 1,
+                        "max": 100,
+                        "length": null,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null
+                    },
+                    "description": "Length from admission to principle procedure.",
+                    "confidence": 1.0,
+                    "source": "Generic"
+                },
+                {
+                    "name": "los_pri_proc_disch",
+                    "semantic_type": "INTEGER",
+                    "generator": "integer_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 1,
+                        "max": 100,
+                        "length": null,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null
+                    },
+                    "description": "Length from principle procedure to discharge",
+                    "confidence": 1.0,
+                    "source": "Generic"
+                },
+                {
+                    "name": "los_in_hrs",
+                    "semantic_type": "DATE",
+                    "generator": "date_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "length": null,
+                        "unique": false,
+                        "nullable": true,
+                        "regex": null
+                    },
+                    "description": "Length of stay calculated in hours using admit date and hour and discharge date and hour where available.",
+                    "confidence": 1.0,
+                    "source": "Generic"
+                },
+                {
+                    "name": "mortality",
+                    "semantic_type": "PERSON_NAME",
+                    "generator": "name_generator",
+                    "unique": false,
+                    "nullable": false,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 1,
+                        "max": 100,
+                        "length": null,
+                        "unique": false,
+                        "nullable": false,
+                        "allowed_values": null,
+                        "regex": null
+                    },
+                    "description": "Flag to denote if the patient died during hospitalization.",
+                    "confidence": 1.0,
+                    "source": "Generic"
+                },
+                {
+                    "name": "total_charges",
+                    "semantic_type": "PERSON_NAME",
+                    "generator": "name_generator",
+                    "unique": false,
+                    "nullable": false,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 0.0,
+                        "max": 100.0,
+                        "length": null,
+                        "unique": false,
+                        "nullable": false,
+                        "allowed_values": null,
+                        "regex": null
+                    },
+                    "description": "Patient's original total charge as submitted.  Represents total charges incurred during stay.",
+                    "confidence": 1.0,
+                    "source": "Generic"
+                },
+                {
+                    "name": "payment_actual",
+                    "semantic_type": "AMOUNT",
+                    "generator": "currency_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 0.0,
+                        "max": 100.0,
+                        "length": null,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null
+                    },
+                    "description": "Insurance payment for this encounter.",
+                    "confidence": 1.0,
+                    "source": "Generic"
+                },
+                {
+                    "name": "payment_expected",
+                    "semantic_type": "AMOUNT",
+                    "generator": "currency_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 0.0,
+                        "max": 100.0,
+                        "length": null,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null
+                    },
+                    "description": "Total payments expected for visit based on product calculation. Expected payment is calculated as the total charges minus calculated payment adjustment.",
+                    "confidence": 1.0,
+                    "source": "Generic"
+                },
+                {
+                    "name": "discount_amount",
+                    "semantic_type": "AMOUNT",
+                    "generator": "currency_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 0.0,
+                        "max": 100.0,
+                        "length": null,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null
+                    },
+                    "description": "A discount (or writedown or reduction) off the billed price imposed by the insurer.",
+                    "confidence": 1.0,
+                    "source": "Generic"
+                },
+                {
+                    "name": "pat_liability_amount",
+                    "semantic_type": "PERSON_NAME",
+                    "generator": "name_generator",
+                    "unique": false,
+                    "nullable": false,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 0.0,
+                        "max": 100.0,
+                        "length": null,
+                        "unique": false,
+                        "nullable": false,
+                        "allowed_values": null,
+                        "regex": null
+                    },
+                    "description": "Patient liability populated from 835s",
+                    "confidence": 1.0,
+                    "source": "Generic"
+                },
+                {
+                    "name": "pat_payment",
+                    "semantic_type": "PERSON_NAME",
+                    "generator": "name_generator",
+                    "unique": false,
+                    "nullable": false,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 0.0,
+                        "max": 100.0,
+                        "length": null,
+                        "unique": false,
+                        "nullable": false,
+                        "allowed_values": null,
+                        "regex": null
+                    },
+                    "description": "Payments received from patient",
+                    "confidence": 1.0,
+                    "source": "Generic"
+                },
+                {
+                    "name": "account_balance",
+                    "semantic_type": "AMOUNT",
+                    "generator": "currency_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 0.0,
+                        "max": 100.0,
+                        "length": null,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null
+                    },
+                    "description": "Current account balance",
+                    "confidence": 1.0,
+                    "source": "Generic"
+                },
+                {
+                    "name": "eob_writeoff",
+                    "semantic_type": "AMOUNT",
+                    "generator": "currency_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 0.0,
+                        "max": 100.0,
+                        "length": null,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null
+                    },
+                    "description": "Contractual adjustments taken",
+                    "confidence": 1.0,
+                    "source": "Generic"
+                },
+                {
+                    "name": "contractual_adjustment",
+                    "semantic_type": "AMOUNT",
+                    "generator": "currency_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 0.0,
+                        "max": 100.0,
+                        "length": null,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null
+                    },
+                    "description": "Transactions that reduce primary payers responsibility",
+                    "confidence": 1.0,
+                    "source": "Generic"
+                },
+                {
+                    "name": "other_adjustment",
+                    "semantic_type": "category",
+                    "generator": "category_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 0.0,
+                        "max": 100.0,
+                        "length": null,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": [
+                            "al liability",
+                            "and settling a claim"
+                        ],
+                        "regex": null,
+                        "categories": [
+                            "al liability",
+                            "and settling a claim"
+                        ]
+                    },
+                    "description": "Adjustments made during the process of determining coverage, legal liability, and settling a claim.",
+                    "confidence": 1.0,
+                    "source": "Generic"
+                },
+                {
+                    "name": "other_payment",
+                    "semantic_type": "AMOUNT",
+                    "generator": "currency_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 0.0,
+                        "max": 100.0,
+                        "length": null,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null,
+                        "formula": "Miscellaneous payment/adjustment"
+                    },
+                    "description": "Miscellaneous payment/adjustment (does not affect account balance)",
+                    "confidence": 1.0,
+                    "source": "Generic"
+                },
+                {
+                    "name": "amount_denied",
+                    "semantic_type": "AMOUNT",
+                    "generator": "currency_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 0.0,
+                        "max": 100.0,
+                        "length": null,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null
+                    },
+                    "description": "Medical claims that have been received and processed by the payer, but have been marked as unpayable.",
+                    "confidence": 1.0,
+                    "source": "Generic"
+                },
+                {
+                    "name": "amount_copay",
+                    "semantic_type": "AMOUNT",
+                    "generator": "currency_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 0.0,
+                        "max": 100.0,
+                        "length": null,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null
+                    },
+                    "description": "A fixed amount ($20, for example) you pay for a covered health care service after you've paid your deductible.",
+                    "confidence": 1.0,
+                    "source": "Generic"
+                },
+                {
+                    "name": "amount_deductible",
+                    "semantic_type": "AMOUNT",
+                    "generator": "currency_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 0.0,
+                        "max": 100.0,
+                        "length": null,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null
+                    },
+                    "description": "The amount you pay for covered health care services before your insurance plan starts to pay.",
+                    "confidence": 1.0,
+                    "source": "Generic"
+                },
+                {
+                    "name": "sec_insurance_payment",
+                    "semantic_type": "AMOUNT",
+                    "generator": "currency_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 0.0,
+                        "max": 100.0,
+                        "length": null,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null
+                    },
+                    "description": "Secondary Insurance Payments",
+                    "confidence": 1.0,
+                    "source": "Generic"
+                },
+                {
+                    "name": "days_to_readmit",
+                    "semantic_type": "INTEGER",
+                    "generator": "integer_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 1,
+                        "max": 100,
+                        "length": null,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null
+                    },
+                    "description": "Calculation of days from an inpatient admission to another inpatient admission.",
+                    "confidence": 1.0,
+                    "source": "Generic"
+                },
+                {
+                    "name": "readmit_record_id",
+                    "semantic_type": "INTEGER",
+                    "generator": "integer_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": "REA{seq:5}",
+                    "dependencies": [
+                        {
+                            "target": "record_id",
+                            "rule": "MULTIPLY"
+                        }
+                    ],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 1,
+                        "max": 100,
+                        "length": null,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": "^REA\\d{5}$"
+                    },
+                    "description": "Record_ID for readmission encounter. A readmission is an inpatient visit followed up by another inpatient visit.",
+                    "confidence": 1.0,
+                    "source": "Generic"
+                },
+                {
+                    "name": "total_cost",
+                    "semantic_type": "PERSON_NAME",
+                    "generator": "name_generator",
+                    "unique": false,
+                    "nullable": false,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 0.0,
+                        "max": 100.0,
+                        "length": null,
+                        "unique": false,
+                        "nullable": false,
+                        "allowed_values": null,
+                        "regex": null
+                    },
+                    "description": "Patient’s original total cost calculated using RCC methodology.",
+                    "confidence": 1.0,
+                    "source": "Generic"
+                },
+                {
+                    "name": "visit_order",
+                    "semantic_type": "INTEGER",
+                    "generator": "integer_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 1,
+                        "max": 100,
+                        "length": null,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null
+                    },
+                    "description": "Sequencing variable to order records discharged within the same month.",
+                    "confidence": 1.0,
+                    "source": "Generic"
+                },
+                {
+                    "name": "days_to_nxt_visit",
+                    "semantic_type": "INTEGER",
+                    "generator": "integer_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 1,
+                        "max": 100,
+                        "length": null,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null
+                    },
+                    "description": "Calculation of days to next inpatient or outpatient visit, if applicable.",
+                    "confidence": 1.0,
+                    "source": "Generic"
+                },
+                {
+                    "name": "nxt_visit_record_id",
+                    "semantic_type": "INTEGER",
+                    "generator": "integer_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": "NXT{seq:5}",
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 1,
+                        "max": 100,
+                        "length": null,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": "^NXT\\d{5}$"
+                    },
+                    "description": "Record id for next visit (either inpatient or outpatient)",
+                    "confidence": 1.0,
+                    "source": "Generic"
+                },
+                {
+                    "name": "time_or",
+                    "semantic_type": "category",
+                    "generator": "category_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 1,
+                        "max": 100,
+                        "length": null,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": [
+                            "are shown in mins"
+                        ],
+                        "regex": null,
+                        "categories": [
+                            "are shown in mins"
+                        ]
+                    },
+                    "description": "Duration of operation room procedure (not required). Values are shown in mins.",
+                    "confidence": 1.0,
+                    "source": "Generic"
+                },
+                {
+                    "name": "icu_ccu_days",
+                    "semantic_type": "PERSON_NAME",
+                    "generator": "name_generator",
+                    "unique": false,
+                    "nullable": false,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 1,
+                        "max": 100,
+                        "length": null,
+                        "unique": false,
+                        "nullable": false,
+                        "allowed_values": null,
+                        "regex": null
+                    },
+                    "description": "Number of days the patient has spent in the ICU",
+                    "confidence": 1.0,
+                    "source": "Generic"
+                },
+                {
+                    "name": "attendingphysiciannpi",
+                    "semantic_type": "SYSTEM_CODE",
+                    "generator": "string_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 10,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null,
+                        "min_length": 1
+                    },
+                    "description": "Attending Provider National Provider Identifier code",
+                    "confidence": 1.0,
+                    "source": "Generic"
+                },
+                {
+                    "name": "operatingphysiciannpi",
+                    "semantic_type": "SYSTEM_CODE",
+                    "generator": "string_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 10,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null,
+                        "min_length": 1
+                    },
+                    "description": "Operating Provider National Provider Identifier code",
+                    "confidence": 1.0,
+                    "source": "Generic"
+                },
+                {
+                    "name": "referringphysiciannpi",
+                    "semantic_type": "SYSTEM_CODE",
+                    "generator": "string_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 10,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null,
+                        "min_length": 1
+                    },
+                    "description": "Referring Provider National Provider Identifier code",
+                    "confidence": 1.0,
+                    "source": "Generic"
+                },
+                {
+                    "name": "admittingphysiciannpi",
+                    "semantic_type": "SYSTEM_CODE",
+                    "generator": "string_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 10,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null,
+                        "min_length": 1
+                    },
+                    "description": "Admitting Provider National Provider Identifier code",
+                    "confidence": 1.0,
+                    "source": "Generic"
+                },
+                {
+                    "name": "servingphysiciannpi",
+                    "semantic_type": "SYSTEM_CODE",
+                    "generator": "string_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 10,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null,
+                        "min_length": 1
+                    },
+                    "description": "Serving Provider National Provider Identifier code",
+                    "confidence": 1.0,
+                    "source": "Generic"
+                },
+                {
+                    "name": "revised_pay_amount",
+                    "semantic_type": "AMOUNT",
+                    "generator": "currency_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 0.0,
+                        "max": 100.0,
+                        "length": null,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null
+                    },
+                    "description": "Revised payment amount field",
+                    "confidence": 1.0,
+                    "source": "Generic"
+                },
+                {
+                    "name": "revised_pay_amount_indicator",
+                    "semantic_type": "AMOUNT",
+                    "generator": "currency_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 50,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null,
+                        "min_length": 1
+                    },
+                    "description": "Revised payment indicator field.",
+                    "confidence": 1.0,
+                    "source": "Generic"
+                }
+            ]
+        },
+        {
+            "sheet_name": "CPT",
+            "is_empty": false,
+            "columns": [
+                {
+                    "name": "record_id",
+                    "semantic_type": "PERSON_NAME",
+                    "generator": "name_generator",
+                    "unique": true,
+                    "nullable": false,
+                    "pattern": "REC{seq:5}",
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 1,
+                        "max": 100,
+                        "length": null,
+                        "unique": true,
+                        "nullable": false,
+                        "allowed_values": null,
+                        "regex": "^REC\\d{5}$"
+                    },
+                    "description": "Unique blinded patient identifier for visit",
+                    "confidence": 1.0,
+                    "source": "Generic"
+                },
+                {
+                    "name": "cpt_code",
+                    "semantic_type": "SYSTEM_CODE",
+                    "generator": "string_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 5,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null,
+                        "min_length": 1
+                    },
+                    "description": "CPT code or HCPCS Code",
+                    "confidence": 1.0,
+                    "source": "Generic"
+                },
+                {
+                    "name": "cpt_modifier1",
+                    "semantic_type": "SYSTEM_CODE",
+                    "generator": "string_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 2,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null,
+                        "min_length": 1,
+                        "parent_table": "CPT Modifier master table for description"
+                    },
+                    "description": "Modifier for HCPCS codes.  A modifier provides indicates a service or procedure was altered by specific circumstances, without changing the code definition.  Join to CPT Modifier master table for description.",
+                    "confidence": 1.0,
+                    "source": "Generic"
+                },
+                {
+                    "name": "cpt_modifier2",
+                    "semantic_type": "SYSTEM_CODE",
+                    "generator": "string_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 2,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null,
+                        "min_length": 1,
+                        "parent_table": "CPT Modifier master table for description"
+                    },
+                    "description": "Second modifier code for HCPCS codes.  Join to CPT Modifier master table for description.",
+                    "confidence": 1.0,
+                    "source": "Generic"
+                },
+                {
+                    "name": "cpt_modifier3",
+                    "semantic_type": "SYSTEM_CODE",
+                    "generator": "string_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 2,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null,
+                        "min_length": 1,
+                        "parent_table": "CPT Modifier master table for description"
+                    },
+                    "description": "Third modifier code for HCPCS codes.  Join to CPT Modifier master table for description.",
+                    "confidence": 1.0,
+                    "source": "Generic"
+                },
+                {
+                    "name": "procedure_day",
+                    "semantic_type": "INTEGER",
+                    "generator": "integer_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 1,
+                        "max": 100,
+                        "length": null,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null
+                    },
+                    "description": "Day of procedure (compared to admission).  Procedures occurring before admission will be negative.",
+                    "confidence": 1.0,
+                    "source": "Generic"
+                },
+                {
+                    "name": "procedure_order",
+                    "semantic_type": "category",
+                    "generator": "category_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 1,
+                        "max": 100,
+                        "length": null,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": [
+                            "1",
+                            "2"
+                        ],
+                        "regex": null,
+                        "categories": [
+                            "1",
+                            "2"
+                        ]
+                    },
+                    "description": "Sequence of procedure (1 = Principal procedure, 2 = Secondary procedure, etc)",
+                    "confidence": 1.0,
+                    "source": "Generic"
+                }
+            ]
+        },
+        {
+            "sheet_name": "procedures ",
+            "is_empty": false,
+            "columns": [
+                {
+                    "name": "record_id",
+                    "semantic_type": "PERSON_NAME",
+                    "generator": "name_generator",
+                    "unique": true,
+                    "nullable": false,
+                    "pattern": "REC{seq:5}",
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 1,
+                        "max": 100,
+                        "length": null,
+                        "unique": true,
+                        "nullable": false,
+                        "allowed_values": null,
+                        "regex": "^REC\\d{5}$"
+                    },
+                    "description": "Unique blinded patient identifier for visit",
+                    "confidence": 1.0,
+                    "source": "Generic"
+                },
+                {
+                    "name": "icd_procedure_code",
+                    "semantic_type": "SYSTEM_CODE",
+                    "generator": "string_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 8,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null,
+                        "min_length": 1
+                    },
+                    "description": "ICD-9/10 Procedure code",
+                    "confidence": 1.0,
+                    "source": "Generic"
+                },
+                {
+                    "name": "icd_procedure_desc",
+                    "semantic_type": "SYSTEM_CODE",
+                    "generator": "string_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 200,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null,
+                        "min_length": 1
+                    },
+                    "description": "ICD-9/10 Procedure code description",
+                    "confidence": 1.0,
+                    "source": "Generic"
+                },
+                {
+                    "name": "proc_class",
+                    "semantic_type": "INTEGER",
+                    "generator": "integer_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 1,
+                        "max": 100,
+                        "length": null,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null
+                    },
+                    "description": "Id for donating procedure class.",
+                    "confidence": 1.0,
+                    "source": "Generic"
+                },
+                {
+                    "name": "proc_class_desc",
+                    "semantic_type": "category",
+                    "generator": "string_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 500,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null,
+                        "min_length": 1
+                    },
+                    "description": "Description of procedure class for every proc class id.",
+                    "confidence": 1.0,
+                    "source": "Generic"
+                },
+                {
+                    "name": "ahrq_version",
+                    "semantic_type": "INTEGER",
+                    "generator": "integer_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 1,
+                        "max": 100,
+                        "length": null,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null
+                    },
+                    "description": "Agency for Healthcare Research and Quality(AHRQ) version for every procedure class.",
+                    "confidence": 1.0,
+                    "source": "Generic"
+                },
+                {
+                    "name": "procedure_day",
+                    "semantic_type": "INTEGER",
+                    "generator": "integer_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 1,
+                        "max": 100,
+                        "length": null,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null
+                    },
+                    "description": "Day of procedure (compared to admission).  Procedures occurring before admission will be negative",
+                    "confidence": 1.0,
+                    "source": "Generic"
+                },
+                {
+                    "name": "procedure_order",
+                    "semantic_type": "category",
+                    "generator": "category_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 1,
+                        "max": 100,
+                        "length": null,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": [
+                            "1",
+                            "2"
+                        ],
+                        "regex": null,
+                        "categories": [
+                            "1",
+                            "2"
+                        ]
+                    },
+                    "description": "Sequence of procedure (1 = Principal procedure, 2 = Secondary procedure, etc)",
+                    "confidence": 1.0,
+                    "source": "Generic"
+                }
+            ]
+        },
+        {
+            "sheet_name": "diagnoses",
+            "is_empty": false,
+            "columns": [
+                {
+                    "name": "record_id",
+                    "semantic_type": "PERSON_NAME",
+                    "generator": "name_generator",
+                    "unique": true,
+                    "nullable": false,
+                    "pattern": "REC{seq:5}",
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 1,
+                        "max": 100,
+                        "length": null,
+                        "unique": true,
+                        "nullable": false,
+                        "allowed_values": null,
+                        "regex": "^REC\\d{5}$"
+                    },
+                    "description": "Unique blinded patient identifier for visit",
+                    "confidence": 1.0,
+                    "source": "Generic"
+                },
+                {
+                    "name": "icd_diagnosis_code",
+                    "semantic_type": "SYSTEM_CODE",
+                    "generator": "string_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 8,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null,
+                        "min_length": 1
+                    },
+                    "description": "ICD-9/10 Diagnosis Code",
+                    "confidence": 1.0,
+                    "source": "Generic"
+                },
+                {
+                    "name": "icd_diagnosis_desc",
+                    "semantic_type": "SYSTEM_CODE",
+                    "generator": "string_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 250,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null,
+                        "min_length": 1
+                    },
+                    "description": "ICD-9/10 Diagnosis code description",
+                    "confidence": 1.0,
+                    "source": "Generic"
+                },
+                {
+                    "name": "code_type",
+                    "semantic_type": "category",
+                    "generator": "category_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 1,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": [
+                            "P",
+                            "S",
+                            "A"
+                        ],
+                        "regex": null,
+                        "min_length": 1,
+                        "categories": [
+                            "P",
+                            "S",
+                            "A"
+                        ]
+                    },
+                    "description": "P=Principal, S=Secondary Diagnosis, A = Admitting diagnosis",
+                    "confidence": 1.0,
+                    "source": "Generic"
+                },
+                {
+                    "name": "diagnosis_order",
+                    "semantic_type": "category",
+                    "generator": "category_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 1,
+                        "max": 100,
+                        "length": null,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": [
+                            "1",
+                            "2"
+                        ],
+                        "regex": null,
+                        "categories": [
+                            "1",
+                            "2"
+                        ]
+                    },
+                    "description": "Sequence of diagnosis (1 = Principal diagnosis, 2 = Secondary diagnosis, etc)",
+                    "confidence": 1.0,
+                    "source": "Generic"
+                },
+                {
+                    "name": "present_on_admit",
+                    "semantic_type": "category",
+                    "generator": "string_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 1,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null,
+                        "min_length": 1
+                    },
+                    "description": "Present on admission indicator.",
+                    "confidence": 1.0,
+                    "source": "Generic"
+                },
+                {
+                    "name": "icd_diag_cc",
+                    "semantic_type": "SYSTEM_CODE",
+                    "generator": "string_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 1,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null,
+                        "min_length": 1
+                    },
+                    "description": "Determines if the ICD-9/10 is defined as either a complication or comorbidity (CC).",
+                    "confidence": 1.0,
+                    "source": "Generic"
+                },
+                {
+                    "name": "icd_diag_mcc",
+                    "semantic_type": "SYSTEM_CODE",
+                    "generator": "string_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 1,
+                        "max": 100,
+                        "length": null,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null
+                    },
+                    "description": "Determines if the ICD-9/10 is defined as either a a major complication or comorbidity (MCC)",
+                    "confidence": 1.0,
+                    "source": "Generic"
+                },
+                {
+                    "name": "chronic_condition_ind",
+                    "semantic_type": "category",
+                    "generator": "category_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 1,
+                        "max": 100,
+                        "length": null,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": [
+                            "1"
+                        ],
+                        "regex": null,
+                        "categories": [
+                            "1"
+                        ]
+                    },
+                    "description": "flag for indication of (1=chronic or 0=non-chronic)",
+                    "confidence": 1.0,
+                    "source": "Generic"
+                },
+                {
+                    "name": "chronic_condition_ind_desc",
+                    "semantic_type": "category",
+                    "generator": "category_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 1,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": [
+                            "1"
+                        ],
+                        "regex": null,
+                        "min_length": 1,
+                        "categories": [
+                            "1"
+                        ]
+                    },
+                    "description": "Description for flag (1=chronic or 0=non-chronic)",
+                    "confidence": 1.0,
+                    "source": "Generic"
+                },
+                {
+                    "name": "body_system",
+                    "semantic_type": "SYSTEM_CODE",
+                    "generator": "string_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 1,
+                        "max": 100,
+                        "length": null,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null
+                    },
+                    "description": "Body systems code",
+                    "confidence": 1.0,
+                    "source": "Generic"
+                },
+                {
+                    "name": "body_system_desc",
+                    "semantic_type": "category",
+                    "generator": "string_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 100,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null,
+                        "min_length": 1
+                    },
+                    "description": "Body systems are groups of organs and tissues that work together to perform important functions in the body",
+                    "confidence": 1.0,
+                    "source": "Generic"
+                },
+                {
+                    "name": "ahrq_version",
+                    "semantic_type": "INTEGER",
+                    "generator": "integer_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 1,
+                        "max": 100,
+                        "length": null,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null
+                    },
+                    "description": "Agency for Healthcare Research and Quality(AHRQ) version for every procedure class.",
+                    "confidence": 1.0,
+                    "source": "Generic"
+                }
+            ]
+        },
+        {
+            "sheet_name": "payers",
+            "is_empty": false,
+            "columns": [
+                {
+                    "name": "record_id",
+                    "semantic_type": "PERSON_NAME",
+                    "generator": "name_generator",
+                    "unique": true,
+                    "nullable": false,
+                    "pattern": "REC{seq:5}",
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 1,
+                        "max": 100,
+                        "length": null,
+                        "unique": true,
+                        "nullable": false,
+                        "allowed_values": null,
+                        "regex": "^REC\\d{5}$"
+                    },
+                    "description": "Unique blinded identifier for each patient visit.",
+                    "confidence": 1.0,
+                    "source": "Generic"
+                },
+                {
+                    "name": "payer_order",
+                    "semantic_type": "category",
+                    "generator": "category_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 1,
+                        "max": 100,
+                        "length": null,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": [
+                            "1",
+                            "2"
+                        ],
+                        "regex": null,
+                        "categories": [
+                            "1",
+                            "2"
+                        ]
+                    },
+                    "description": "Indicates the order of payers.  1 = primary payer, 2 = secondary payer, etc.",
+                    "confidence": 1.0,
+                    "source": "Generic"
+                },
+                {
+                    "name": "emp_st_code",
+                    "semantic_type": "SYSTEM_CODE",
+                    "generator": "string_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 1,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null,
+                        "min_length": 1,
+                        "parent_table": "Employment status master table for description"
+                    },
+                    "description": "Employment status code, used for workman comp claims.  Join to Employment status master table for description.",
+                    "confidence": 1.0,
+                    "source": "Generic"
+                },
+                {
+                    "name": "pat_rel_code",
+                    "semantic_type": "PERSON_NAME",
+                    "generator": "name_generator",
+                    "unique": false,
+                    "nullable": false,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 1,
+                        "unique": false,
+                        "nullable": false,
+                        "allowed_values": null,
+                        "regex": null,
+                        "min_length": 1,
+                        "parent_table": "Patient Relationship master table for description"
+                    },
+                    "description": "Patient relation to insured.  Join to Patient Relationship master table for description.",
+                    "confidence": 1.0,
+                    "source": "Generic"
+                },
+                {
+                    "name": "payer_desc",
+                    "semantic_type": "PERSON_NAME",
+                    "generator": "name_generator",
+                    "unique": false,
+                    "nullable": false,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 75,
+                        "unique": false,
+                        "nullable": false,
+                        "allowed_values": null,
+                        "regex": null,
+                        "min_length": 1
+                    },
+                    "description": "Description of patient’s payer.",
+                    "confidence": 1.0,
+                    "source": "Generic"
+                },
+                {
+                    "name": "ins_plan_desc",
+                    "semantic_type": "PERSON_NAME",
+                    "generator": "name_generator",
+                    "unique": false,
+                    "nullable": false,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 100,
+                        "unique": false,
+                        "nullable": false,
+                        "allowed_values": null,
+                        "regex": null,
+                        "min_length": 1
+                    },
+                    "description": "Description of patient's insurance provider.",
+                    "confidence": 1.0,
+                    "source": "Generic"
+                },
+                {
+                    "name": "payer_cat",
+                    "semantic_type": "AMOUNT",
+                    "generator": "currency_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 10,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null,
+                        "min_length": 1
+                    },
+                    "description": "Standardized payer category",
+                    "confidence": 0.9,
+                    "source": "Generic"
+                }
+            ]
+        },
+        {
+            "sheet_name": "cpt_code",
+            "is_empty": false,
+            "columns": [
+                {
+                    "name": "cpt_code",
+                    "semantic_type": "SYSTEM_CODE",
+                    "generator": "string_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 5,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null,
+                        "min_length": 1
+                    },
+                    "description": "CPT code",
+                    "confidence": 1.0,
+                    "source": "Generic"
+                },
+                {
+                    "name": "cpt_desc",
+                    "semantic_type": "SYSTEM_CODE",
+                    "generator": "string_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 2500,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null,
+                        "min_length": 1
+                    },
+                    "description": "CPT code description",
+                    "confidence": 1.0,
+                    "source": "Generic"
+                }
+            ]
+        },
+        {
+            "sheet_name": "cpt_modifier",
+            "is_empty": false,
+            "columns": [
+                {
+                    "name": "cpt_modifier_code",
+                    "semantic_type": "pattern",
+                    "generator": "pattern_generator",
+                    "unique": true,
+                    "nullable": true,
+                    "pattern": "CPT####",
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 2,
+                        "unique": true,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null,
+                        "min_length": 1,
+                        "pattern_value": "CPT####",
+                        "seq_start": 1
+                    },
+                    "description": "Unique Key CPT modifier code",
+                    "confidence": 1.0,
+                    "source": "Generic"
+                },
+                {
+                    "name": "cpt_modifier_desc",
+                    "semantic_type": "SYSTEM_CODE",
+                    "generator": "string_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 200,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null,
+                        "min_length": 1
+                    },
+                    "description": "CPT modifier description",
+                    "confidence": 1.0,
+                    "source": "Generic"
+                }
+            ]
+        },
+        {
+            "sheet_name": "employment_status",
+            "is_empty": false,
+            "columns": [
+                {
+                    "name": "emp_st_code",
+                    "semantic_type": "PERSON_NAME",
+                    "generator": "name_generator",
+                    "unique": false,
+                    "nullable": false,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 1,
+                        "unique": false,
+                        "nullable": false,
+                        "allowed_values": null,
+                        "regex": null,
+                        "min_length": 1
+                    },
+                    "description": "Patient employment status.",
+                    "confidence": 1.0,
+                    "source": "Generic"
+                },
+                {
+                    "name": "emp_st_desc",
+                    "semantic_type": "PERSON_NAME",
+                    "generator": "name_generator",
+                    "unique": false,
+                    "nullable": false,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 20,
+                        "unique": false,
+                        "nullable": false,
+                        "allowed_values": null,
+                        "regex": null,
+                        "min_length": 1
+                    },
+                    "description": "Description of patient employment status.",
+                    "confidence": 1.0,
+                    "source": "Generic"
+                }
+            ]
+        },
+        {
+            "sheet_name": "dtl_charges",
+            "is_empty": false,
+            "columns": [
+                {
+                    "name": "record_id",
+                    "semantic_type": "PERSON_NAME",
+                    "generator": "name_generator",
+                    "unique": true,
+                    "nullable": false,
+                    "pattern": "REC{seq:5}",
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 1,
+                        "max": 100,
+                        "length": null,
+                        "unique": true,
+                        "nullable": false,
+                        "allowed_values": null,
+                        "regex": "^REC\\d{5}$"
+                    },
+                    "description": "Unique blinded patient identifier for visit",
+                    "confidence": 1.0,
+                    "source": "Generic"
+                },
+                {
+                    "name": "charge_id",
+                    "semantic_type": "AMOUNT",
+                    "generator": "currency_generator",
+                    "unique": true,
+                    "nullable": true,
+                    "pattern": "CHA{seq:5}",
+                    "dependencies": [
+                        {
+                            "target": "charge",
+                            "rule": "MULTIPLY"
+                        }
+                    ],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 1,
+                        "max": 100,
+                        "length": null,
+                        "unique": true,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": "^CHA\\d{5}$",
+                        "parent_table": "Charge Master master table for descriptions of charge items"
+                    },
+                    "description": "Unique identifier for charge item.  Join to Charge Master master table for descriptions of charge items.",
+                    "confidence": 1.0,
+                    "source": "Generic"
+                },
+                {
+                    "name": "service_day",
+                    "semantic_type": "INTEGER",
+                    "generator": "integer_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 1,
+                        "max": 100,
+                        "length": null,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null
+                    },
+                    "description": "Day of visit on which service occurred (compared to admission).  Services occurring prior to admission will be negative.",
+                    "confidence": 1.0,
+                    "source": "Generic"
+                },
+                {
+                    "name": "cpt_code",
+                    "semantic_type": "AMOUNT",
+                    "generator": "currency_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [
+                        {
+                            "target": "charge",
+                            "rule": "MULTIPLY"
+                        }
+                    ],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 5,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null,
+                        "min_length": 1
+                    },
+                    "description": "CPT code submitted by hospital for charge item if applicable.",
+                    "confidence": 1.0,
+                    "source": "Generic"
+                },
+                {
+                    "name": "cpt_modifier",
+                    "semantic_type": "AMOUNT",
+                    "generator": "currency_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [
+                        {
+                            "target": "charge",
+                            "rule": "MULTIPLY"
+                        }
+                    ],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 2,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null,
+                        "min_length": 1,
+                        "parent_table": "CPT Modifier master table for description"
+                    },
+                    "description": "CPT modifier submitted by hospital for charge item if applicable.  Join to CPT Modifier master table for description.",
+                    "confidence": 1.0,
+                    "source": "Generic"
+                },
+                {
+                    "name": "units",
+                    "semantic_type": "AMOUNT",
+                    "generator": "currency_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [
+                        {
+                            "target": "charge",
+                            "rule": "MULTIPLY"
+                        }
+                    ],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 0.0,
+                        "max": 100.0,
+                        "length": null,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null
+                    },
+                    "description": "Number of units of charge item",
+                    "confidence": 1.0,
+                    "source": "Generic"
+                },
+                {
+                    "name": "charge",
+                    "semantic_type": "AMOUNT",
+                    "generator": "currency_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 0.0,
+                        "max": 100.0,
+                        "length": null,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null
+                    },
+                    "description": "Total charge of charge item",
+                    "confidence": 1.0,
+                    "source": "Generic"
+                }
+            ]
+        },
+        {
+            "sheet_name": "charge_master ",
+            "is_empty": false,
+            "columns": [
+                {
+                    "name": "charge_id",
+                    "semantic_type": "AMOUNT",
+                    "generator": "currency_generator",
+                    "unique": true,
+                    "nullable": true,
+                    "pattern": "CHA{seq:5}",
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 1,
+                        "max": 100,
+                        "length": null,
+                        "unique": true,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": "^CHA\\d{5}$",
+                        "parent_table": "Dtl_Charges"
+                    },
+                    "description": "Unique identifier for each hospital charge description master item.  Used to join to Dtl_Charges.",
+                    "confidence": 1.0,
+                    "source": "Generic"
+                },
+                {
+                    "name": "cdm_version",
+                    "semantic_type": "INTEGER",
+                    "generator": "integer_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 1,
+                        "max": 100,
+                        "length": null,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null
+                    },
+                    "description": "CDM Version number where available.",
+                    "confidence": 1.0,
+                    "source": "Generic"
+                },
+                {
+                    "name": "charge_code",
+                    "semantic_type": "AMOUNT",
+                    "generator": "currency_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 25,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null,
+                        "min_length": 1
+                    },
+                    "description": "CDM Charge Code",
+                    "confidence": 1.0,
+                    "source": "Generic"
+                },
+                {
+                    "name": "charge_desc",
+                    "semantic_type": "AMOUNT",
+                    "generator": "currency_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 300,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null,
+                        "min_length": 1
+                    },
+                    "description": "Description of hospital charge code",
+                    "confidence": 1.0,
+                    "source": "Generic"
+                },
+                {
+                    "name": "cdm_dept_code",
+                    "semantic_type": "AMOUNT",
+                    "generator": "currency_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 10,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null,
+                        "min_length": 1
+                    },
+                    "description": "Hospital department code for charge code.",
+                    "confidence": 1.0,
+                    "source": "Generic"
+                },
+                {
+                    "name": "cdm_std_id",
+                    "semantic_type": "AMOUNT",
+                    "generator": "currency_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": "CDM{seq:5}",
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 1,
+                        "max": 100,
+                        "length": null,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": "^CDM\\d{5}$",
+                        "parent_table": "the standardized charge master"
+                    },
+                    "description": "Foreign key to the standardized charge master.",
+                    "confidence": 1.0,
+                    "source": "Generic"
+                },
+                {
+                    "name": "cdm_to_std_conv_factor",
+                    "semantic_type": "AMOUNT",
+                    "generator": "currency_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 0.0,
+                        "max": 100.0,
+                        "length": null,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null
+                    },
+                    "description": "Factor to convert hospital charge master to standard charge master unit of measure",
+                    "confidence": 1.0,
+                    "source": "Generic"
+                },
+                {
+                    "name": "chg_in_time",
+                    "semantic_type": "INTEGER",
+                    "generator": "integer_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 1,
+                        "max": 100,
+                        "length": null,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null
+                    },
+                    "description": "Time stamp on record",
+                    "confidence": 1.0,
+                    "source": "Generic"
+                },
+                {
+                    "name": "effective_date",
+                    "semantic_type": "DATE",
+                    "generator": "date_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "length": null,
+                        "unique": false,
+                        "nullable": true,
+                        "regex": null,
+                        "start_date": "2020-01-01T00:00:00",
+                        "end_date": "2025-12-31T00:00:00"
+                    },
+                    "description": "Effective date for hospital charge code  (YYYY-MM-DD)",
+                    "confidence": 1.0,
+                    "source": "Generic"
+                },
+                {
+                    "name": "end_date",
+                    "semantic_type": "DATE",
+                    "generator": "date_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "length": null,
+                        "unique": false,
+                        "nullable": true,
+                        "regex": null,
+                        "start_date": "2020-01-01T00:00:00",
+                        "end_date": "2025-12-31T00:00:00"
+                    },
+                    "description": "Expiration date for hospital charge code (YYYY-MM-DD)",
+                    "confidence": 1.0,
+                    "source": "Generic"
+                },
+                {
+                    "name": "icuindicator",
+                    "semantic_type": "category",
+                    "generator": "category_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 1,
+                        "max": 100,
+                        "length": null,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": [
+                            "0",
+                            "1"
+                        ],
+                        "regex": null,
+                        "categories": [
+                            "0",
+                            "1"
+                        ]
+                    },
+                    "description": "Indicator for patient's treatment occurs in ICU or not (0= No, 1=Yes)",
+                    "confidence": 1.0,
+                    "source": "Generic"
+                }
+            ]
+        },
+        {
+            "sheet_name": "Standard_Charge_Master",
+            "is_empty": false,
+            "columns": [
+                {
+                    "name": "cdm_std_id",
+                    "semantic_type": "AMOUNT",
+                    "generator": "currency_generator",
+                    "unique": true,
+                    "nullable": true,
+                    "pattern": "CDM{seq:5}",
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 1,
+                        "max": 100,
+                        "length": null,
+                        "unique": true,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": "^CDM\\d{5}$"
+                    },
+                    "description": "Unique identifier for the standardized charge master code",
+                    "confidence": 1.0,
+                    "source": "Generic"
+                },
+                {
+                    "name": "cdm_std_code",
+                    "semantic_type": "AMOUNT",
+                    "generator": "currency_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 15,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null,
+                        "min_length": 1
+                    },
+                    "description": "Standardized charge description master.",
+                    "confidence": 1.0,
+                    "source": "Generic"
+                },
+                {
+                    "name": "cdm_std_desc",
+                    "semantic_type": "AMOUNT",
+                    "generator": "currency_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 50,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null,
+                        "min_length": 1
+                    },
+                    "description": "Description of standardized charge description master.",
+                    "confidence": 1.0,
+                    "source": "Generic"
+                },
+                {
+                    "name": "cdm_std_short_desc",
+                    "semantic_type": "AMOUNT",
+                    "generator": "currency_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 30,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null,
+                        "min_length": 1
+                    },
+                    "description": "Short description of standardized charge description master.",
+                    "confidence": 1.0,
+                    "source": "Generic"
+                },
+                {
+                    "name": "cpt_code",
+                    "semantic_type": "AMOUNT",
+                    "generator": "currency_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 5,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null,
+                        "min_length": 1
+                    },
+                    "description": "CPT code for standard charge code",
+                    "confidence": 1.0,
+                    "source": "Generic"
+                },
+                {
+                    "name": "hcpcs_code",
+                    "semantic_type": "AMOUNT",
+                    "generator": "currency_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 5,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null,
+                        "min_length": 1
+                    },
+                    "description": "HCPCS code for standard charge code",
+                    "confidence": 1.0,
+                    "source": "Generic"
+                },
+                {
+                    "name": "hcpcs_modifier",
+                    "semantic_type": "AMOUNT",
+                    "generator": "currency_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 2,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null,
+                        "min_length": 1
+                    },
+                    "description": "HCPCS modifier for standard charge code",
+                    "confidence": 1.0,
+                    "source": "Generic"
+                },
+                {
+                    "name": "cpm_code",
+                    "semantic_type": "AMOUNT",
+                    "generator": "currency_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 15,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null,
+                        "min_length": 1
+                    },
+                    "description": "CPM code for charge code",
+                    "confidence": 1.0,
+                    "source": "Generic"
+                },
+                {
+                    "name": "cpm_desc",
+                    "semantic_type": "AMOUNT",
+                    "generator": "currency_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 50,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null,
+                        "min_length": 1
+                    },
+                    "description": "CPM description for charge code",
+                    "confidence": 1.0,
+                    "source": "Generic"
+                },
+                {
+                    "name": "std_to_cpm_conv_factor",
+                    "semantic_type": "AMOUNT",
+                    "generator": "currency_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 0.0,
+                        "max": 100.0,
+                        "length": null,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null
+                    },
+                    "description": "Factor to convert standard charge master to CPM unit of measure",
+                    "confidence": 1.0,
+                    "source": "Generic"
+                },
+                {
+                    "name": "std_dept_code",
+                    "semantic_type": "AMOUNT",
+                    "generator": "currency_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 3,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null,
+                        "min_length": 1
+                    },
+                    "description": "Standard department for charge code",
+                    "confidence": 1.0,
+                    "source": "Generic"
+                },
+                {
+                    "name": "std_dept_desc",
+                    "semantic_type": "AMOUNT",
+                    "generator": "currency_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 50,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null,
+                        "min_length": 1
+                    },
+                    "description": "Standard department description for charge code",
+                    "confidence": 1.0,
+                    "source": "Generic"
+                },
+                {
+                    "name": "manuf_name",
+                    "semantic_type": "PERSON_NAME",
+                    "generator": "name_generator",
+                    "unique": false,
+                    "nullable": false,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 50,
+                        "unique": false,
+                        "nullable": false,
+                        "allowed_values": null,
+                        "regex": null,
+                        "min_length": 1
+                    },
+                    "description": "Manufacturer name for charge code",
+                    "confidence": 1.0,
+                    "source": "Generic"
+                },
+                {
+                    "name": "manuf_cat_num",
+                    "semantic_type": "AMOUNT",
+                    "generator": "currency_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 50,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null,
+                        "min_length": 1
+                    },
+                    "description": "Manufacturer catalog number for charge code",
+                    "confidence": 1.0,
+                    "source": "Generic"
+                },
+                {
+                    "name": "manuf_descr",
+                    "semantic_type": "AMOUNT",
+                    "generator": "currency_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 75,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null,
+                        "min_length": 1
+                    },
+                    "description": "Manufacturer description for charge code",
+                    "confidence": 1.0,
+                    "source": "Generic"
+                }
+            ]
+        },
+        {
+            "sheet_name": "marital_status",
+            "is_empty": false,
+            "columns": [
+                {
+                    "name": "pat_mar_stat",
+                    "semantic_type": "PERSON_NAME",
+                    "generator": "name_generator",
+                    "unique": false,
+                    "nullable": false,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 1,
+                        "unique": false,
+                        "nullable": false,
+                        "allowed_values": null,
+                        "regex": null,
+                        "min_length": 1
+                    },
+                    "description": "Patient marital status.",
+                    "confidence": 1.0,
+                    "source": "Generic"
+                },
+                {
+                    "name": "pat_mar_stat_desc",
+                    "semantic_type": "PERSON_NAME",
+                    "generator": "name_generator",
+                    "unique": false,
+                    "nullable": false,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 12,
+                        "unique": false,
+                        "nullable": false,
+                        "allowed_values": null,
+                        "regex": null,
+                        "min_length": 1
+                    },
+                    "description": "Description of patient marital status.",
+                    "confidence": 1.0,
+                    "source": "Generic"
+                }
+            ]
+        },
+        {
+            "sheet_name": "provider",
+            "is_empty": false,
+            "columns": [
+                {
+                    "name": "provider_id",
+                    "semantic_type": "INTEGER",
+                    "generator": "integer_generator",
+                    "unique": true,
+                    "nullable": true,
+                    "pattern": "PRO{seq:5}",
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 1,
+                        "max": 100,
+                        "length": null,
+                        "unique": true,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": "^PRO\\d{5}$"
+                    },
+                    "description": "Unique blinded hospital identifier",
+                    "confidence": 1.0,
+                    "source": "Generic"
+                },
+                {
+                    "name": "facilitynpi",
+                    "semantic_type": "SYSTEM_CODE",
+                    "generator": "string_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 1,
+                        "max": 100,
+                        "length": null,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null
+                    },
+                    "description": "Facility NPI",
+                    "confidence": 1.0,
+                    "source": "Generic"
+                },
+                {
+                    "name": "provider_zip",
+                    "semantic_type": "SYSTEM_CODE",
+                    "generator": "string_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 10,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null,
+                        "min_length": 1
+                    },
+                    "description": "Provider Zip Code.  Any zip codes containing less than 20,000 people will be set to a three digit default value per HIPAA regulations.",
+                    "confidence": 1.0,
+                    "source": "Generic"
+                },
+                {
+                    "name": "bed_grp",
+                    "semantic_type": "INTEGER",
+                    "generator": "integer_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 1,
+                        "max": 100,
+                        "length": null,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null
+                    },
+                    "description": "Bed_grp identifier",
+                    "confidence": 1.0,
+                    "source": "Generic"
+                },
+                {
+                    "name": "bed_grp_desc",
+                    "semantic_type": "category",
+                    "generator": "category_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 25,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": [
+                            "1",
+                            "2",
+                            "3",
+                            "4",
+                            "5"
+                        ],
+                        "regex": null,
+                        "min_length": 1,
+                        "categories": [
+                            "1",
+                            "2",
+                            "3",
+                            "4",
+                            "5"
+                        ]
+                    },
+                    "description": "Value of 1-5 based on bed size.  1= Less Than 100 Beds, 2=100-199 Beds, 3=200-299 Beds, 4=300-499 Beds, 5=500 or More Beds",
+                    "confidence": 1.0,
+                    "source": "Generic"
+                },
+                {
+                    "name": "teaching",
+                    "semantic_type": "status",
+                    "generator": "category_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": "active",
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 14,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null,
+                        "min_length": 1,
+                        "formula": "Those that meet either criteria are classified as Non-teaching"
+                    },
+                    "description": "Teaching status for provider.  Major teaching includes hospitals that are members of the Council of Teaching Hospitals.  Minor teaching includes hospitals who are not members but that have accredited residency programs.  Those that meet either criteria are classified as Non-teaching.",
+                    "confidence": 1.0,
+                    "source": "Generic"
+                },
+                {
+                    "name": "urban_rural",
+                    "semantic_type": "status",
+                    "generator": "category_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": "active",
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 5,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null,
+                        "min_length": 1,
+                        "formula": "Urban/rural status for provider"
+                    },
+                    "description": "Urban/rural status for provider",
+                    "confidence": 1.0,
+                    "source": "Generic"
+                },
+                {
+                    "name": "state",
+                    "semantic_type": "STATE",
+                    "generator": "state_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 2,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null,
+                        "min_length": 1
+                    },
+                    "description": "Provider state",
+                    "confidence": 0.9,
+                    "source": "Generic"
+                },
+                {
+                    "name": "region",
+                    "semantic_type": "INTEGER",
+                    "generator": "integer_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 1,
+                        "max": 100,
+                        "length": null,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null
+                    },
+                    "description": "Geographic region identifier in which provider is located.  Regions correspond with 9 US Census regions.",
+                    "confidence": 1.0,
+                    "source": "Generic"
+                },
+                {
+                    "name": "region_desc",
+                    "semantic_type": "faker",
+                    "generator": "state_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [
+                        {
+                            "target": "region",
+                            "rule": "MULTIPLY"
+                        }
+                    ],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 20,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null,
+                        "min_length": 1
+                    },
+                    "description": "Description of geographic region.",
+                    "confidence": 1.0,
+                    "source": "Generic"
+                },
+                {
+                    "name": "geo_division",
+                    "semantic_type": "INTEGER",
+                    "generator": "integer_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 1,
+                        "max": 100,
+                        "length": null,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null
+                    },
+                    "description": "Geographic division identifier in which provider is located.  Areas correspond with 4 US Census geographic areas.",
+                    "confidence": 1.0,
+                    "source": "Generic"
+                },
+                {
+                    "name": "geo_division_desc",
+                    "semantic_type": "category",
+                    "generator": "string_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 10,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null,
+                        "min_length": 1
+                    },
+                    "description": "Description of geographic division.",
+                    "confidence": 1.0,
+                    "source": "Generic"
+                },
+                {
+                    "name": "rcc",
+                    "semantic_type": "AMOUNT",
+                    "generator": "currency_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 0.0,
+                        "max": 100.0,
+                        "length": null,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null
+                    },
+                    "description": "Ratio of cost to charge for provider.",
+                    "confidence": 1.0,
+                    "source": "Generic"
+                }
+            ]
+        },
+        {
+            "sheet_name": "provider_cbsa",
+            "is_empty": false,
+            "columns": [
+                {
+                    "name": "provider_id",
+                    "semantic_type": "INTEGER",
+                    "generator": "integer_generator",
+                    "unique": true,
+                    "nullable": true,
+                    "pattern": "PRO{seq:5}",
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 1,
+                        "max": 100,
+                        "length": null,
+                        "unique": true,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": "^PRO\\d{5}$"
+                    },
+                    "description": "Unique blinded hospital identifier",
+                    "confidence": 1.0,
+                    "source": "Generic"
+                },
+                {
+                    "name": "cbsa",
+                    "semantic_type": "category",
+                    "generator": "string_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 20,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null,
+                        "min_length": 1
+                    },
+                    "description": "CBSA identifier.",
+                    "confidence": 1.0,
+                    "source": "Generic"
+                },
+                {
+                    "name": "cbsa_res_ratio",
+                    "semantic_type": "AMOUNT",
+                    "generator": "currency_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [
+                        {
+                            "target": "cbsa",
+                            "rule": "MULTIPLY"
+                        }
+                    ],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 0.0,
+                        "max": 100.0,
+                        "length": null,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null
+                    },
+                    "description": "The ratio of business addresses in the CBSA compared to the total number of business addresses in the entire zip code.",
+                    "confidence": 1.0,
+                    "source": "Generic"
+                }
+            ]
+        },
+        {
+            "sheet_name": "provider_county",
+            "is_empty": false,
+            "columns": [
+                {
+                    "name": "provider_id",
+                    "semantic_type": "INTEGER",
+                    "generator": "integer_generator",
+                    "unique": true,
+                    "nullable": true,
+                    "pattern": "PRO{seq:5}",
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 1,
+                        "max": 100,
+                        "length": null,
+                        "unique": true,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": "^PRO\\d{5}$"
+                    },
+                    "description": "Unique blinded hospital identifier",
+                    "confidence": 1.0,
+                    "source": "Generic"
+                },
+                {
+                    "name": "county",
+                    "semantic_type": "category",
+                    "generator": "string_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 20,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null,
+                        "min_length": 1
+                    },
+                    "description": "County identifier",
+                    "confidence": 1.0,
+                    "source": "Generic"
+                },
+                {
+                    "name": "county_res_ratio",
+                    "semantic_type": "AMOUNT",
+                    "generator": "currency_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [
+                        {
+                            "target": "county",
+                            "rule": "MULTIPLY"
+                        }
+                    ],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 0.0,
+                        "max": 100.0,
+                        "length": null,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null
+                    },
+                    "description": "The ratio of business addresses in the county compared to the total number of business addresses in the entire zip code.",
+                    "confidence": 1.0,
+                    "source": "Generic"
+                }
+            ]
+        },
+        {
+            "sheet_name": "ms_drg",
+            "is_empty": false,
+            "columns": [
+                {
+                    "name": "ms_drg_id",
+                    "semantic_type": "pattern",
+                    "generator": "pattern_generator",
+                    "unique": true,
+                    "nullable": true,
+                    "pattern": "MSD####",
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": 1,
+                        "max": 100,
+                        "length": null,
+                        "unique": true,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": "^MSD\\d{5}$",
+                        "pattern_value": "MSD####",
+                        "seq_start": 1,
+                        "formula": "Unique identifier for MS-DRG code"
+                    },
+                    "description": "Unique identifier for MS-DRG code",
+                    "confidence": 1.0,
+                    "source": "Generic"
+                },
+                {
+                    "name": "ms_drg_code",
+                    "semantic_type": "SYSTEM_CODE",
+                    "generator": "string_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 3,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null,
+                        "min_length": 1,
+                        "formula": "MS-DRG code"
+                    },
+                    "description": "MS-DRG code",
+                    "confidence": 1.0,
+                    "source": "Generic"
+                },
+                {
+                    "name": "ms_drg_desc",
+                    "semantic_type": "SYSTEM_CODE",
+                    "generator": "string_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 150,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null,
+                        "min_length": 1,
+                        "formula": "MS-DRG code description"
+                    },
+                    "description": "MS-DRG code description",
+                    "confidence": 1.0,
+                    "source": "Generic"
+                },
+                {
+                    "name": "ms_drg_mdc_code",
+                    "semantic_type": "category",
+                    "generator": "string_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 2,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null,
+                        "min_length": 1
+                    },
+                    "description": "MDC number",
+                    "confidence": 1.0,
+                    "source": "Generic"
+                },
+                {
+                    "name": "ms_drg_mdc_desc",
+                    "semantic_type": "category",
+                    "generator": "string_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 100,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null,
+                        "min_length": 1
+                    },
+                    "description": "Label for MDC",
+                    "confidence": 1.0,
+                    "source": "Generic"
+                },
+                {
+                    "name": "effective_date",
+                    "semantic_type": "DATE",
+                    "generator": "date_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "length": null,
+                        "unique": false,
+                        "nullable": true,
+                        "regex": null,
+                        "start_date": "2020-01-01T00:00:00",
+                        "end_date": "2025-12-31T00:00:00"
+                    },
+                    "description": "Effective date for DRG code (YYYY-MM-DD)",
+                    "confidence": 1.0,
+                    "source": "Generic"
+                },
+                {
+                    "name": "expiration_date",
+                    "semantic_type": "DATE",
+                    "generator": "date_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "length": null,
+                        "unique": false,
+                        "nullable": true,
+                        "regex": null,
+                        "start_date": "2020-01-01T00:00:00",
+                        "end_date": "2025-12-31T00:00:00"
+                    },
+                    "description": "Expiration date for DRG code (YYYY-MM-DD)",
+                    "confidence": 1.0,
+                    "source": "Generic"
+                }
+            ]
+        },
+        {
+            "sheet_name": "patient_relation",
+            "is_empty": false,
+            "columns": [
+                {
+                    "name": "pat_rel_code",
+                    "semantic_type": "PERSON_NAME",
+                    "generator": "name_generator",
+                    "unique": false,
+                    "nullable": false,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 1,
+                        "unique": false,
+                        "nullable": false,
+                        "allowed_values": null,
+                        "regex": null,
+                        "min_length": 1
+                    },
+                    "description": "Patient relation to insured",
+                    "confidence": 1.0,
+                    "source": "Generic"
+                },
+                {
+                    "name": "pat_rel_desc",
+                    "semantic_type": "PERSON_NAME",
+                    "generator": "name_generator",
+                    "unique": false,
+                    "nullable": false,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 20,
+                        "unique": false,
+                        "nullable": false,
+                        "allowed_values": null,
+                        "regex": null,
+                        "min_length": 1
+                    },
+                    "description": "Description of patient relation to insured",
+                    "confidence": 1.0,
+                    "source": "Generic"
+                }
+            ]
+        },
+        {
+            "sheet_name": "File Counts",
+            "is_empty": false,
+            "columns": [
+                {
+                    "name": "filename",
+                    "semantic_type": "PERSON_NAME",
+                    "generator": "name_generator",
+                    "unique": false,
+                    "nullable": false,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 100,
+                        "unique": false,
+                        "nullable": false,
+                        "allowed_values": null,
+                        "regex": null,
+                        "min_length": 1
+                    },
+                    "description": null,
+                    "confidence": 0.85,
+                    "source": "Generic"
+                },
+                {
+                    "name": "record_count",
+                    "semantic_type": "category",
+                    "generator": "string_generator",
+                    "unique": false,
+                    "nullable": true,
+                    "pattern": null,
+                    "dependencies": [],
+                    "default_value": null,
+                    "constraints": {
+                        "min": null,
+                        "max": null,
+                        "length": 50,
+                        "unique": false,
+                        "nullable": true,
+                        "allowed_values": null,
+                        "regex": null,
+                        "min_length": 1
+                    },
+                    "description": null,
+                    "confidence": 1.0,
+                    "source": "Generic"
+                }
+            ]
+        }
+    ],
+    "master_data": {},
+    "blueprint_id": "57e99441-2c80-41ff-ab31-3a2555d6c83f"
+}

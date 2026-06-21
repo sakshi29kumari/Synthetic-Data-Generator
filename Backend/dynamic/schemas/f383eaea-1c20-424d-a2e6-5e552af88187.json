@@ -1,0 +1,718 @@
+{
+    "filename": "Universal_Healthcare_DD_Test.xlsx",
+    "file_type": "excel",
+    "sheets": [
+        {
+            "sheet_name": "Table-Relationship",
+            "is_empty": false,
+            "columns": [
+                {
+                    "name": "File",
+                    "datatype": "string",
+                    "order": 0,
+                    "sample_values": [
+                        "Patients",
+                        "Visits",
+                        "Claims",
+                        "Providers",
+                        "Payments"
+                    ],
+                    "description": null,
+                    "constraints": {
+                        "nullable": false,
+                        "unique": true,
+                        "min_length": 6,
+                        "max_length": 9
+                    },
+                    "semantic_type": "generic_string",
+                    "generator_hint": "string_generator",
+                    "confidence": 0.5
+                },
+                {
+                    "name": "Category",
+                    "datatype": "string",
+                    "order": 1,
+                    "sample_values": [
+                        "Master",
+                        "Transaction",
+                        "Transaction",
+                        "Master",
+                        "Transaction"
+                    ],
+                    "description": null,
+                    "constraints": {
+                        "nullable": false,
+                        "unique": false,
+                        "min_length": 6,
+                        "max_length": 11,
+                        "categories": [
+                            "Master",
+                            "Transaction"
+                        ]
+                    },
+                    "semantic_type": "generic_string",
+                    "generator_hint": "string_generator",
+                    "confidence": 0.5
+                },
+                {
+                    "name": "PrimaryKey",
+                    "datatype": "string",
+                    "order": 2,
+                    "sample_values": [
+                        "PATIENT_ID",
+                        "VISIT_ID",
+                        "CLAIM_ID",
+                        "PROVIDER_ID",
+                        "PAYMENT_ID"
+                    ],
+                    "description": null,
+                    "constraints": {
+                        "nullable": false,
+                        "unique": true,
+                        "min_length": 8,
+                        "max_length": 11
+                    },
+                    "semantic_type": "generic_string",
+                    "generator_hint": "string_generator",
+                    "confidence": 0.5
+                },
+                {
+                    "name": "Relationship",
+                    "datatype": "string",
+                    "order": 3,
+                    "sample_values": [
+                        "PATIENT_ID",
+                        "VISIT_ID",
+                        "CLAIM_ID"
+                    ],
+                    "description": null,
+                    "constraints": {
+                        "nullable": true,
+                        "unique": true,
+                        "min_length": 8,
+                        "max_length": 10
+                    },
+                    "semantic_type": "generic_string",
+                    "generator_hint": "string_generator",
+                    "confidence": 0.5
+                },
+                {
+                    "name": "Description",
+                    "datatype": "string",
+                    "order": 4,
+                    "sample_values": [
+                        "Patient master table",
+                        "Patient visits",
+                        "Insurance claims",
+                        "Provider master",
+                        "Claim payments"
+                    ],
+                    "description": null,
+                    "constraints": {
+                        "nullable": false,
+                        "unique": true,
+                        "min_length": 14,
+                        "max_length": 20
+                    },
+                    "semantic_type": "generic_string",
+                    "generator_hint": "string_generator",
+                    "confidence": 0.5
+                }
+            ]
+        },
+        {
+            "sheet_name": "Patients",
+            "is_empty": false,
+            "columns": [
+                {
+                    "name": "Column Order",
+                    "datatype": "integer",
+                    "order": 0,
+                    "sample_values": [
+                        1,
+                        2,
+                        3,
+                        4,
+                        5
+                    ],
+                    "description": null,
+                    "constraints": {
+                        "nullable": false,
+                        "unique": true,
+                        "min": 1,
+                        "max": 10
+                    },
+                    "semantic_type": "integer",
+                    "generator_hint": "int",
+                    "confidence": 0.5
+                },
+                {
+                    "name": "Column Name",
+                    "datatype": "string",
+                    "order": 1,
+                    "sample_values": [
+                        "PATIENT_ID",
+                        "PATIENT_NAME",
+                        "GENDER",
+                        "DOB",
+                        "BLOOD_GROUP"
+                    ],
+                    "description": null,
+                    "constraints": {
+                        "nullable": false,
+                        "unique": true,
+                        "min_length": 3,
+                        "max_length": 14
+                    },
+                    "semantic_type": "full_name",
+                    "generator_hint": "name",
+                    "confidence": 0.64
+                },
+                {
+                    "name": "Data Type",
+                    "datatype": "string",
+                    "order": 2,
+                    "sample_values": [
+                        "VARCHAR",
+                        "VARCHAR",
+                        "VARCHAR",
+                        "DATE",
+                        "VARCHAR"
+                    ],
+                    "description": null,
+                    "constraints": {
+                        "nullable": false,
+                        "unique": false,
+                        "min_length": 4,
+                        "max_length": 7,
+                        "categories": [
+                            "VARCHAR",
+                            "DATE"
+                        ]
+                    },
+                    "semantic_type": "generic_string",
+                    "generator_hint": "string_generator",
+                    "confidence": 0.5
+                },
+                {
+                    "name": "Length",
+                    "datatype": "integer",
+                    "order": 3,
+                    "sample_values": [
+                        20,
+                        100,
+                        10,
+                        10,
+                        5
+                    ],
+                    "description": null,
+                    "constraints": {
+                        "nullable": false,
+                        "unique": false,
+                        "min": 5,
+                        "max": 100
+                    },
+                    "semantic_type": "integer",
+                    "generator_hint": "int",
+                    "confidence": 0.5
+                },
+                {
+                    "name": "Description",
+                    "datatype": "string",
+                    "order": 4,
+                    "sample_values": [
+                        "Unique patient id",
+                        "Patient full name",
+                        "Gender",
+                        "Date of birth",
+                        "Blood group"
+                    ],
+                    "description": null,
+                    "constraints": {
+                        "nullable": false,
+                        "unique": true,
+                        "min_length": 4,
+                        "max_length": 17
+                    },
+                    "semantic_type": "generic_string",
+                    "generator_hint": "string_generator",
+                    "confidence": 0.5
+                }
+            ]
+        },
+        {
+            "sheet_name": "Visits",
+            "is_empty": false,
+            "columns": [
+                {
+                    "name": "Column Order",
+                    "datatype": "integer",
+                    "order": 0,
+                    "sample_values": [
+                        1,
+                        2,
+                        3,
+                        4,
+                        5
+                    ],
+                    "description": null,
+                    "constraints": {
+                        "nullable": false,
+                        "unique": true,
+                        "min": 1,
+                        "max": 8
+                    },
+                    "semantic_type": "integer",
+                    "generator_hint": "int",
+                    "confidence": 0.5
+                },
+                {
+                    "name": "Column Name",
+                    "datatype": "string",
+                    "order": 1,
+                    "sample_values": [
+                        "VISIT_ID",
+                        "PATIENT_ID",
+                        "PROVIDER_ID",
+                        "VISIT_DATE",
+                        "DIAGNOSIS_CODE"
+                    ],
+                    "description": null,
+                    "constraints": {
+                        "nullable": false,
+                        "unique": true,
+                        "min_length": 6,
+                        "max_length": 14
+                    },
+                    "semantic_type": "full_name",
+                    "generator_hint": "name",
+                    "confidence": 0.64
+                },
+                {
+                    "name": "Data Type",
+                    "datatype": "string",
+                    "order": 2,
+                    "sample_values": [
+                        "VARCHAR",
+                        "VARCHAR",
+                        "VARCHAR",
+                        "DATE",
+                        "VARCHAR"
+                    ],
+                    "description": null,
+                    "constraints": {
+                        "nullable": false,
+                        "unique": false,
+                        "min_length": 4,
+                        "max_length": 7,
+                        "categories": [
+                            "VARCHAR",
+                            "DATE",
+                            "DECIMAL"
+                        ]
+                    },
+                    "semantic_type": "generic_string",
+                    "generator_hint": "string_generator",
+                    "confidence": 0.5
+                },
+                {
+                    "name": "Length",
+                    "datatype": "integer",
+                    "order": 3,
+                    "sample_values": [
+                        20,
+                        20,
+                        20,
+                        10,
+                        10
+                    ],
+                    "description": null,
+                    "constraints": {
+                        "nullable": false,
+                        "unique": false,
+                        "min": 10,
+                        "max": 20
+                    },
+                    "semantic_type": "integer",
+                    "generator_hint": "int",
+                    "confidence": 0.5
+                },
+                {
+                    "name": "Description",
+                    "datatype": "string",
+                    "order": 4,
+                    "sample_values": [
+                        "Visit id",
+                        "Patient FK",
+                        "Provider FK",
+                        "Visit date",
+                        "Diagnosis"
+                    ],
+                    "description": null,
+                    "constraints": {
+                        "nullable": false,
+                        "unique": true,
+                        "min_length": 8,
+                        "max_length": 12
+                    },
+                    "semantic_type": "generic_string",
+                    "generator_hint": "string_generator",
+                    "confidence": 0.5
+                }
+            ]
+        },
+        {
+            "sheet_name": "Providers",
+            "is_empty": false,
+            "columns": [
+                {
+                    "name": "Column Order",
+                    "datatype": "integer",
+                    "order": 0,
+                    "sample_values": [
+                        1,
+                        2,
+                        3,
+                        4,
+                        5
+                    ],
+                    "description": null,
+                    "constraints": {
+                        "nullable": false,
+                        "unique": true,
+                        "min": 1,
+                        "max": 5
+                    },
+                    "semantic_type": "integer",
+                    "generator_hint": "int",
+                    "confidence": 0.5
+                },
+                {
+                    "name": "Column Name",
+                    "datatype": "string",
+                    "order": 1,
+                    "sample_values": [
+                        "PROVIDER_ID",
+                        "PROVIDER_NAME",
+                        "SPECIALITY",
+                        "CITY",
+                        "STATE"
+                    ],
+                    "description": null,
+                    "constraints": {
+                        "nullable": false,
+                        "unique": true,
+                        "min_length": 4,
+                        "max_length": 13
+                    },
+                    "semantic_type": "full_name",
+                    "generator_hint": "name",
+                    "confidence": 0.64
+                },
+                {
+                    "name": "Data Type",
+                    "datatype": "string",
+                    "order": 2,
+                    "sample_values": [
+                        "VARCHAR",
+                        "VARCHAR",
+                        "VARCHAR",
+                        "VARCHAR",
+                        "VARCHAR"
+                    ],
+                    "description": null,
+                    "constraints": {
+                        "nullable": false,
+                        "unique": false,
+                        "min_length": 7,
+                        "max_length": 7
+                    },
+                    "semantic_type": "generic_string",
+                    "generator_hint": "string_generator",
+                    "confidence": 0.5
+                },
+                {
+                    "name": "Length",
+                    "datatype": "integer",
+                    "order": 3,
+                    "sample_values": [
+                        20,
+                        100,
+                        50,
+                        50,
+                        50
+                    ],
+                    "description": null,
+                    "constraints": {
+                        "nullable": false,
+                        "unique": false,
+                        "min": 20,
+                        "max": 100
+                    },
+                    "semantic_type": "integer",
+                    "generator_hint": "int",
+                    "confidence": 0.5
+                },
+                {
+                    "name": "Description",
+                    "datatype": "string",
+                    "order": 4,
+                    "sample_values": [
+                        "Provider id",
+                        "Provider name",
+                        "Speciality",
+                        "City",
+                        "State"
+                    ],
+                    "description": null,
+                    "constraints": {
+                        "nullable": false,
+                        "unique": true,
+                        "min_length": 4,
+                        "max_length": 13
+                    },
+                    "semantic_type": "generic_string",
+                    "generator_hint": "string_generator",
+                    "confidence": 0.5
+                }
+            ]
+        },
+        {
+            "sheet_name": "Claims",
+            "is_empty": false,
+            "columns": [
+                {
+                    "name": "Column Order",
+                    "datatype": "integer",
+                    "order": 0,
+                    "sample_values": [
+                        1,
+                        2,
+                        3,
+                        4,
+                        5
+                    ],
+                    "description": null,
+                    "constraints": {
+                        "nullable": false,
+                        "unique": true,
+                        "min": 1,
+                        "max": 5
+                    },
+                    "semantic_type": "integer",
+                    "generator_hint": "int",
+                    "confidence": 0.5
+                },
+                {
+                    "name": "Column Name",
+                    "datatype": "string",
+                    "order": 1,
+                    "sample_values": [
+                        "CLAIM_ID",
+                        "VISIT_ID",
+                        "PAYMENT_STATUS",
+                        "CLAIM_AMOUNT",
+                        "APPROVAL_STATUS"
+                    ],
+                    "description": null,
+                    "constraints": {
+                        "nullable": false,
+                        "unique": true,
+                        "min_length": 8,
+                        "max_length": 15
+                    },
+                    "semantic_type": "full_name",
+                    "generator_hint": "name",
+                    "confidence": 0.64
+                },
+                {
+                    "name": "Data Type",
+                    "datatype": "string",
+                    "order": 2,
+                    "sample_values": [
+                        "VARCHAR",
+                        "VARCHAR",
+                        "VARCHAR",
+                        "DECIMAL",
+                        "VARCHAR"
+                    ],
+                    "description": null,
+                    "constraints": {
+                        "nullable": false,
+                        "unique": false,
+                        "min_length": 7,
+                        "max_length": 7,
+                        "categories": [
+                            "VARCHAR",
+                            "DECIMAL"
+                        ]
+                    },
+                    "semantic_type": "generic_string",
+                    "generator_hint": "string_generator",
+                    "confidence": 0.5
+                },
+                {
+                    "name": "Length",
+                    "datatype": "integer",
+                    "order": 3,
+                    "sample_values": [
+                        20,
+                        20,
+                        20,
+                        12,
+                        20
+                    ],
+                    "description": null,
+                    "constraints": {
+                        "nullable": false,
+                        "unique": false,
+                        "min": 12,
+                        "max": 20
+                    },
+                    "semantic_type": "integer",
+                    "generator_hint": "int",
+                    "confidence": 0.5
+                },
+                {
+                    "name": "Description",
+                    "datatype": "string",
+                    "order": 4,
+                    "sample_values": [
+                        "Claim id",
+                        "Visit FK",
+                        "Payment status",
+                        "Claim amount",
+                        "Approval"
+                    ],
+                    "description": null,
+                    "constraints": {
+                        "nullable": false,
+                        "unique": true,
+                        "min_length": 8,
+                        "max_length": 14
+                    },
+                    "semantic_type": "generic_string",
+                    "generator_hint": "string_generator",
+                    "confidence": 0.5
+                }
+            ]
+        },
+        {
+            "sheet_name": "Payments",
+            "is_empty": false,
+            "columns": [
+                {
+                    "name": "Column Order",
+                    "datatype": "integer",
+                    "order": 0,
+                    "sample_values": [
+                        1,
+                        2,
+                        3,
+                        4,
+                        5
+                    ],
+                    "description": null,
+                    "constraints": {
+                        "nullable": false,
+                        "unique": true,
+                        "min": 1,
+                        "max": 5
+                    },
+                    "semantic_type": "integer",
+                    "generator_hint": "int",
+                    "confidence": 0.5
+                },
+                {
+                    "name": "Column Name",
+                    "datatype": "string",
+                    "order": 1,
+                    "sample_values": [
+                        "PAYMENT_ID",
+                        "CLAIM_ID",
+                        "PAYMENT_DATE",
+                        "PAYMENT_MODE",
+                        "PAID_AMOUNT"
+                    ],
+                    "description": null,
+                    "constraints": {
+                        "nullable": false,
+                        "unique": true,
+                        "min_length": 8,
+                        "max_length": 12
+                    },
+                    "semantic_type": "full_name",
+                    "generator_hint": "name",
+                    "confidence": 0.64
+                },
+                {
+                    "name": "Data Type",
+                    "datatype": "string",
+                    "order": 2,
+                    "sample_values": [
+                        "VARCHAR",
+                        "VARCHAR",
+                        "DATE",
+                        "VARCHAR",
+                        "DECIMAL"
+                    ],
+                    "description": null,
+                    "constraints": {
+                        "nullable": false,
+                        "unique": false,
+                        "min_length": 4,
+                        "max_length": 7
+                    },
+                    "semantic_type": "generic_string",
+                    "generator_hint": "string_generator",
+                    "confidence": 0.5
+                },
+                {
+                    "name": "Length",
+                    "datatype": "integer",
+                    "order": 3,
+                    "sample_values": [
+                        20,
+                        20,
+                        10,
+                        20,
+                        12
+                    ],
+                    "description": null,
+                    "constraints": {
+                        "nullable": false,
+                        "unique": false,
+                        "min": 10,
+                        "max": 20
+                    },
+                    "semantic_type": "integer",
+                    "generator_hint": "int",
+                    "confidence": 0.5
+                },
+                {
+                    "name": "Description",
+                    "datatype": "string",
+                    "order": 4,
+                    "sample_values": [
+                        "Payment id",
+                        "Claim FK",
+                        "Payment date",
+                        "Mode",
+                        "Amount paid"
+                    ],
+                    "description": null,
+                    "constraints": {
+                        "nullable": false,
+                        "unique": true,
+                        "min_length": 4,
+                        "max_length": 12
+                    },
+                    "semantic_type": "generic_string",
+                    "generator_hint": "string_generator",
+                    "confidence": 0.5
+                }
+            ]
+        }
+    ],
+    "schema_id": "f383eaea-1c20-424d-a2e6-5e552af88187"
+}
